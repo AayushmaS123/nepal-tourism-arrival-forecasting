@@ -1,0 +1,3613 @@
+Year,Month,Month_Name,Country,Tourist_Arrivals,Season,Quarter
+2012,8,August,Singapore,203,Monsoon,Q3
+2006,9,September,Germany,496,Autumn,Q3
+2018,11,November,Australia,1372,Autumn,Q4
+2014,2,February,Australia,918,Winter,Q1
+2020,11,November,China,1787,Autumn,Q4
+2007,3,March,Thailand,528,Spring,Q1
+2007,8,August,South Korea,327,Monsoon,Q3
+2006,12,December,Malaysia,266,Winter,Q4
+2010,9,September,Germany,482, Autumn ,Q3
+2017,12,December,Bangladesh,808,Winter,Q4
+2006,8,August,Malaysia,213,Monsoon,Q3
+2006,6,June,Bangladesh,510,Monsoon,Q2
+2012,10,October,India,4282,Autumn,Q4
+2007,1,January,Germany,488,Winter,Q1
+2010,7,July,Bangladesh,469,Monsoon,Q3
+2007,4,April,Australia,718,Spring,Q2
+2010,4,April,China,2770,Spring,Q2
+2012,9,September,Sri Lanka,372,Autumn,Q3
+2022,2,February,Germany,392,Winter,Q1
+2024,8,August,United States,836,Monsoon,Q3
+2008,2,February,Canada,254,Winter,Q1
+2022,12,December,Sri Lanka,220,Winter,Q4
+2011,10,October,India,4979,Autumn,Q4
+2015,8,August,Singapore,312,Monsoon,Q3
+2019,3,March,Bangladesh,1127,Spring,Q1
+2005,7,July,India,1457,Monsoon,Q3
+2011,7,July,Sri Lanka,203,Monsoon,Q3
+2007,7,July,Singapore,225,Monsoon,Q3
+2021,7,July,South Korea,92,Monsoon,Q3
+2024,5,May,Bangladesh,1212,Spring,Q2
+2012,10,October,Thailand,908,Autumn,Q4
+2006,11,November,Thailand,489,Autumn,Q4
+2007,7,July,United Kingdom,554,Monsoon,Q3
+2015,7,July,Australia,690,Monsoon,Q3
+2023,5,May,Sri Lanka,514,Spring,Q2
+2005,1,January,Canada,251,Winter,Q1
+2006,9,September,Bangladesh,650,Autumn,Q3
+2021,8,August,Australia,125,Monsoon,Q3
+2022,2,February,Bangladesh,564,Winter,Q1
+2006,8,August,South Korea,365,Monsoon,Q3
+2016,4,April,France,828,Spring,Q2
+2012,4,April,Sri Lanka,394,Spring,Q2
+2017,8,August,Bangladesh,491,Monsoon,Q3
+2008,1,January,France,358,Winter,Q1
+2022,1,January,Thailand,373,Winter,Q1
+2008,3,March,India,2471,Spring,Q1
+2015,4,April,India,4622,Spring,Q2
+2022,2,February,South Korea,396,Winter,Q1
+2024,8,August,Singapore,331,Monsoon,Q3
+2020,1,January,France,169,Winter,Q1
+2011,6,June,France,459,Monsoon,Q2
+2021,8,August,India,528,Monsoon,Q3
+2022,5,May,Canada,280,Spring,Q2
+2007,2,February,South Korea,437,Winter,Q1
+2018,3,March,United Kingdom,1240,Spring,Q1
+2016,8,August,United Kingdom,689,Monsoon,Q3
+2014,9,September,India,3863,Autumn,Q3
+2015,11,November,United Kingdom,1215,Autumn,Q4
+2013,1,January,Germany,554,Winter,Q1
+2012,7,July,Germany,355,Monsoon,Q3
+2013,10,October,Bangladesh,1114,Autumn,Q4
+2009,4,April,Sri Lanka,493,Spring,Q2
+2017,2,February,Germany,792,Winter,Q1
+2012,6,June,South Korea,438,Monsoon,Q2
+2019,1,January,Sri Lanka,472,Winter,Q1
+2008,8,August,South Korea,269,Monsoon,Q3
+2018,3,March,France,654,Spring,Q1
+2017,9,September,China,3355,Autumn,Q3
+2018,7,July,South Korea,435,Monsoon,Q3
+2024,4,April,Sri Lanka,717,Spring,Q2
+2006,4,April,Canada,388,Spring,Q2
+2012,2,February,France,465,Winter,Q1
+2014,2,February,China,1984,Winter,Q1
+2005,6,June,Bangladesh,392,Monsoon,Q2
+2022,12,December,India,2564,Winter,Q4
+2016,8,August,Thailand,414,Monsoon,Q3
+2018,7,July,Sri Lanka,303,Monsoon,Q3
+2018,1,January,United Kingdom,1009,Winter,Q1
+2010,5,May,Malaysia,348,Spring,Q2
+2015,8,August,Bangladesh,618,Monsoon,Q3
+2010,10,October,Germany,741,Autumn,Q4
+2021,5,May,United States,272,Spring,Q2
+2008,9,September,Canada,274,Autumn,Q3
+2007,2,February,Australia,608,Winter,Q1
+2011,12,December,Canada,336,Winter,Q4
+2005,9,September,Japan,449,Autumn,Q3
+2014,3,March,Australia,1064,Spring,Q1
+2021,9,September,Australia,230,Autumn,Q3
+2022,3,March,Thailand,510,Spring,Q1
+2017,1,January,India,3376,Winter,Q1
+2016,4,April,Japan,1150,Spring,Q2
+2009,1,January,India,2821,Winter,Q1
+2010,4,April,Bangladesh,822,Spring,Q2
+2008,8,August,Bangladesh,436,Monsoon,Q3
+2007,1,January,Sri Lanka,250,Winter,Q1
+2008,2,February,Japan,643,Winter,Q1
+2014,5,May,China,2819,Spring,Q2
+2012,11,November,Malaysia,580,Autumn,Q4
+2011,10,October,Australia,1033,Autumn,Q4
+2010,9,September,Japan,651,Autumn,Q3
+2012,2,February,United States,1178,Winter,Q1
+2012,9,September,United Kingdom,850,Autumn,Q3
+2007,12,December,Malaysia,352,Winter,Q4
+2005,12,December,Japan,451,Winter,Q4
+2014,12,December,Sri Lanka,422,Winter,Q4
+2018,7,July,Germany,472,Monsoon,Q3
+2015,3,March,South Korea,780,Spring,Q1
+2019,8,August,South Korea,480,Monsoon,Q3
+2006,9,September,Thailand,378,Autumn,Q3
+2020,2,February,South Korea,210,Winter,Q1
+2009,9,September,United States,1023,Autumn,Q3
+2021,10,October,Canada,133,Autumn,Q4
+2007,5,May,Canada,408,Spring,Q2
+2017,9,September,Sri Lanka,409,Autumn,Q3
+2012,10,October,France,707,Autumn,Q4
+2014,7,July,Malaysia,278,Monsoon,Q3
+2019,3,March,United States,1800,Spring,Q1
+2011,5,May,South Korea,628,Spring,Q2
+2007,10,October,Sri Lanka,380,Autumn,Q4
+2020,10,October,Australia,529,Autumn,Q4
+2010,10,October,South Korea,664,Autumn,Q4
+2011,9,September,Malaysia,295,Autumn,Q3
+2011,9,september,United Kingdom,829,Autumn,Q3
+2013,12,December,Australia,894,Winter,Q4
+2010,10,October,Thailand,685,Autumn,Q4
+2019,6,June,Canada,453,Monsoon,Q2
+2018,7,July,Singapore,284,Monsoon,Q3
+2014,4,April,Bangladesh,1163,Spring,Q2
+2016,10,October,Japan,1257,Autumn,Q4
+2005,7,July,Australia,327,Monsoon,Q3
+2017,3,March,United Kingdom,1210,Spring,Q1
+2007,2,February,India,2453,Winter,Q1
+2021,9,September,Malaysia,108,Autumn,Q3
+2008,3,March,Malaysia,470,Spring,Q1
+2016,7,July,Canada,280,Monsoon,Q3
+2012,1,January,India,,Winter,Q1
+2021,9,September,Canada,86,Autumn,Q3
+2018,9,September,China,3340,Autumn,Q3
+2010,1,January,South Korea,424,Winter,Q1
+2023,3,March,Singapore,424,Spring,Q1
+2014,6,June,Thailand,550,Monsoon,Q2
+2007,3,March,Singapore,445,Spring,Q1
+2022,2,February,India,2484,Winter,Q1
+2016,1,January,Germany,569,Winter,Q1
+2010,10,October,Australia,1105, Autumn ,Q4
+2023,7,July,Bangladesh,587,Monsoon,Q3
+2024,8,August,France,511,Monsoon,Q3
+2023,1,January,Malaysia,361,Winter,Q1
+2020,2,February,Malaysia,159,Winter,Q1
+2006,2,February,Sri Lanka,269,Winter,Q1
+2013,11,November,Australia,1195,Autumn,Q4
+2024,10,October,Australia,1818,Autumn,Q4
+2017,6,June,Japan,552,Monsoon,Q2
+2023,4,April,South Korea,953,Spring,Q2
+2017,8,August,Germany,492,Monsoon,Q3
+2019,1,January,Canada,353,Winter,Q1
+2016,3,March,Sri Lanka,521,Spring,Q1
+2020,5,May,United States,584,Spring,Q2
+2005,2,February,Canada,350,Winter,Q1
+2017,12,December,United States,1318,Winter,Q4
+2019,8,August,China,2641,Monsoon,Q3
+2011,1,January,India,2705,Winter,Q1
+2018,5,May,Singapore,578,Spring,Q2
+2021,11,November,Singapore,111,Autumn,Q4
+2024,2,February,China,3785,Winter,Q1
+2013,2,February,United Kingdom,834,Winter,Q1
+2006,5,May,United Kingdom,855,Spring,Q2
+2018,11,November,United Kingdom,1398,Autumn,Q4
+2007,9,September,China,1891,Autumn,Q3
+2007,10,October,China,2646,Autumn,Q4
+2015,5,May,France,570,Spring,Q2
+2013,12,December,China,2520,Winter,Q4
+2021,1,January,United States,280,Winter,Q1
+2018,6,June,,383,Monsoon,Q2
+2012,5,May,United States,1380,Spring,Q2
+2005,12,December,United States,unknown,Winter,Q4
+2024,3,March,Germany,1099,Spring,Q1
+2018,2,February,Canada,411,Winter,Q1
+2020,8,August,France,146,Monsoon,Q3
+2013,9,September,India,2880,Autumn,Q3
+2012,10,October,China,3514,Autumn,Q4
+2021,8,August,Germany,87,Monsoon,Q3
+2008,11, November ,Singapore,437,Autumn,Q4
+2022,2,February,France,317,Winter,Q1
+2016,9,September,China,2780,Autumn,Q3
+2023,10,October,United States,,Autumn,Q4
+2011,10,October,Japan,760,Autumn,Q4
+2015,9,September,Singapore,358,Autumn,Q3
+2007,6,June,South Korea,400,Monsoon,Q2
+2016,11,November,Singapore,470,Autumn,Q4
+2012,1,January,Thailand,478,Winter,Q1
+2009,3,March,United Kingdom,1009,Spring,Q1
+2014,10,October,China,2879,Autumn,Q4
+2007,10,October,Thailand,508,Autumn,Q4
+2008,5,May,Malaysia,363,Spring,Q2
+2016,2,February,Malaysia,478,Winter,Q1
+2011,11,November,Germany,749,Autumn,Q4
+2018,7,July,Japan,518,Monsoon,Q3
+2012,8,August,China,1524,Monsoon,Q3
+2011,5,May,Sri Lanka,427,Spring,Q2
+2013,9,September,Malaysia,393,Autumn,Q3
+2023,2,February,Japan,613,Winter,Q1
+2014,7,July,India,,Monsoon,Q3
+2006,11,November,South Korea,690,Autumn,Q4
+2012,3,March,Japan,784,,Q1
+2006,5,May,Japan,479,Spring,Q2
+2006,4,April,France,572,Spring,Q2
+2011,2,February,Japan,693,Winter,Q1
+2019,3,March,Germany,699,Spring,Q1
+2016,9,September,Germany,692,Autumn,Q3
+2023,3,March,Bangladesh,1025,Spring,Q1
+2019,8,August,Sri Lanka,389,Monsoon,Q3
+2011,9,September,Sri Lanka,414,Autumn,Q3
+2018,1,January,Canada,418,Winter,Q1
+2015,8,August,United Kingdom,649,Monsoon,Q3
+2020,7,July,Australia,163,Monsoon,Q3
+2016,7,July,South Korea,376,Monsoon,Q3
+2012,9,September,Malaysia,373,Autumn,Q3
+2011,10,October,Sri Lanka,366,Autumn,Q4
+2012,12,December, united states ,1010,Winter,Q4
+2022,2,February,China,1941,Winter,Q1
+2018,5,May,Germany,921,Spring,Q2
+2007,1,January,United States,787,Winter,Q1
+2016,10,October,Sri Lanka,575,Autumn,Q4
+2005,2,February,Japan,428,Winter,Q1
+2008,6,June,India,2051,Monsoon,Q2
+2014,10,October,Singapore,491,Autumn,Q4
+2022,4,April,Germany,480,Spring,Q2
+2006,9,September,United Kingdom,730,Autumn,Q3
+2010,12,December,Japan,485,Winter,Q4
+2008,3,March,United States,1174,Spring,Q1
+2008,11,November,France,691,Autumn,Q4
+2008,11,November,India,4045,Autumn,Q4
+2024,2,February,Bangladesh,942,Winter,Q1
+2022,2,February,United Kingdom,586,Winter,Q1
+2020,4,April,United States,512,Spring,Q2
+2013,11,November,United States,1683,Autumn,Q4
+2009,7,July,South Korea,335,Monsoon,Q3
+2011,11,November,United States,1575,Autumn,Q4
+2013,4,April,Australia,1074,Spring,Q2
+2005,6,June,South Korea,296,Monsoon,Q2
+2013,7,July,Malaysia,216,Monsoon,Q3
+2022,9,September,India,2222,Autumn,Q3
+2024,2,February,South Korea,829,Winter,Q1
+2022,11,November,France,432,Autumn,Q4
+2020,8,August,South Korea,178,Monsoon,Q3
+2010,6,June,Bangladesh,565,Monsoon,Q2
+2018,4,April,Germany,804,Spring,Q2
+2012,1,January,Australia,547,Winter,Q1
+2021,2,February,Malaysia,92,Winter,Q1
+2007,9,September,Sri Lanka,330,Autumn,Q3
+2017,6,June,Bangladesh,925,Monsoon,Q2
+2017,7,July,Bangladesh,640,Monsoon,Q3
+2006,12,December,China,1655,Winter,Q4
+2005,3,March,China,1783,Spring,Q1
+2009,4,April,Germany,659,Spring,Q2
+2014,8,August,Bangladesh,625,Monsoon,Q3
+2024,9,September,Germany,863,Autumn,Q3
+2005,8,August,United Kingdom,473,Monsoon,Q3
+2024,9,September,France,,Autumn,Q3
+2008,11,November,Bangladesh,1047,Autumn,Q4
+2010,2,February,South Korea,534,Winter,Q1
+2021,6,June,United States,203,Monsoon,Q2
+2017,4,April,France,704,Spring,Q2
+2022,11,November,United States,1190,Autumn,Q4
+2015,10,October,Malaysia,426,Autumn,Q4
+2021,2,February,South Korea,133,Winter,Q1
+2014,11,November,United States,2031,Autumn,Q4
+2022,11,November,Thailand,513,Autumn,Q4
+2006,11,November,Japan,768,Autumn,Q4
+2010,11,November,Australia,968,Autumn,Q4
+2006,4,April,Thailand,564,Spring,Q2
+2016,8,August,Singapore,250,Monsoon,Q3
+2008,9,September,Bangladesh,588,Autumn,Q3
+2009,7,July,Singapore,189,Monsoon,Q3
+2005,10,October,Japan,610,Autumn,Q4
+2020,6,June,Thailand,170,Monsoon,Q2
+2022,1,January,South Korea,404,Winter,Q1
+2013,5,May,Canada,471,Spring,Q2
+2013,3,March,Thailand,698,Spring,Q1
+2023,4,April,Germany,885,Spring,Q2
+2008,1,January,Sri Lanka,248,Winter,Q1
+2011,9,September,South Korea,563,Autumn,Q3
+2020,12,December,United Kingdom,355,Winter,Q4
+2009,12,December,United States,893,Winter,Q4
+2020,10,October,United States,632,Autumn,Q4
+2022,3,March,United States,1063,Spring,Q1
+2011,1,January,United Kingdom,818,Winter,Q1
+2014,10,October,United Kingdom,1559,Autumn,Q4
+2009,2,February,China,1444,Winter,Q1
+2016,12,December,Japan,982,Winter,Q4
+2019,1,January,Singapore,422,Winter,Q1
+2018,1,January,Malaysia,353,Winter,Q1
+2006,1,January,Singapore,243,Winter,Q1
+2012,5,May,Australia,951,Spring,Q2
+2012,2,February,China,2244,Winter,Q1
+2023,2,February,United States,1344,Winter,Q1
+2020,11,November,South Korea,372,Autumn,Q4
+2022,5,May,Thailand,430,Spring,Q2
+2008,10,October,United Kingdom,956,Autumn,Q4
+2009,11,November,France,612,Autumn,Q4
+2007,12,December,Australia,734,Winter,Q4
+2016,5,May,Sri Lanka,531,Spring,Q2
+2022,7,,Canada,202,Monsoon,Q3
+2012,9,September,Australia,791, Autumn ,Q3
+2017,9,September,Thailand,577,Autumn,Q3
+2018,8,August,United Kingdom,587,Monsoon,Q3
+2006,2,February,South Korea,335,Winter,Q1
+2010,9,September,China,1635,Autumn,Q3
+2014,10,October,Japan,949,Autumn,Q4
+2016,11,November,China,2854,Autumn,Q4
+2023,8,August,Sri Lanka,239,Monsoon,Q3
+2013,11,November,Japan,1012,Autumn,Q4
+2014,3,March,India,3605,Spring,Q1
+2008,2,February,Sri Lanka,289,Winter,Q1
+2010,3,March,Malaysia,407,Spring,Q1
+2008,6,June,United States,887,Monsoon,Q2
+2010,5,May,Thailand,526,Spring,Q2
+2013,6,June,United Kingdom,723,Monsoon,Q2
+2008,7,July,Bangladesh,397,Monsoon,Q3
+2014,1,January,United States,1233,Winter,Q1
+2008,7,July,Japan,333,Monsoon,Q3
+2024,1,January,India,4291,Winter,Q1
+2015,1,January,South Korea,587,Winter,Q1
+2016,12,December,India,2548,Winter,Q4
+2019,3,March,Japan,1323,Spring,Q1
+2024,5,May,Canada,528,Spring,Q2
+2013,8,August,Japan,536,Monsoon,Q3
+2007,7,July,Malaysia,135,Monsoon,Q3
+2006,3,March,Thailand,383,Spring,Q1
+2011,2,February,United States,1171,Winter,Q1
+2005,8,August,Australia,471,Monsoon,Q3
+2007,2,February,Bangladesh,427,Winter,Q1
+2020,3,March,Sri Lanka,168,Spring,Q1
+2023,7,July,United Kingdom,544,Monsoon,Q3
+2005,8,August,China,1146,Monsoon,Q3
+2014,5,May,France,597,Spring,Q2
+2011,7,July,India,1770,Monsoon,Q3
+2012,12,December,Germany,710,Winter,Q4
+2024,11,November,Japan,1692,Autumn,Q4
+2024,9,September,Canada,531,Autumn,Q3
+2018,12,December,Bangladesh,959,Winter,Q4
+2012,5,May,Thailand,580,Spring,Q2
+2011,7,July,Malaysia,253,Monsoon,Q3
+2009,2,February,Canada,293,Winter,Q1
+2017,3,March,Australia,1193,Spring,Q1
+2012,3,March,South Korea,784,Spring,Q1
+2016,7,July,Australia,508,Monsoon,Q3
+2013,11,November,Malaysia,458,Autumn,Q4
+2018,9,September,Bangladesh,1042,Autumn,Q3
+2021,10,October,United Kingdom,273,Autumn,Q4
+2015,4,April,Japan,1215,Spring,Q2
+2020,11,November,Sri Lanka,223,Autumn,Q4
+2019,7,July,Australia,775,Monsoon,Q3
+2009,3,March,United States,1463,Spring,Q1
+2012,10,October,Sri Lanka,456,Autumn,Q4
+2018,2,February,Thailand,590,Winter,Q1
+2011,7,July,Japan,498,Monsoon,Q3
+2011,4,April,Singapore,423,Spring,Q2
+2023,5,May,Singapore,,Spring,Q2
+2012,12,December,Thailand,543,Winter,Q4
+2024,10,October,South Korea,1039,Autumn,Q4
+2022,6,June,Malaysia,232,Monsoon,Q2
+2022,6,June,Singapore,178,Monsoon,Q2
+2009,4,April,Thailand,543,Spring,Q2
+2014,2,February,Bangladesh,657,Winter,Q1
+2021,3,March,Canada,121,Spring,Q1
+2012,2,February,Sri Lanka,345,Winter,Q1
+2013,6,June,Singapore,279,Monsoon,Q2
+2006,8,August,France,288,Monsoon,Q3
+2021,5,May,Canada,85,Spring,Q2
+2021,6,June,Malaysia,74,Monsoon,Q2
+2020,12,December,Malaysia,150,Winter,Q4
+2011,4,April,Malaysia,406,Spring,Q2
+2022,12,December,Japan,461,Winter,Q4
+2020,4,April,Bangladesh,407,Spring,Q2
+2018,8,August,Singapore,295,Monsoon,Q3
+2011,2,February,India,3336,Winter,Q1
+2006,6,June,United Kingdom,738,Monsoon,Q2
+2008,3,March,Thailand,685,Spring,Q1
+2008,12,December,Germany,486,Winter,Q4
+2007,6,June,Canada,248,Monsoon,Q2
+2008,1,January,United Kingdom,660,Winter,Q1
+2009,7,July,Canada,220,Monsoon,Q3
+2010,11,November,United Kingdom,972,Autumn,Q4
+2010,1,January,Bangladesh,637,Winter,Q1
+2023,1,January,South Korea,635,Winter,Q1
+2020,7,July,Japan,201,Monsoon,Q3
+2005,9,September,Australia,585,Autumn,Q3
+2017,9,September,Japan,985,Autumn,Q3
+2015,7,July,United Kingdom,517,Monsoon,Q3
+2014,1,January,Singapore,378,Winter,Q1
+2022,10,October,China,2550,Autumn,Q4
+2011,8,August,Bangladesh,478,Monsoon,Q3
+2019,2,February,Australia,1045,Winter,Q1
+2007,10,October,India,3651,Autumn,Q4
+2018,8,August,Canada,293,Monsoon,Q3
+2021,8,August,Sri Lanka,52,Monsoon,Q3
+2018,8,August,South Korea,467,Monsoon,Q3
+2019,12,December,Japan,825,Winter,Q4
+2021,7,July,United States,206,Monsoon,Q3
+2023,11,November,United States,unknown,Autumn,Q4
+2008,6,June,Canada,288,Monsoon,Q2
+2018,6,June,Bangladesh,683,Monsoon,Q2
+2022,8,August,France,249,Monsoon,Q3
+2017,2,February,United Kingdom,779,Winter,Q1
+2006,4,April,United States,1236,Spring,Q2
+2012,6,June,China,1890,Monsoon,Q2
+2014,7,July,United Kingdom,718,Monsoon,Q3
+2006,3,March,Malaysia,442,Spring,Q1
+2020,9,September,Malaysia,163,Autumn,Q3
+2010,4,April,Thailand,588,Spring,Q2
+2015,3,March,Malaysia,596,Spring,Q1
+2024,1,January,Malaysia,504,Winter,Q1
+2013,8,August,South Korea,427,Monsoon,Q3
+2020,7,July,India,1036,Monsoon,Q3
+2020,2,February,Germany,256,Winter,Q1
+2020,7,July,Bangladesh,,Monsoon,Q3
+2009,3,March,Singapore,513,Spring,Q1
+2017,10,October,United Kingdom,1246,Autumn,Q4
+2010,5,May,Australia,,Spring,Q2
+2020,8,August,Malaysia,112,Monsoon,Q3
+2011,11,November,China,2356,Autumn,Q4
+2024,12,December,United Kingdom,1147,Winter,Q4
+2008,4,April,France,495,Spring,Q2
+2022,9,September,United States,887,Autumn,Q3
+2012,10,October,Canada,539,Autumn,Q4
+2009,2,February,India,2419,Winter,Q1
+2011,7,July,Thailand,338,Monsoon,Q3
+2005,11,November,Malaysia,418,Autumn,Q4
+2010,8,August,Canada,272,Monsoon,Q3
+2023,7,July,Canada,253,Monsoon,Q3
+2018,3,March,Singapore,465,Spring,Q1
+2007,7,July,Canada,178,Monsoon,Q3
+2007,10,October,Singapore,416,Autumn,Q4
+2014,10,October,Thailand,785,Autumn,Q4
+2018,11,November,Thailand,800,Autumn,Q4
+2006,1,January,Germany,454,Winter,Q1
+2009,1,January,Sri Lanka,214,Winter,Q1
+2008,2,February,United Kingdom,619,Winter,Q1
+2016,1,January,Thailand,638,Winter,Q1
+2015,6,June,Japan,640,Monsoon,Q2
+2024,12,December,Thailand,747,Winter,Q4
+2023,13,March,United States,1451,Spring,Q1
+2012,9,September,India,3429,Autumn,Q3
+2016,9,September,South Korea,572,Autumn,Q3
+2018,2,February,United Kingdom,774,Winter,Q1
+2020,7,July,France,122,Monsoon,Q3
+2017,3,March,United States,1822,Spring,Q1
+2007,11,November,India,2407,Autumn,Q4
+2017,2,February,Bangladesh,984,Winter,Q1
+2006,6,June,Singapore,222,Monsoon,Q2
+2013,3,,United States,1568,Spring,Q1
+2019,12,December,Australia,997,Winter,Q4
+2006,11,November,Malaysia,446,Autumn,Q4
+2013,9,September,GERMANY,650,Autumn,Q3
+2011,8,August,Sri Lanka,269,Monsoon,Q3
+2009,2,February,United Kingdom,652,Winter,Q1
+2008,12,December,Malaysia,266,Winter,Q4
+2010,12,December,Thailand,465,Winter,Q4
+2008,9,September,Sri Lanka,331,Autumn,Q3
+2007,8,August,Sri Lanka,236,Monsoon,Q3
+2012,6,June,Canada,335,Monsoon,Q2
+2015,8,August,Germany,469,Monsoon,Q3
+2020,3,March,South Korea,351,Spring,Q1
+2016,6,June,United States,,Monsoon,Q2
+2014,8,August,Japan,371,Monsoon,Q3
+2012,8,August,Japan,483,Monsoon,Q3
+2009,12,December,Germany,560,Winter,Q4
+2006,1,January,Thailand,387,Winter,Q1
+2009,3,March,Australia,705,Spring,Q1
+2018,7,July,United Kingdom,657,Monsoon,Q3
+2010,7,July,Sri Lanka,293,Monsoon,Q3
+2011,7,July,South Korea,291,Monsoon,Q3
+2012,5,May,Sri Lanka,470,Spring,Q2
+2007,12,December,United Kingdom,748,Winter,Q4
+2007,3,March,France,490,Spring,Q1
+2015,1,January,Australia,893,Winter,Q1
+2022,4,April,Sri Lanka,360,Spring,Q2
+2022,4,April,United Kingdom,607,Spring,Q2
+2008,5,May,United Kingdom,910,Spring,Q2
+2021,10,October,Japan,211,Autumn,Q4
+2012,10,October,Australia,1389,Autumn,Q4
+2021,11,November,Bangladesh,234,Autumn,Q4
+2006,5,May,Sri Lanka,382,Spring,Q2
+2008,11,November,Sri Lanka,505,Autumn,Q4
+2017,3,March,France,667,Spring,Q1
+2013,5,May,South Korea,647,Spring,Q2
+2016,3,March,South Korea,833,Spring,Q1
+2019,8,August,Singapore,339,Monsoon,Q3
+2008,12,December,South Korea,512,Winter,Q4
+2011,1,January,Sri Lanka,268,Winter,Q1
+2016,8,August,Bangladesh,610,Monsoon,Q3
+2016,11,November,United States,1320,Autumn,Q4
+2013,5,May,France,628,Spring,Q2
+2022,4,April,South Korea,602,Spring,Q2
+2008,10,October,Singapore,465,Autumn,Q4
+2014,3,March,United States,1759,Spring,Q1
+2021,11,November,France,128,Autumn,Q4
+2023,12,December,South Korea,687,Winter,Q4
+2014,7,July,Bangladesh,536,Monsoon,Q3
+2018,7,July,Malaysia,307,Monsoon,Q3
+2017,7,,South Korea,316,Monsoon,Q3
+2024,11,November,India,6193,Autumn,Q4
+2014,4,April,United States,1643,Spring,Q2
+2019,11,November,India,5020,Autumn,Q4
+2008,4,April,Sri Lanka,444,Spring,Q2
+2006,8,August,China,1195,Monsoon,Q3
+2012,12,December,Australia,839,Winter,Q4
+2023,11,November,Singapore,463,Autumn,Q4
+2024,8,August,Australia,893,Monsoon,Q3
+2021,12,December,Australia,174,Winter,Q4
+2009,6,June,Singapore,293,Monsoon,Q2
+2008,5,May,South Korea,599,Spring,Q2
+2011,2,February,Singapore,297,Winter,Q1
+2017,8,August,Canada,298,Monsoon,Q3
+2009,8,August,Canada,260,Monsoon,Q3
+2010,3,March,France,528,Spring,Q1
+2022,3,March,Japan,565,Spring,Q1
+2020,9,September,Germany,281,Autumn,Q3
+2017,11,November,United Kingdom,973,Autumn,Q4
+2009,5,May,Thailand,701,Spring,Q2
+2016,1,January,Canada,371,Winter,Q1
+2006,12,December,France,411,Winter,Q4
+2005,12,December,Singapore,288,Winter,Q4
+2008,10,October,Japan,595,Autumn,Q4
+2017,12,December,South Korea,726,Winter,Q4
+2020,4,April,Singapore,198,Spring,Q2
+2023,7,July,Sri Lanka,319,Monsoon,Q3
+2022,9,September,Canada,227,Autumn,Q3
+2019,1,January,United States,1201,Winter,Q1
+2010,11,November,South Korea,656,Autumn,Q4
+2017,5,May,India,4176,Spring,Q2
+2017,4,April,India,5502,Spring,Q2
+2005,4,April,Singapore,425,Spring,Q2
+2019,9,September,United Kingdom,1088,Autumn,Q3
+2006,11,November,Canada,363,Autumn,Q4
+2008,1,January,India,2190,Winter,Q1
+2016,11,November,India,4922,Autumn,Q4
+2022,8,August,Sri Lanka,166,Monsoon,Q3
+2016,4,April,Malaysia,496,Spring,Q2
+2023,9,September,Thailand,788,Autumn,Q3
+2024,8,August,Japan,802,Monsoon,Q3
+2015,3,March,Japan,1028,Spring,Q1
+2023,5,May,Australia,1442,Spring,Q2
+2010,5,May,United Kingdom,628,Spring,Q2
+2022,11,November,Sri Lanka,338,Autumn,Q4
+2017,4,April,Thailand,743,Spring,Q2
+2014,2,February,France,417,Winter,Q1
+2014,7,July,Canada,280,Monsoon,Q3
+2018,11,November,China,4468,Autumn,Q4
+2024,2,February,Germany,891,Winter,Q1
+2008,7,July,Sri Lanka,217,Monsoon,Q3
+2012,7,July,South Korea,337,Monsoon,Q3
+2014,3,March,Japan,1009,Spring,Q1
+2015,12,December,Singapore,454,Winter,Q4
+2008,8,August,France,344,Monsoon,Q3
+2014,8,August,Australia,630,Monsoon,Q3
+2006,10,October,United States,1261,Autumn,Q4
+2005,11,November,Germany,800,Autumn,Q4
+2018,9,September,South Korea,593,Autumn,Q3
+2022,10,October,Canada,302,Autumn,Q4
+2018,12,December,Germany,846,Winter,Q4
+2008,3,March,France,581,Spring,Q1
+2021,8,August,Japan,133,Monsoon,Q3
+2015,12,December,Japan,635,Winter,Q4
+2007,7,July,France,301,Monsoon,Q3
+2019,1,January,United Kingdom,719,Winter,Q1
+2019,9,September,Sri Lanka,539,Autumn,Q3
+2005,10,October,South Korea,490,Autumn,Q4
+2009,3,March,China,2127,Spring,Q1
+2007,4,April,Thailand,524,Spring,Q2
+2007,7,July,South Korea,258,Monsoon,Q3
+2024,11,November,Bangladesh,1265,Autumn,Q4
+2013,6,June,Bangladesh,609,Monsoon,Q2
+2018,6,June,China,3035,Monsoon,Q2
+2010,12,December,South Korea,407,Winter,Q4
+2013,10,October,China,2932,Autumn,Q4
+2012,9,September,Japan,720,Autumn,Q3
+2024,8,August,China,3057,Monsoon,Q3
+2010,7,July,France,282,Monsoon,Q3
+2022,8,August,United Kingdom,321,Monsoon,Q3
+2019,7,July,South Korea,448,Monsoon,Q3
+2023,11,November,Australia,1344,Autumn,Q4
+2023,4,April,Japan,1210,Spring,Q2
+2006,7,July,Bangladesh,395,Monsoon,Q3
+2018,12,December,South Korea,605,Winter,Q4
+2019,12,December,Canada,494,Winter,Q4
+2018,4,April,Malaysia,646,Spring,Q2
+2024,10,October,Sri Lanka,768,Autumn,Q4
+2010,6,June,Thailand,480,Monsoon,Q2
+2010,9,September,Singapore,447,Autumn,Q3
+2021,6,June,China,628,Monsoon,Q2
+2019,4,April,Singapore,564,Spring,Q2
+2005,9,September,United Kingdom,566,Autumn,Q3
+2005,12,December,South Korea,456,Winter,Q4
+2021,10,October,Thailand,157,Autumn,Q4
+2016,1,January,Sri Lanka,360,Winter,Q1
+2020,9,September,India,1623,Autumn,Q3
+2016,2,February,India,3639,Winter,Q1
+2016,9,September,Sri Lanka,398,Autumn,Q3
+2015,4,April,Bangladesh,842,Spring,Q2
+2011,8,August,Japan,437,Monsoon,Q3
+2005,1,January,Germany,448,Winter,Q1
+2020,3,March,China,1445,Spring,Q1
+2012,8,August,Sri Lanka,249,Monsoon,Q3
+2006,2,February,Thailand,423,Winter,Q1
+2017,3,March,South Korea,719,Spring,Q1
+2007,9,September,Australia,683,Autumn,Q3
+2006,9,September,Canada,339,Autumn,Q3
+2009,8,August,Singapore,200,Monsoon,Q3
+2013,10,October,Australia,960,Autumn,Q4
+2013,12,December,South Korea,484,Winter,Q4
+2011,6,June,Thailand,377,Monsoon,Q2
+2019,10,October,Germany,732,Autumn,Q4
+2018,10,October,India,6245,Autumn,Q4
+2005,3,March,Canada,350,Spring,Q1
+2020,5,May,United Kingdom,434, Spring ,Q2
+2023,6,June,Germany,558,Monsoon,Q2
+2007,2,February,Singapore,286,Winter,Q1
+2013,2,February,France,494,Winter,Q1
+2015,7,July,India,2158,Monsoon,Q3
+2012,8,August,Germany,404,Monsoon,Q3
+2010,8,August,South Korea,346,Monsoon,Q3
+2010,5,May,Japan,871,Spring,Q2
+2016,8,August,Canada,270,Monsoon,Q3
+2011,4,April,Australia,1033,Spring,Q2
+2013,10,October,Canada,569,Autumn,Q4
+2009,11,November,Japan,675,Autumn,Q4
+2005,4,April,Canada,392,Spring,Q2
+2015,5,May,Canada,,Spring,Q2
+2015,1,January,Malaysia,411,Winter,Q1
+2021,12,December,Japan,191,Winter,Q4
+2019,9,September,Australia,1043,Autumn,Q3
+2005,1,January,China,1355,Winter,Q1
+2011,5,May,Canada,488,Spring,Q2
+2005,8,August,Sri Lanka,200,Monsoon,Q3
+2009,8,August,Bangladesh,496,Monsoon,Q3
+2009,12,December,Sri Lanka,,Winter,Q4
+2024,8,August,Germany,547,Monsoon,Q3
+2007,8,August,Germany,372,Monsoon,Q3
+2008,7,July,India,1849,Monsoon,Q3
+2024,6,June,United States,1012,Monsoon,Q2
+2015,2,February,Canada,372,Winter,Q1
+2018,12,December,China,2527,Winter,Q4
+2016,5,May,China,3197,Spring,Q2
+2017,4,April,Bangladesh,1389,Spring,Q2
+2023,5,May,India,4584,Spring,Q2
+2020,5,May,Australia,464,Spring,Q2
+2008,10,October,India,3683,Autumn,Q4
+2015,10,October,Singapore,502,Autumn,Q4
+2011,6,June,India,2128,Monsoon,Q2
+2009,1,January,United Kingdom,571,Winter,Q1
+2011,7,July,Canada,264,Monsoon,Q3
+2017,11,November,India,4174,Autumn,Q4
+2006,3,March,Germany,556,Spring,Q1
+2023,1,January,Japan,861,Winter,Q1
+2013,11,November,Sri Lanka,549,Autumn,Q4
+2017,5,May,Australia,1156,Spring,Q2
+2024,8,August,Canada,332,Monsoon,Q3
+2023,3,March,India,4564,Spring,Q1
+2022,9,September,Australia,590,Autumn,Q3
+2010,7,July,Australia,414,Monsoon,Q3
+2017,7,July,United States,1070,Monsoon,Q3
+2009,6,June,India,2162,Monsoon,Q2
+2022,9,September,China,1997,Autumn,Q3
+2008,3,March,Canada,335,Spring,Q1
+2017,11,November,Bangladesh,1049,Autumn,Q4
+2018,2,February,India,3075,Winter,Q1
+2013,12,December,Thailand,505,Winter,Q4
+2014,6,June,Malaysia,321,Monsoon,Q2
+2005,8,August,Thailand,260,Monsoon,Q3
+2006,1,January,Sri Lanka,325,Winter,Q1
+2013,4,April,Canada,534,Spring,Q2
+2010,3,March,South Korea,643,Spring,Q1
+2012,4,April,United States,1394,Spring,Q2
+2017,1,January,Germany,775,Winter,Q1
+2007,5,May,Japan,615,Spring,Q2
+2018,4,April,Japan,1090,Spring,Q2
+2016,4,April,United Kingdom,1303,Spring,Q2
+2009,9,September,South Korea,437,Autumn,Q3
+2024,9,September,India,4220,Autumn,Q3
+2021,10,October,India,943,Autumn,Q4
+2020,5,May,Germany,269,Spring,Q2
+2005,10,October,Canada,406,Autumn,Q4
+2018,8,august,Thailand,386,Monsoon,Q3
+2014,6,June,Japan,599,Monsoon,Q2
+2024,11,November,Bangladesh,1265,Autumn,Q4
+2012,5,May,China,2389,Spring,Q2
+2009,5,May,Germany,618,Spring,Q2
+2011,10,October,China,2834,Autumn,Q4
+2017,3,March,Bangladesh,925,,Q1
+2021,8,August,United States,191,Monsoon,Q3
+2012,4,April,Bangladesh,954,Spring,Q2
+2013,5,May,Sri Lanka,395,Spring,Q2
+2023,5,May,United States,1669,Spring,Q2
+2017,8,August,France,361,Monsoon,Q3
+2013,12,December,United States,966,Winter,Q4
+2006,12,december,Sri Lanka,263,Winter,Q4
+2016,3,March,Bangladesh,1196,Spring,Q1
+2023,4,April,India,3963,Spring,Q2
+2016,9,September,India,3580,Autumn,Q3
+2024,9,September,China,4601,Autumn,Q3
+2023,9,September,Germany,715,Autumn,Q3
+2017,10,October,Sri Lanka,649,Autumn,Q4
+2018,9,September,Malaysia,523,Autumn,Q3
+2019,11,November,Canada,591,Autumn,Q4
+2015,3,March,China,3725,Spring,Q1
+2021,7,July,Malaysia,63,Monsoon,Q3
+2020,1,January,Japan,273,Winter,Q1
+2011,12,December,Bangladesh,712,Winter,Q4
+2009,7,July,Thailand,341,Monsoon,Q3
+2006,12,December,Singapore,277,Winter,Q4
+2015,3,March,United States,1476,Spring,Q1
+2009,6,June,Malaysia,253,Monsoon,Q2
+2009,11,November,Thailand,604, Autumn ,Q4
+2021,7,July,Sri Lanka,70,Monsoon,Q3
+2012,6,June,Singapore,277,Monsoon,Q2
+2018,4,April,Thailand,957,Spring,Q2
+2011,3,March,Singapore,404,Spring,Q1
+2008,8,August,Australia,423,Monsoon,Q3
+2008,1,January,United States,868,Winter,Q1
+2016,11,November,Malaysia,607,Autumn,Q4
+2023,10,October,Bangladesh,1243,Autumn,Q4
+2021,8,August,Malaysia,-68,Monsoon,Q3
+2016,2,February,United Kingdom,934,Winter,Q1
+2021,6,June,United Kingdom,174,Monsoon,Q2
+2020,1,January,China,1239,Winter,Q1
+2011,8,August,United Kingdom,546,Monsoon,Q3
+2009,2,February,Australia,869,Winter,Q1
+2022,12,December,Australia,515,Winter,Q4
+2017,6,June,Australia,757,Monsoon,Q2
+2020,3,March,Thailand,288,Spring,Q1
+2009,2,February,Sri Lanka,403,Winter,Q1
+2006,12,December,Japan,556,Winter,Q4
+2013,12,December,Canada,364,Winter,Q4
+2014,11,November,United Kingdom,1238,Autumn,Q4
+2024,7,July,South Korea,523,Monsoon,Q3
+2010,2,February,Malaysia,346,Winter,Q1
+2022,5,May,Malaysia,290,Spring,Q2
+2021,1,January,Australia,196,Winter,Q1
+2015,4,April,Canada,567,Spring,Q2
+2013,8,August,China,1695,Monsoon,Q3
+2011,12,December,South Korea,538,Winter,Q4
+2018,7,July,Australia,531,Monsoon,Q3
+2009,7,July,France,287,Monsoon,Q3
+2015,4,April,France,696,Spring,Q2
+2008,4,April,South Korea,534,Spring,Q2
+2011,7,July,Australia,343,Monsoon,Q3
+2013,3,March,United Kingdom,1015,Spring,Q1
+2014,4,April,China,3932,Spring,Q2
+2009,10,October,United States,1497,Autumn,Q4
+2009,2,February,Thailand,472,Winter,Q1
+2020,7,July,United States,406,Monsoon,Q3
+2023,10,October,India,5498,Autumn,Q4
+2023,12,December,Bangladesh,862,Winter,Q4
+2010,6,June,Japan,455,Monsoon,Q2
+2016,10,October,France,766,Autumn,Q4
+2022,5,May,Bangladesh,691,Spring,Q2
+2023,7,July,Thailand,393,Monsoon,Q3
+2020,1,January,Sri Lanka,122,Winter,Q1
+2017,2,February,India,4045,Winter,Q1
+2007,6,June,Malaysia,226,Monsoon,Q2
+2009,10,October,Singapore,340,Autumn,Q4
+2011,8,August,China,1517,Monsoon,Q3
+2011,6,June,Singapore,206,Monsoon,Q2
+2011,5,May,Singapore,367,Spring,Q2
+2019,6,June,France,586,Monsoon,Q2
+2013,3,March,China,3090,Spring,Q1
+2011,4,April,China,2486,Spring,Q2
+2012,8,August,Thailand,367,Monsoon,Q3
+2019,12,December,China,3791,Winter,Q4
+2013,8,August,United States,867,Monsoon,Q3
+2019,9,September,Bangladesh,879,Autumn,Q3
+2008,7,July,Germany,315,Monsoon,Q3
+2011,9,September,France,511,Autumn,Q3
+2009,8,August,United Kingdom,434,Monsoon,Q3
+2024,3,March,China,4643,Spring,Q1
+2012,1,January,France,443,Winter,Q1
+2021,9,September,Germany,144,Autumn,Q3
+2016,5,May,South Korea,877,Spring,Q2
+2024,11,November,Germany,987,Autumn,Q4
+2010,1,January,Canada,354,Winter,Q1
+2014,12,December,France,508,Winter,Q4
+2007,2,February,United States,865,Winter,Q1
+2019,10,October,Australia,1278,Autumn,Q4
+2005,2,February,Australia,568,Winter,Q1
+2009,3,March,Bangladesh,788,Spring,Q1
+2022,1,January,United Kingdom,531,Winter,Q1
+2009,3,March,Thailand,496,Spring,Q1
+2015,8,August,Thailand,449,Monsoon,Q3
+2013,9,September,Singapore,340,Autumn,Q3
+2020,11,November,Canada,217,Autumn,Q4
+2013,2,February,Thailand,603,Winter,Q1
+2017,2,February,Japan,871,Winter,Q1
+2024,6,June,Malaysia,487,Monsoon,Q2
+2014,11,November,India,4274,Autumn,Q4
+2022,7,July,United States,487,Monsoon,Q3
+2011,12,December,China,1934,Winter,Q4
+2006,7,July,United Kingdom,369,Monsoon,Q3
+2020,2,February,China,1326,Winter,Q1
+2005,3,March,United Kingdom,875,Spring,Q1
+2009,5,May,Australia,818,Spring,Q2
+2007,11,November,Singapore,406,Autumn,Q4
+2019,6,June,Germany,855,Monsoon,Q2
+2022,5,May,Sri Lanka,359,Spring,Q2
+2024,11,November,United States,2749,Autumn,Q4
+2018,3,March,United States,1638,Spring,Q1
+2023,5,May,Japan,926,Spring,Q2
+2009,3,March,India,3784,Spring,Q1
+2021,9,September,Thailand,157,Autumn,Q3
+2021,12,December,South Korea,107,Winter,Q4
+2017,7,July,India,2095,Monsoon,Q3
+2014,7,July,Thailand,350,Monsoon,Q3
+2016,9,September,France,606,Autumn,Q3
+2014,5,May,Germany,781,Spring,Q2
+2006,11,November,France,528,Autumn,Q4
+2020,1,January,United Kingdom,340,Winter,Q1
+2010,7,July,Thailand,296,Monsoon,Q3
+2011,5,May,France,484,Spring,Q2
+2006,5,May,India,3138,Spring,Q2
+2021,11,November,Canada,139,Autumn,Q4
+2020,1,January,Malaysia,138,Winter,Q1
+2012,2,February,Japan,710,Winter,Q1
+2022,8,August,United States,537,Monsoon,Q3
+2020,7,July, canada ,111,Monsoon,Q3
+2011,10,October,South Korea,595,Autumn,Q4
+2013,6,June,Japan,585,Monsoon,Q2
+2024,4,April,South Korea,1074,Spring,Q2
+2010,3,March,Bangladesh,770,Spring,Q1
+2009,6,June,China,1793,Monsoon,Q2
+2019,12,December,France,476,Winter,Q4
+2005,6,June,SRI LANKA,215,Monsoon,Q2
+2019,9,September,Japan,927,Autumn,Q3
+2009,8,August,Australia,433,Monsoon,Q3
+2023,9,September,Singapore,458,Autumn,Q3
+2010,1,January,Japan,503,Winter,Q1
+2016,4,April,Germany,918,Spring,Q2
+2010,11,November,India,3523,Autumn,Q4
+2021,1,January,Singapore,88,Winter,Q1
+2018,6,June,United States,1074,Monsoon,Q2
+2005,12,December,Germany,493,Winter,Q4
+2017,4,April,Sri Lanka,462,Spring,Q2
+2015,11,November,Singapore,387,Autumn,Q4
+2009,9,September,Canada,330,Autumn,Q3
+2012,11,November,India,3512,Autumn,Q4
+2006,10,October,Australia,733,Autumn,Q4
+2022,4,April,France,372,Spring,Q2
+2020,3,March,Australia,,Spring,Q1
+2024,2,February,Japan,969,Winter,Q1
+2017,5,May,Canada,520,Spring,Q2
+2016,5,May,Bangladesh,1004,Spring,Q2
+2007,12,December,Thailand,435,Winter,Q4
+2018,8,August,Germany,474,Monsoon,Q3
+2009,8,August,Germany,435,Monsoon,Q3
+2018,9,September,Thailand,447,Autumn,Q3
+2011,11,November,France,672,Autumn,Q4
+2009,12,December,Thailand,451,Winter,Q4
+2012,7,July,Canada,201,Monsoon,Q3
+2012,3,March,United States,1559,Spring,Q1
+2012,7,July,Thailand,336,Monsoon,Q3
+2011,3,March,Thailand,698,Spring,Q1
+2018,8,August,Malaysia,373,Monsoon,Q3
+2022,2,February,Australia,541,Winter,Q1
+2006,9,September,Sri Lanka,312,Autumn,Q3
+2017,11,November,Sri Lanka,768,Autumn,Q4
+2023,7,July,India,2496,Monsoon,Q3
+2022,4,April,Japan,565,,Q2
+2008,5,May,Japan,783,Spring,Q2
+2006,2,February,France,325,Winter,Q1
+2009,6,June,United States,822,Monsoon,Q2
+2014,11,November,Sri Lanka,538,Autumn,Q4
+2014,7,July,Japan,438,Monsoon,Q3
+2017,4,April,Japan,1273,Spring,Q2
+2015,5,May,Malaysia,486,Spring,Q2
+2022,12,December,China,1928,Winter,Q4
+2018,3,March,Germany,1088,Spring,Q1
+2010,9,September,Thailand,400,Autumn,Q3
+2017,6,June,France,459,Monsoon,Q2
+2014,9,September,China,3099,Autumn,Q3
+2014,4,April,Canada,550,Spring,Q2
+2024,9,September,Japan,1169,Autumn,Q3
+2016,2,February,Canada,351,Winter,Q1
+2005,2,February,India,1789,Winter,Q1
+2020,11,November,Bangladesh,440,Autumn,Q4
+2014,3,March,Sri Lanka,495,Spring,Q1
+2016,8,August,Malaysia,244,Monsoon,Q3
+2022,7,July,United Kingdom,401,Monsoon,Q3
+2020,9,September,China,1098,Autumn,Q3
+2006,10,October,France,594,Autumn,Q4
+2018,4,April,Sri Lanka,619,Spring,Q2
+2017,11,November,United States,1789,Autumn,Q4
+2018,6,June,Malaysia,429,Monsoon,Q2
+2023,12,December,Japan,975,Winter,Q4
+2012,6,June,Thailand,394,Monsoon,Q2
+2020,10,October,Malaysia,212,Autumn,Q4
+2007,9,September,Japan,502,Autumn,Q3
+2010,2,February,Canada,318,Winter,Q1
+2015,9,September,Japan,737,Autumn,Q3
+2024,3,March,Japan,1339,Spring,Q1
+2024,10,October,Germany,994,Autumn,Q4
+2016,3,March,France,709,Spring,Q1
+2014,6,June,Bangladesh,613,MONSOON,Q2
+2009,9,September,Germany,623,Autumn,Q3
+2014,9,September,United States,1075,Autumn,Q3
+2006,12,December,South Korea,351,Winter,Q4
+2015,11,November,Thailand,840,Autumn,Q4
+2009,8,August,Japan,461,Monsoon,Q3
+2024,4,April,Canada,615,Spring,Q2
+2010,8,August,India,1874,Monsoon,Q3
+2010,12,December,Germany,559,Winter,Q4
+2007,2,February,Japan,508,Winter,Q1
+2011,12, December ,Singapore,402,Winter,Q4
+2005,3,March,Sri Lanka,395,Spring,Q1
+2017,10,October,South Korea,906,Autumn,Q4
+2023,7,July,China,1849,Monsoon,Q3
+2012,11,November,Thailand,808,Autumn,Q4
+2018,12,December,Australia,897,Winter,Q4
+2021,3,March,Bangladesh,248,Spring,Q1
+2007,8,August,United States,672,Monsoon,Q3
+2019,5,May,South Korea,781,Spring,Q2
+2005,8,August,Japan,413,Monsoon,Q3
+2023,5,May,Canada,385,Spring,Q2
+2022,2,February,United States,682,Winter,Q1
+2013,1,January,Malaysia,481,Winter,Q1
+2011,7,July,France,330,Monsoon,Q3
+2021,12,December,India,783,Winter,Q4
+2020,7,July,Germany,164,Monsoon,Q3
+2011,9,September,Thailand,647,Autumn,Q3
+2008,10,October,Bangladesh,738,Autumn,Q4
+2019,4,April,United States,1845,Spring,Q2
+2011,6,June,United Kingdom,681,Monsoon,Q2
+2018,1,January,Japan,885,Winter,Q1
+2006,7,July,India,1383,Monsoon,Q3
+2022,6,June,Bangladesh,416,Monsoon,Q2
+2021,5,May,United Kingdom,272,Spring,Q2
+2008,2,February,Singapore,309,Winter,Q1
+2015,3,March,Singapore,604,Spring,Q1
+2022,1,January,China,1483,Winter,Q1
+2023,1,January,Australia,846,Winter,Q1
+2022,2,February,Thailand,316,Winter,Q1
+2005,10,October,China,2378,Autumn,Q4
+2014,6,June,United States,1098,Monsoon,Q2
+2008,2,February,Germany,561,Winter,Q1
+2019,10,October,France,834,Autumn,Q4
+2017,9,September,Bangladesh,971,Autumn,Q3
+2006,10,October,Sri Lanka,336,Autumn,Q4
+2021,6,June,Singapore,64,Monsoon,Q2
+2019,8,August,Canada,251,Monsoon,Q3
+2012,8,August,Malaysia,268,Monsoon,Q3
+2016,5,May,Singapore,551,Spring,Q2
+2012,6,June,Australia,673,Monsoon,Q2
+2006,3,March,United States,1084,Spring,Q1
+2007,11,November,United Kingdom,1144,Autumn,Q4
+2015,4,April,Sri Lanka,587,Spring,Q2
+2005,8,August,South Korea,292,Monsoon,Q3
+2015,12,December,India,3596,Winter,Q4
+2023,6,June,China,2620,Monsoon,Q2
+2014,8,August,France,329,Monsoon,Q3
+2008,11,November,Australia,691,Autumn,Q4
+2016,11,November,Japan,1101,Autumn,Q4
+2024,1,January,China,4379,Winter,Q1
+2009,6,June,Sri Lanka,323,Monsoon,Q2
+2009,10,October,South Korea,710,Autumn,Q4
+2021,5,May,South Korea,220,Spring,Q2
+2015,12,December,Germany,721,Winter,Q4
+2020,11,November,Thailand,314,Autumn,Q4
+2007,9,September,United States,941,Autumn,Q3
+2008,9,September,France,454,Autumn,Q3
+2023,4,April,Canada,447,Spring,Q2
+2010,8,August,Australia,482,Monsoon,Q3
+2022,1,January,India,2084,Winter,Q1
+2005,4,April,Malaysia,409,Spring,Q2
+2011,11,November,United Kingdom,1083,Autumn,Q4
+2021,10,October,Malaysia,125,Autumn,Q4
+2013,10,October,Thailand,849,Autumn,Q4
+2009,11,November,Canada,523,Autumn,Q4
+2008,2,February,Bangladesh,570,Winter,Q1
+2011,3,March,France,501,Spring,Q1
+2014,9,September,Malaysia,443,Autumn,Q3
+2015,6,June,Singapore,329,Monsoon,Q2
+2020,8,August,Bangladesh,233,Monsoon,Q3
+2018,9,September,United States,1291,Autumn,Q3
+2022,3,March,Australia,598,Spring,Q1
+2024,8,August,Sri Lanka,339,Monsoon,Q3
+2021,2,February,Sri Lanka,93,Winter,Q1
+2008,2,February,Malaysia,269,Winter,Q1
+2013,2,February,Germany,519,Winter,Q1
+2023,11,November,Sri Lanka,612,Autumn,Q4
+2007,3,March,United States,976,Spring,Q1
+2007,6,June,India,1894,Monsoon,Q2
+2022,8,August,Malaysia,163,Monsoon,Q3
+2010,3,March,Japan,836,Spring,Q1
+2007,7,July,Thailand,272,Monsoon,Q3
+2019,4,April,France,688,Spring,Q2
+2010,11,November,Sri Lanka,406,Autumn,Q4
+2017,10,October,United States,2257,Autumn,Q4
+2016,3,March,Singapore,541,Spring,Q1
+2019,3,March,Canada,612,Spring,Q1
+2022,7,July,France,195,Monsoon,Q3
+2018,3,March,Sri Lanka,688,Spring,Q1
+2024,6,June,France,511,Monsoon,Q2
+2012,2,February,Canada,349,Winter,Q1
+2014,2,February,Sri Lanka,343,Winter,Q1
+2016,10,October,Australia,1325,Autumn,Q4
+2012,7,July,United Kingdom,568,Monsoon,Q3
+2024,5, May ,Germany,985,Spring,Q2
+2023,10,October,United Kingdom,1233,Autumn,Q4
+2021,1,January,China,459,Winter,Q1
+2018,8,August,India,2163,Monsoon,Q3
+2019,8,August,Australia,617,Monsoon,Q3
+2007,12,December,India,2274,Winter,Q4
+2005,6,June,Germany,446,Monsoon,Q2
+2008,4,,Thailand,496,Spring,Q2
+2017,12,December,Singapore,493,Winter,Q4
+2010,6,June,United States,973,Monsoon,Q2
+2016,7,July,United Kingdom,686,Monsoon,Q3
+2020,1,January,United States,477,Winter,Q1
+2022,9,September,Germany,388,Autumn,Q3
+2010,2,February,India,2399,Winter,Q1
+2008,5,May,Australia,703,Spring,Q2
+2023,2,February,United Kingdom,997,Winter,Q1
+2005,8,August,Germany,354,Monsoon,Q3
+2014,8,August,Sri Lanka,255,Monsoon,Q3
+2005,1,January,United States,657,Winter,Q1
+2014,7,July,South Korea,411,Monsoon,Q3
+2015,11,November,Japan,866,Autumn,Q4
+2015,4,April,United Kingdom,1135,Spring,Q2
+2006,5,May,Malaysia,405,Spring,Q2
+2010,1,January,Singapore,242,Winter,Q1
+2024,11,November,France,686,Autumn,Q4
+2012,3,March,Germany,734,Spring,Q1
+2018,4,April,United Kingdom,1410,Spring,Q2
+2005,9,September,Singapore,319,Autumn,Q3
+2015,7,July,Canada,276,Monsoon,Q3
+2008,9,September,United States,978,Autumn,Q3
+2005,11,November,Thailand,616,Autumn,Q4
+2014,8,August,Malaysia,289,Monsoon,Q3
+2009,10,October,Australia,1019,Autumn,Q4
+2024,9,September,South Korea,988,Autumn,Q3
+2018,5,May,Sri Lanka,628,Spring,Q2
+2020,4,April,Australia,,Spring,Q2
+2024,6,June,Canada,430,Monsoon,Q2
+2011,10,October,Bangladesh,984,Autumn,Q4
+2011,3,March,China,3078,Spring,Q1
+2006,9,September,France,359,Autumn,Q3
+2024,12,December,France,662,Winter,Q4
+2007,9,September,Malaysia,302,Autumn,Q3
+2023,1,January,Sri Lanka,388,Winter,Q1
+2013,12,December,Bangladesh,530,Winter,Q4
+2013,6,June,India,2620,Monsoon,Q2
+2020,11,November,United Kingdom,450,Autumn,Q4
+2013,2,February,United States,1230,Winter,Q1
+2016,7,July,India,2110,Monsoon,Q3
+2021,4,April,India,1108,Spring,Q2
+2018,1,January,France,524,Winter,Q1
+2016,4,April,Australia,1128,Spring,Q2
+2018,10,October,United Kingdom,1385,Autumn,Q4
+2008,5,May,Sri Lanka,385,Spring,Q2
+2012,9,September,South Korea,625,Autumn,Q3
+2020,9,September,Sri Lanka,180,Autumn,Q3
+2014,5,May,India,3643,Spring,Q2
+2009,4,April,Bangladesh,1006,Spring,Q2
+2005,12,December,Bangladesh,675,Winter,Q4
+2018,10,October,Singapore,636,Autumn,Q4
+2018,2,February,UNITED STATES,1551,Winter,Q1
+2008,9,September,Singapore,349,Autumn,Q3
+2019,4,April,Malaysia,600,Spring,Q2
+2013,7,July,France,281,Monsoon,Q3
+2006,12,December,Bangladesh,640,Winter,Q4
+2008,10,October,France,481,Autumn,Q4
+2010,3,March,United States,1225,Spring,Q1
+2008,4,April,Japan,767,Spring,Q2
+2016,2,February,Bangladesh,931,Winter,Q1
+2017,6,June,Canada,350,Monsoon,Q2
+2016,1,January,Japan,510,Winter,Q1
+2018,8,August,United States,983,Monsoon,Q3
+2013,5,May,Bangladesh,1101,Spring,Q2
+2016,6,June,South Korea,648,Monsoon,Q2
+2017,3,March,Thailand,607,Spring,Q1
+2015,8,August,Malaysia,320,Monsoon,Q3
+2008,11,November,United Kingdom,815,Autumn,Q4
+2016,9,September,Australia,883,Autumn,Q3
+2024,1,January,France,661,Winter,Q1
+2007,1,January,Malaysia,288,Winter,Q1
+2016,12,December,Bangladesh,926,Winter,Q4
+2005,2,February,China,1439,Winter,Q1
+2020,9,September,Bangladesh,305,Autumn,Q3
+2008,12,December,Japan,487,Winter,Q4
+2010,4,April,South Korea,696,Spring,Q2
+2007,7,July,Japan,476,Monsoon,Q3
+2011,12,December,Malaysia,336,Winter,Q4
+2021,4,April,Sri Lanka,116,Spring,Q2
+2012,11,November,China,3418,Autumn,Q4
+2010,3,March,Singapore,483,Spring,Q1
+2006,7,July,Malaysia,175,Monsoon,Q3
+2024,10,October,China,5794,Autumn,Q4
+2020,7,July,United Kingdom,228,Monsoon,Q3
+2019,6,June,Australia,797,Monsoon,Q2
+2006,11,November,Sri Lanka,388,Autumn,Q4
+2024,11,November,Australia,1415,Autumn,Q4
+2013,9,September,China,2453,Autumn,Q3
+2017,8,August,Singapore,217,Monsoon,Q3
+2022,6,June,Australia,391,Monsoon,Q2
+2007,8,August,United Kingdom,423,Monsoon,Q3
+2022,10,October,Bangladesh,671,Autumn,Q4
+2015,7,July,South Korea,462,Monsoon,Q3
+2020,12,December,France,186,Winter,Q4
+2022,10,October,Sri Lanka,382,Autumn,Q4
+2012,6,June,Bangladesh,708,Monsoon,Q2
+2016,9,September,United States,1434,Autumn,Q3
+2014,2,February,India,2972,Winter,Q1
+2013,8,August,Singapore,241,Monsoon,Q3
+2021,1,January,France,118,Winter,Q1
+2019,8,August,INDIA,2854,Monsoon,Q3
+2009,1,January,Singapore,284,Winter,Q1
+2024,3,March,United States,1856,Spring,Q1
+2016,4,April,Sri Lanka,517,Spring,Q2
+2024,9,September,Singapore,622,Autumn,Q3
+2008,9,September,United Kingdom,713,Autumn,Q3
+2024,11,November,South Korea,unknown,Autumn,Q4
+2005,2,February,United States,862,Winter,Q1
+2021,4,April,United States,339,Spring,Q2
+2019,5,May,Australia,1350,Spring,Q2
+2013,5,May,Singapore,448,Spring,Q2
+2011,8,August,Australia,464,Monsoon,Q3
+2019,11,November,China,4542,Autumn,Q4
+2014,1,January,South Korea,404,Winter,Q1
+2007,5,May,Thailand,595,Spring,Q2
+2013,1,January,France,394,Winter,Q1
+2005,7, July ,Malaysia,170,Monsoon,Q3
+2015,9,September,India,3819,Autumn,Q3
+2006,3,March,South Korea,411,Spring,Q1
+2008,10,October,Malaysia,361,Autumn,Q4
+2007,6,June,China,1474,Monsoon,Q2
+2007,11,November,United States,1494,Autumn,Q4
+2011,10,October,Canada,451,Autumn,Q4
+2019,2,February,China,2774,Winter,Q1
+2022,4,April,Canada,261,Spring,Q2
+2020,11,November,United States,553,Autumn,Q4
+2005,7,July,Japan,361,Monsoon,Q3
+2022,7,July,China,1392,Monsoon,Q3
+2023,6,June,Thailand,498,Monsoon,Q2
+2021,4,April,China,954,Spring,Q2
+2018,5,May,India,5365,Spring,Q2
+2018,1,January,China,2338,Winter,Q1
+2021,12,December,United Kingdom,169,Winter,Q4
+2011,5,May,Germany,606,Spring,Q2
+2024,10,October,Malaysia,619,Autumn,Q4
+2012,4,April,Australia,1019,Spring,Q2
+2021,4,April,Singapore,110,Spring,Q2
+2012,1,January,Canada,234,Winter,Q1
+2021,5,May,France,120,Spring,Q2
+2011,6,June,Sri Lanka,269,Monsoon,Q2
+2012,1,January,Bangladesh,657,Winter,Q1
+2006,12,December,Canada,,Winter,Q4
+2021,8,August,France,71,Monsoon,Q3
+2007,3,March,Australia,997,Spring,Q1
+2007,2,February,Thailand,396,Winter,Q1
+2019,7,July,India,2372,Monsoon,Q3
+2007,11,November,Thailand,516,Autumn,Q4
+2015,12,December,United Kingdom,833,Winter,Q4
+2014,5,May,United Kingdom,1112,Spring,Q2
+2006,2,February,United States,932,Winter,Q1
+2021,6,June,India,554,Monsoon,Q2
+2022,8,August,Japan,319,Monsoon,Q3
+2010,5,May,Canada,329,Spring,Q2
+2023,8,August,SINGAPORE,254,Monsoon,Q3
+2016,8,August,India,3070,Monsoon,Q3
+2007,11,November,Australia,711,Autumn,Q4
+2017,6,June,Thailand,538,Monsoon,Q2
+2012,5,May,Japan,793,Spring,Q2
+2016,9,September,Japan,967,Autumn,Q3
+2008,3,March,Australia,873,Spring,Q1
+2006,4,April,China,2017,Spring,Q2
+2009,10,October,Thailand,623,Autumn,Q4
+2020,2,February,Australia,368,Winter,Q1
+2019,11,November,United Kingdom,1254,Autumn,Q4
+2014,4,April,Malaysia,604,Spring,Q2
+2024,12,December,Sri Lanka,583,Winter,Q4
+2009,7,July,Bangladesh,527,Monsoon,Q3
+2014,5,May,Thailand,775,Spring,Q2
+2016,11,November,South Korea,794,Autumn,Q4
+2011,12,December,United States,1002,Winter,Q4
+2021,5,May,India,923,Spring,Q2
+2014,9,September,Bangladesh,906,Autumn,Q3
+2007,9,September,Bangladesh,549,Autumn,Q3
+2022,4,April,China,2445,Spring,Q2
+2022,8,August,Thailand,286,Monsoon,Q3
+2014,9,September,Singapore,363,Autumn,Q3
+2016,2,February, france ,482,Winter,Q1
+2015,11,November,Sri Lanka,432,Autumn,Q4
+2023,11,November,Germany,957,Autumn,Q4
+2010,9,September,United Kingdom,885,Autumn,Q3
+2007,8,August,Australia,465,Monsoon,Q3
+2008,10,October,China,2435,Autumn,Q4
+2006,8,August,India,2138,Monsoon,Q3
+2008,6,June,China,1532,Monsoon,Q2
+2019,9,September,Singapore,429,Autumn,Q3
+2005,5,May,United Kingdom,729,Spring,Q2
+2019,5,May,France,663,Spring,Q2
+2009,1,January,South Korea,418,Winter,Q1
+2005,6,June,Malaysia,219,Monsoon,Q2
+2022,5,May, australia ,703,Spring,Q2
+2012,10,October,Germany,951,Autumn,Q4
+2016,11,November,Thailand,885,Autumn,Q4
+2016,3,March,Malaysia,683,Spring,Q1
+2006,10,October,Malaysia,448,Autumn,Q4
+2022,10,October,South Korea,570,Autumn,Q4
+2017,11,November,Canada,672,Autumn,Q4
+2017,1,January,United States,1185,Winter,Q1
+2006,9,September,United States,890,Autumn,Q3
+2011,1,January,France,396,Winter,Q1
+2011,2,February,Sri Lanka,385,Winter,Q1
+2014,10,October,Australia,1202,Autumn,Q4
+2013,6,June,United States,1013,Monsoon,Q2
+2016,11,November,United Kingdom,1432,Autumn,Q4
+2013,3,March,Bangladesh,1058,Spring,Q1
+2008,11,November,United States,1097,Autumn,Q4
+2012,11,November,Australia,1114,Autumn,Q4
+2010,12,December,Singapore,298,Winter,Q4
+2017,8,August,India,3072,Monsoon,Q3
+2019,5,May,Japan,1331,Spring,Q2
+2024,10,October,United Kingdom,1465,Autumn,Q4
+2017,6,June,Malaysia,363,Monsoon,Q2
+2011,4,April,India,3431,Spring,Q2
+2014,5,May,Australia,841,Spring,Q2
+2011,2,February,Canada,356,Winter,Q1
+2023,5,May,Germany,744,Spring,Q2
+2017,11,November,South Korea,904,Autumn,Q4
+2022,10,October,Thailand,534,Autumn,Q4
+2006,7,July,Germany,384,Monsoon,Q3
+2010,4,April,India,2947,Spring,Q2
+2019,11,November,France,831,Autumn,Q4
+2014,11,November,Canada,529,Autumn,Q4
+2012,6,June,France,463,Monsoon,Q2
+2019,5,May,Bangladesh,946,Spring,Q2
+2020,3,March,Singapore,184,Spring,Q1
+2017,1,January,South Korea,642,Winter,Q1
+2010,8,August,Bangladesh,468,Monsoon,Q3
+2010,6,June,Germany,489,Monsoon,Q2
+2008,3,March,United Kingdom,784,Spring,Q1
+2021,11,November,Thailand,165,Autumn,Q4
+2008,6,June,Japan,525,Monsoon,Q2
+2021,2,February,Germany,161,Winter,Q1
+2020,12,December,South Korea,302,Winter,Q4
+2018,9,September,SRI LANKA,546,Autumn,Q3
+2013,7,July,Bangladesh,457,Monsoon,Q3
+2018,12,December,United Kingdom,1242,Winter,Q4
+2021,7,July,Germany,89,Monsoon,Q3
+2023,11,November,South Korea,871,Autumn,Q4
+2020,1,January,Canada,102,Winter,Q1
+2023,3,March,Sri Lanka,509,Spring,Q1
+2015,11,November,China,3183,Autumn,Q4
+2023,10,October,Thailand,1044,Autumn,Q4
+2006,7,July,Canada,211,Monsoon,Q3
+2022,1,January,Singapore,240,Winter,Q1
+2024,2,February,Singapore,389,Winter,Q1
+2005,2,February,Canada,350,Winter,Q1
+2014,12,December,India,3799,Winter,Q4
+2007,8,August,Singapore,218,Monsoon,Q3
+2009,4,April,United States,1502,Spring,Q2
+2017,5,May,Germany,889,Spring,Q2
+2020,2,February,Canada,137,Winter,Q1
+2012,9,September,Thailand,552,Autumn,Q3
+2006,5,May,Bangladesh,716,Spring,Q2
+2021,5,May,Bangladesh,189,Spring,Q2
+2018,11,November,United States,1870,Autumn,Q4
+2021,2,February,Canada,78,Winter,Q1
+2021,11,November,Malaysia,121,Autumn,Q4
+2019,3,March,United Kingdom,1330,Spring,Q1
+2018,11,November,South Korea,1152,Autumn,Q4
+2005,11,November,Canada,452,Autumn,Q4
+2005,2,February,Singapore,251,Winter,Q1
+2018,12,December,Canada,433,Winter,Q4
+2020,9,September,Japan,328,Autumn,Q3
+2017,7,July,France,423,Monsoon,Q3
+2010,8,August,United States,795,Monsoon,Q3
+2016,5,May,Germany,615,Spring,Q2
+2020,10,October,Canada,237,Autumn,Q4
+2005,3,March,South Korea,601,Spring,Q1
+2006,9,September,Malaysia,297,Autumn,Q3
+2024,7,July,Canada,374,Monsoon,Q3
+2023,12,December,Malaysia,465,Winter,Q4
+2008,12,December,Thailand,413,Winter,Q4
+2009,5,May,Malaysia,390,Spring,Q2
+2014,9,September,Germany,761,Autumn,Q3
+2006,6,June,Malaysia,267,Monsoon,Q2
+2009,8,August,South Korea,364,Monsoon,Q3
+2005,11,November,China,1943,Autumn,Q4
+2023,2,February,China,3273,Winter,Q1
+2010,7,July,China,1585,Monsoon,Q3
+2006,12,December,Australia,656,Winter,Q4
+2014,12,December,United States,949,Winter,Q4
+2024,2,February,United States,1528,Winter,Q1
+2010,10,October,Japan,786,Autumn,Q4
+2011,9,September,United States,1192,Autumn,Q3
+2017,7,July,Malaysia,302,Monsoon,Q3
+2015,8,August,Australia,718,Monsoon,Q3
+2009,11,November,United Kingdom,1010,Autumn,Q4
+2005,9,September,Canada,289,Autumn,Q3
+2006,5,May,Thailand,404,Spring,Q2
+2019,11,November,Bangladesh,1431,Autumn,Q4
+2015,10,October,China,4308,Autumn,Q4
+2014,3,March,Canada,460,Spring,Q1
+2013,2,February,Singapore,334,Winter,Q1
+2018,2,February,South Korea,684,Winter,Q1
+2012,12,December,China,2386,Winter,Q4
+2011,2,February,China,2237,Winter,Q1
+2011,1,January,Canada,331,Winter,Q1
+2019,5,May,India,4440,Spring,Q2
+2010,1,January,Australia,583,Winter,Q1
+2018,10,October,United States,2508,Autumn,Q4
+2016,5,May,United States,2008,Spring,Q2
+2024,7,July,Australia,755,Monsoon,Q3
+2008,7,July,Canada,254,Monsoon,Q3
+2012,12,December,India,2947,Winter,Q4
+2005,6,June,France,306,Monsoon,Q2
+2022,6,June,South Korea,322,Monsoon,Q2
+2019,7,July,Germany,,Monsoon,Q3
+2016,11,November,Sri Lanka,533,Autumn,Q4
+2005,3,March,Singapore,397,Spring,Q1
+2022,3,March,Bangladesh,595,Spring,Q1
+2019,7,July,Singapore,336,Monsoon,Q3
+2014,6,June,Sri Lanka,345,Monsoon,Q2
+2007,8,August,China,1257,Monsoon,Q3
+2023,11,November,Bangladesh,976,Autumn,Q4
+2013,9,September,France,521,Autumn,Q3
+2019,7,July,United States,907,Monsoon,Q3
+2011,5,May,China,2409,Spring,Q2
+2017,12,December,Malaysia,458,Winter,Q4
+2019,4,April,Canada,639,Spring,Q2
+2013,2,February,Thailand,603,Winter,Q1
+2013,11,November,Germany,942,Autumn,Q4
+2022,11,November,India,2758,Autumn,Q4
+2023,12,December,Thailand,578,Winter,Q4
+2024,9,September,Bangladesh,1146,Autumn,Q3
+2023,6,June,Singapore,336,Monsoon,Q2
+2021,10,October,Sri Lanka,122,Autumn,Q4
+2005,2,February,Sri Lanka,273,Winter,Q1
+2010,11,November,Bangladesh,1046,Autumn,Q4
+2005,11,November,United Kingdom,1111,Autumn,Q4
+2024,12,December,Germany,723,Winter,Q4
+2024,1,January,United States,1546,Winter,Q1
+2020,3,March,Germany,324,Spring,Q1
+2005,6,June,Japan,454,Monsoon,Q2
+2009,3,March,Germany,707,Spring,Q1
+2008,6,June,Thailand,440,Monsoon,Q2
+2008,8,August,Canada,236,Monsoon,Q3
+2011,8,August,Thailand,358,Monsoon,Q3
+2014,7,July,France,289,Monsoon,Q3
+2009,10,October,Bangladesh,1093,Autumn,Q4
+2017,9,September,United States,1439,Autumn,Q3
+2015,12,December,Sri Lanka,355,Winter,Q4
+2022,12,December,Germany,394,Winter,Q4
+2005,1,January,France,359,Winter,Q1
+2023,9,September,Malaysia,362,Autumn,Q3
+2019,6,June,South Korea,562,Monsoon,Q2
+2011,1,January,South Korea,446,Winter,Q1
+2022,11,November,South Korea,544,Autumn,Q4
+2021,3,March,United States,354,Spring,Q1
+2013,11,November,Bangladesh,1173,Autumn,Q4
+2014,1,January,Sri Lanka,313,Winter,Q1
+2021,5,May,Australia,188,Spring,Q2
+2015,3,March,Bangladesh,806,Spring,Q1
+2009,7,July,Sri Lanka,235,Monsoon,Q3
+2007,1,January,Thailand,387,Winter,Q1
+2018,10,October,Canada,627,Autumn,Q4
+2015,11,November,Malaysia,603,Autumn,Q4
+2013,10,October,Malaysia,401,Autumn,Q4
+2014,3,March,France,685,Spring,Q1
+2018,9,September,United Kingdom,1074,Autumn,Q3
+2014,12,December,Thailand,611,Winter,Q4
+2023,6,June,Bangladesh,727,Monsoon,Q2
+2021,2,February,India,957,Winter,Q1
+2021,9,September,Sri Lanka,82,Autumn,Q3
+2005,7,July,China,1179,Monsoon,Q3
+2010,3,March,Canada,435,Spring,Q1
+2012,6,June,Malaysia,290,Monsoon,Q2
+2005,9,September,India,2249,Autumn,Q3
+2023,9,September,Canada,315,Autumn,Q3
+2023,2,February,Australia,921,Winter,Q1
+2024,11,November,Malaysia,660,Autumn,Q4
+2016,9,September,Thailand,682,Autumn,Q3
+2012,6,June,United States,1010,Monsoon,Q2
+2011,9,September,Germany,429,Autumn,Q3
+2014,1,January,China,2224,Winter,Q1
+2009,6,June,Japan,627,Monsoon,Q2
+2008,2,February,United States,930,Winter,Q1
+2013,12,December,France,512,Winter,Q4
+2020,12,December,Singapore,157,Winter,Q4
+2007,8,August,France,279,Monsoon,Q3
+2010,1,January,United Kingdom,745,Winter,Q1
+2012,3,March,France,566,Spring,Q1
+2017,5,May,United States,1345,Spring,Q2
+2009,6,June,Germany,446,Monsoon,Q2
+2021,7,July,Singapore,62,Monsoon,Q3
+2006,7,July,Thailand,340,Monsoon,Q3
+2021,2,February,France,114,Winter,Q1
+2018,4,April,Australia,1143,Spring,Q2
+2020,7,July,South Korea,163,Monsoon,Q3
+2007,12,December,Sri Lanka,289,Winter,Q4
+2021,9,September,India,804,Autumn,Q3
+2024,6,June,Japan,1036,Monsoon,Q2
+2011,7,July,United States,824,Monsoon,Q3
+2013,4,April,Thailand,unknown,Spring,Q2
+2023,7,July,Japan,684,Monsoon,Q3
+2005,5,May,Singapore,363,Spring,Q2
+2008,4,April,India,3654,Spring,Q2
+2022,4,April,United States,1184,Spring,Q2
+2008,4,April,Singapore,405,Spring,Q2
+2020,5,May,Singapore,202,Spring,Q2
+2011,9,September,China,2032,Autumn,Q3
+2015,6,June,South Korea,470,Monsoon,Q2
+2023,9,September,France,484,Autumn,Q3
+2016,8,August,Australia,529,Monsoon,Q3
+2010,9,September,Sri Lanka,379,Autumn,Q3
+2013,7,July,Australia,548,Monsoon,Q3
+2013,3,March,Sri Lanka,380,Spring,Q1
+2017,10,October,Germany,998,Autumn,Q4
+2015,6,June,United Kingdom,829,Monsoon,Q2
+2007,6,June,Germany,507,Monsoon,Q2
+2020,1,January,Australia,273,Winter,Q1
+2014,3,March,Thailand,689,Spring,Q1
+2010,3,March,Thailand,479,Spring,Q1
+2022,7,July,Japan,353,Monsoon,Q3
+2010,9,September,Canada,270,Autumn,Q3
+2016,6,June,Singapore,312,Monsoon,Q2
+2012,4,April,South Korea,903,Spring,Q2
+2017,2,February,France,498,Winter,Q1
+2018,8,August,China,1889,Monsoon,Q3
+2012,6,June,Japan,505,Monsoon,Q2
+2024,4,April,United States,2175,Spring,Q2
+2009,6,June,South Korea,399,Monsoon,Q2
+2024,6,June,United Kingdom,1019,Monsoon,Q2
+2008,7,July,Singapore,180,Monsoon,Q3
+2006,10,October,India,3373,Autumn,Q4
+2007,4,April,United States,1009,Spring,Q2
+2009,8,August,China,1530,Monsoon,Q3
+2024,8,august,Malaysia,347,Monsoon,Q3
+2008,10,October,Thailand,528,Autumn,Q4
+2017,3,March,Sri Lanka,579,Spring,Q1
+2007,4,April,France,514,Spring,Q2
+2006,9,September,China,1856,Autumn,Q3
+2018,6,June,Thailand,636,Monsoon,Q2
+2006,11,November,Singapore,405,Autumn,Q4
+2019,7,July,China,2226,Monsoon,Q3
+2017,5,May,Bangladesh,1036,Spring,Q2
+2021,9,September,China,625,Autumn,Q3
+2005,9,September,Bangladesh,655,Autumn,Q3
+2006,12,December,United Kingdom,711,Winter,Q4
+2007,5,May,Bangladesh,804,Spring,Q2
+2024,1,January,Japan,1099,Winter,Q1
+2013,7,July,United States,897,Monsoon,Q3
+2020,2,February,Bangladesh,294,Winter,Q1
+2016,12,December,China,2540,Winter,Q4
+2006,5,May,Germany,677,Spring,Q2
+2009,9,September,France,355,Autumn,Q3
+2015,12,December,France,550,Winter,Q4
+2024,2,February,Australia,1084,Winter,Q1
+2005,7,July,United States,643,Monsoon,Q3
+2018,3,March,Thailand,811,Spring,Q1
+2006,8,August,United Kingdom,473,Monsoon,Q3
+2005,11,November,Sri Lanka,464,Autumn,Q4
+2014,1,January,Canada,289,Winter,Q1
+2021,1,January,United Kingdom,184,Winter,Q1
+2017,10,October,China,4566,Autumn,Q4
+2012,1,January,Sri Lanka,353,Winter,Q1
+2015,12,December,China,2889,Winter,Q4
+2015,3,March,India,3597,Spring,Q1
+2017,5,May,Singapore,468,Spring,Q2
+2019,9,September,India,3440,Autumn,Q3
+2014,11,November,Australia,1104,Autumn,Q4
+2006,11,November,Bangladesh,1016,Autumn,Q4
+2012,11,November,United States,1232,Autumn,Q4
+2019,4,April,China,5195,Spring,Q2
+2005,3,March,Germany,569,Spring,Q1
+2024,2,February,United Kingdom,909,Winter,Q1
+2022,8,August,Germany,279,Monsoon,Q3
+2011,8,August,Germany,367,Monsoon,Q3
+2005,3,March,Australia,726,Spring,Q1
+2005,11,November,United States,1344,Autumn,Q4
+2007,4,April,China,2969,Spring,Q2
+2016,3,March,Germany,846,Spring,Q1
+2017,8,August,Thailand,381,Monsoon,Q3
+2021,7,July,India,441,Monsoon,Q3
+2010,3,March,Australia,1085,Spring,Q1
+2007,8,August,India,1818,Monsoon,Q3
+2019,4,April,South Korea,1000,Spring,Q2
+2006,1,January,Japan,564,Winter,Q1
+2007,1,January,China,1457,Winter,Q1
+2019,11,November,Sri Lanka,719,Autumn,Q4
+2012,9,September,Germany,468,Autumn,Q3
+2022,10,October,Malaysia,388,Autumn,Q4
+2019,10,October,South Korea,1150,Autumn,Q4
+2007,3,March,Japan,743,Spring,Q1
+2018,10,October,China,4521,Autumn,Q4
+2019,2,February,South Korea,800,Winter,Q1
+2019,11,November,United States,1937,Autumn,Q4
+2007,4,April,India,3509,Spring,Q2
+2021,5,May,Japan,255,Spring,Q2
+2005,5,May,United States,1080,Spring,Q2
+2014,3,March,Singapore,500,,Q1
+2013,11,November,United Kingdom,1604,Autumn,Q4
+2020,10,October,Singapore,174,Autumn,Q4
+2021,11,November,South Korea,249,Autumn,Q4
+2008,6,June,Singapore,278,Monsoon,Q2
+2015,2,February,United States,1495,Winter,Q1
+2009,11,November,Germany,770,Autumn,Q4
+2022,3,March,United Kingdom,750,Spring,Q1
+2012,9,September,France,541,Autumn,Q3
+2008,12,December,Singapore,324,Winter,Q4
+2024,5,May,United States,2221,Spring,Q2
+2011,4,April,Japan,881, Spring ,Q2
+2013,3,March,Japan,970,Spring,Q1
+2013,9,September,Sri Lanka,417,Autumn,Q3
+2009,10,October,Canada,343,Autumn,Q4
+2012,4,April,China,2873,Spring,Q2
+2014,8,August,India,2366,Monsoon,Q3
+2022,2,February,Canada,245,Winter,Q1
+2013,9,September,Canada,371,Autumn,Q3
+2012,7,July,Sri Lanka,213,Monsoon,Q3
+2023,1,January,China,2454,Winter,Q1
+2015,6,June,France,459,Monsoon,Q2
+2008,3,March,Sri Lanka,471,Spring,Q1
+2014,8,August,Singapore,244,Monsoon,Q3
+2007,5,May,South Korea,560,Spring,Q2
+2013,12,December,Japan,584,Winter,Q4
+2023,8,August,Australia,560,Monsoon,Q3
+2021,6,June,Germany,121,Monsoon,Q2
+2022,9,September,South Korea,326,Autumn,Q3
+2016,12,December,Canada,425,Winter,Q4
+2021,7,July,Thailand,91,Monsoon,Q3
+2016,11,November,Australia,1253,Autumn,Q4
+2020,10,October,Bangladesh,405,Autumn,Q4
+2010,12,December,Sri Lanka,329,Winter,Q4
+2016,7,July,France,378,Monsoon,Q3
+2017,12,December,Germany,717,Winter,Q4
+2024,7,July,Germany,453,Monsoon,Q3
+2019,7,July,Canada,316,Monsoon,Q3
+2009,7,July,Germany,344,Monsoon,Q3
+2019,8,August,Thailand,460,Monsoon,Q3
+2014,8,August,China,1894,Monsoon,Q3
+2020,2,February,Singapore,151,Winter,Q1
+2012,7,July,Bangladesh,513,Monsoon,Q3
+2020,5,May,Japan,487,Spring,Q2
+2012,5,May,France,659,Spring,Q2
+2010,9,September,Australia,688,Autumn,Q3
+2005,7,July,Canada,210,Monsoon,Q3
+2020,3,March,France,267,Spring,Q1
+2018,9,September,India,3572,Autumn,Q3
+2021,11,November,Sri Lanka,132,Autumn,Q4
+2020,6,June,Canada,115,Monsoon,Q2
+2007,1,January,India,2534,Winter,Q1
+2022,11,November,Germany,498,Autumn,Q4
+2017,10,October,France,695,Autumn,Q4
+2011,12,December,India,2783,Winter,Q4
+2013,2,February,Japan,643,Winter,Q1
+2019,2,February,Sri Lanka,451,Winter,Q1
+2016,12,December,United States,1217,Winter,Q4
+2019,4,April,Bangladesh,1102,Spring,Q2
+2022,8,August,India,1490,Monsoon,Q3
+2017,6,June,Sri Lanka,400,Monsoon,Q2
+2015,7,July,Bangladesh,513,Monsoon,Q3
+2024,4,April,China,5041,Spring,Q2
+2008,1,January,Singapore,280,Winter,Q1
+2017,10,October,India,4789,Autumn,Q4
+2006,6,June,United States,891,Monsoon,Q2
+2021,11,November,Australia,245,Autumn,Q4
+2005,11,November,Japan,593,Autumn,Q4
+2011,8,August,Canada,196,Monsoon,Q3
+2017,12,December,Sri Lanka,437,Winter,Q4
+2014,2,February,United Kingdom,,Winter,Q1
+2010,4,April,France,618,Spring,Q2
+2006,12,December,India,2088,Winter,Q4
+2005,10,October,Singapore,350,Autumn,Q4
+2024,4,April,Thailand,1075,Spring,Q2
+2019,3,March,South Korea,970,Spring,Q1
+2015,9,September,Australia,1032,Autumn,Q3
+2018,2,February,Japan,734,Winter,Q1
+2024,11,November,Canada,680,Autumn,Q4
+2021,2,February,United Kingdom,179,Winter,Q1
+2007,11,November,Sri Lanka,426,Autumn,Q4
+2013,9,September,United States,1167,Autumn,Q3
+2005,8,August,,1687,Monsoon,Q3
+2007,10,October,United States,1433,Autumn,Q4
+2014,2,February,Canada,411,Winter,Q1
+2017,5,May,United Kingdom,1138,Spring,Q2
+2005,4,April,South Korea,564,Spring,Q2
+2019,2,February,Germany,780,Winter,Q1
+2006,4,April,Germany,658,Spring,Q2
+2008,12,December,France,340,Winter,Q4
+2006,8,August,Thailand,335,Monsoon,Q3
+2008,9,September,Japan,555,Autumn,Q3
+2019,2,February,United States,1290,Winter,Q1
+2015,2,February,Australia,849,Winter,Q1
+2007,10,October,Bangladesh,642,Autumn,Q4
+2018,6,June,Sri Lanka,408,Monsoon,Q2
+2016,6,June,Sri Lanka,352,Monsoon,Q2
+2005,10,October,United Kingdom,926,Autumn,Q4
+2015,4,April,Malaysia,616,Spring,Q2
+2005,10,October,United States,1158,Autumn,Q4
+2013,1,January,India,3437,Winter,Q1
+2005,7,July,Sri Lanka,175,Monsoon,Q3
+2020,4,April,Malaysia,200,Spring,Q2
+2013,7,July,China,1988,Monsoon,Q3
+2006,8,August,Bangladesh,347,Monsoon,Q3
+2010,4,April,United States,1487,Spring,Q2
+2010,12,December,United States,807,Winter,Q4
+2005,8,August,Singapore,207,Monsoon,Q3
+2009,4,April,France,663,Spring,Q2
+2008,2,February,China,1610,Winter,Q1
+2014,4,April,France,751,Spring,Q2
+2015,7,July,Malaysia,241,Monsoon,Q3
+2015,10,October,France,665,Autumn,Q4
+2023,2,February,Malaysia,400,Winter,Q1
+2017,11,November,China,3199,Autumn,Q4
+2023,12,December,United States,1659,Winter,Q4
+2013,1,January,United Kingdom,787,Winter,Q1
+2018,9,September,Singapore,439,Autumn,Q3
+2010,8,August,Sri Lanka,232,Monsoon,Q3
+2014,1,January,Japan,692,Winter,Q1
+2015,4,April,Thailand,854,Spring,Q2
+2009,12,December,Australia,785,Winter,Q4
+2023,12,December,Sri Lanka,352,Winter,Q4
+2012,8,August,Canada,239,Monsoon,Q3
+2013,8,August,Germany,381,Monsoon,Q3
+2005,5,May,Canada,359,Spring,Q2
+2023,1,January,India,3656,Winter,Q1
+2009,12,December,China,1903,Winter,Q4
+2013,5,May,Germany,750,Spring,Q2
+2014,7,July,Singapore,295,Monsoon,Q3
+2005,9,September,South Korea,342,Autumn,Q3
+2007,8,August,Canada,246,Monsoon,Q3
+2023,7,July,Australia,475,Monsoon,Q3
+2010,1,January,Germany,420,Winter,Q1
+2019,5,May,Malaysia,733,Spring,Q2
+2005,2,February,Bangladesh,711,Winter,Q1
+2023,7,July,Germany,448,Monsoon,Q3
+2014,12,December,Bangladesh,585,Winter,Q4
+2014,9,September,Australia,929,Autumn,Q3
+2013,5,May,United Kingdom,848,Spring,Q2
+2008,8,August,Malaysia,209,Monsoon,Q3
+2024,6,June,Germany,715,Monsoon,Q2
+2009,5,May,India,2659,Spring,Q2
+2022,8,August,Singapore,170,Monsoon,Q3
+2012,4,April,India,4210,Spring,Q2
+2020,8,August,Australia,241,Monsoon,Q3
+2017,9,September,Singapore,492,Autumn,Q3
+2022,6,June,India,1694,Monsoon,Q2
+2021,11,November,India,1131,Autumn,Q4
+2021,6,June,South Korea,111,Monsoon,Q2
+2013,7,July,Japan,465,Monsoon,Q3
+2008,10,October,Sri Lanka,489,Autumn,Q4
+2005,9,September,Sri Lanka,283,Autumn,Q3
+2014,6,June,China,2045,Monsoon,Q2
+2005,10,October,Thailand,548,Autumn,Q4
+2021,2,February,Australia,196,Winter,Q1
+2023,10,October,Malaysia,527,Autumn,Q4
+2015,1,January,Singapore,321,Winter,Q1
+2015,2,February,Sri Lanka,397,Winter,Q1
+2017,5,May,Malaysia,558,Spring,Q2
+2020,7,July,Malaysia,105,Monsoon,Q3
+2009,3,March,Malaysia,318,Spring,Q1
+2024,9,September,Sri Lanka,536,Autumn,Q3
+2006,7,,Singapore,228,Monsoon,Q3
+2010,7,July,Canada,191,Monsoon,Q3
+2016,1,January,Malaysia,319,Winter,Q1
+2006,3,March,China,2251,Spring,Q1
+2009,6,June,Bangladesh,465,Monsoon,Q2
+2005,5,May,India,2705,Spring,Q2
+2020,6,June,Japan,229,Monsoon,Q2
+2011,10,October,France,643,Autumn,Q4
+2019,12,December,Malaysia,487,Winter,Q4
+2022,6,June,Canada,206,Monsoon,Q2
+2008,4,April,Bangladesh,932,Spring,Q2
+2015,6,June,Germany,549,Monsoon,Q2
+2006,2,February,Malaysia,287,Winter,Q1
+2019,11,November,Germany,1229,Autumn,Q4
+2017,1,January,China,2835,Winter,Q1
+2012,5,May,Germany,857,Spring,Q2
+2008,11,November,Germany,904,Autumn,Q4
+2018,7,July,France,440,Monsoon,Q3
+2006,7,July,Australia,418,Monsoon,Q3
+2018,9,September,France,564,Autumn,Q3
+2024,7,July,Bangladesh,894,Monsoon,Q3
+2014,8,August,South Korea,379,Monsoon,Q3
+2021,3,March,Singapore,108,Spring,Q1
+2022,6,June,Germany,363,Monsoon,Q2
+2013,7,July,Canada,262,Monsoon,Q3
+2021,4,April,South Korea,162,Spring,Q2
+2013,3,March,Australia,1105,Spring,Q1
+2023,10,October,South Korea,895,Autumn,Q4
+2016,12,December,Sri Lanka,340,Winter,Q4
+2023,10,October,Japan,1171,Autumn,Q4
+2013,5,May,Japan,798,Spring,Q2
+2019,9,September,Malaysia,489,Autumn,Q3
+2015,12,December,Bangladesh,1024,Winter,Q4
+2017,4,April,China,3777,Spring,Q2
+2023,11,November,United Kingdom,1052,Autumn,Q4
+2021,2,February,Thailand,95,Winter,Q1
+2009,3,March,Japan,759,Spring,Q1
+2018,1,January,Sri Lanka,435,Winter,Q1
+2024,7,July,France,439,Monsoon,Q3
+2020,12,December,Bangladesh,382,Winter,Q4
+2009,2,February,Malaysia,336,Winter,Q1
+2014,1,January,United Kingdom,785,Winter,Q1
+2018,2,February,Germany,594,Winter,Q1
+2006,7,July,United States,557,Monsoon,Q3
+2007,6,June,Australia,609,Monsoon,Q2
+2011,1,January,Japan,464,Winter,Q1
+2011,4,April,United States,1548,Spring,Q2
+2014,3,March,United Kingdom,971,Spring,Q1
+2019,5,May,Sri Lanka,473,Spring,Q2
+2018,10,October,Germany,1128,Autumn,Q4
+2012,7,July,Japan,434,,Q3
+2017,2,February,Singapore,345,Winter,Q1
+2009,6,June,Canada,317,Monsoon,Q2
+2020,8,August,Canada,106,Monsoon,Q3
+2021,7,July,United Kingdom,152,Monsoon,Q3
+2016,12,December,Australia,838,Winter,Q4
+2015,5,May,United Kingdom,1153,Spring,Q2
+2008,12,December,United Kingdom,590,Winter,Q4
+2022,9,September,United Kingdom,421,Autumn,Q3
+2010,8,August,Germany,364,Monsoon,Q3
+2006,1,January,China,1709,Winter,Q1
+2009,12,December,Singapore,393,Winter,Q4
+2020,12,December,Canada,173,Winter,Q4
+2012,11,November,South Korea,683,Autumn,Q4
+2014,11,November,South Korea,746,Autumn,Q4
+2010,1,January,United States,994,Winter,Q1
+2016,1,January,France,448,Winter,Q1
+2019,2,February,Singapore,446,Winter,Q1
+2021,10,October,Germany,205,Autumn,Q4
+2018,12,December,Thailand,604,Winter,Q4
+2007,11,November,Bangladesh,833,Autumn,Q4
+2007,4,April,Japan,716,Spring,Q2
+2020,4,April,Canada,174,Spring,Q2
+2015,3,March,France,635,Spring,Q1
+2015,10,October,United Kingdom,1387,Autumn,Q4
+2011,6,June,Canada,,Monsoon,Q2
+2005,9,September,United States,924,Autumn,Q3
+2008,4,April,United Kingdom,886,Spring,Q2
+2009,10,October,United Kingdom,1213,Autumn,Q4
+2018,5,May,Japan,1044,Spring,Q2
+2017,11,November,Malaysia,598,Autumn,Q4
+2022,11,November,Malaysia,349,Autumn,Q4
+2007,3,March,India,2803,Spring,Q1
+2008,12,December,Sri Lanka,361,Winter,Q4
+2016,1,January,India,3881,Winter,Q1
+2024,4,April,Australia,1649,Spring,Q2
+2007,3,March,Malaysia,452,Spring,Q1
+2008,11,November,Japan,759,Autumn,Q4
+2009,6,June,France,405,Monsoon,Q2
+2015,1,January,Thailand,472,Winter,Q1
+2015,7,July,Thailand,396,Monsoon,Q3
+2010,5,May,China,2625,Spring,Q2
+2005,2,February,Thailand,,Winter,Q1
+2011,5,May,Australia,1109,Spring,Q2
+2021,9,September,United Kingdom,152,Autumn,Q3
+2008,5,May,Thailand,561,Spring,Q2
+2016,11,November,France,779,Autumn,Q4
+2014,6,June,Singapore,344,Monsoon,Q2
+2007,12,December,Japan,494,Winter,Q4
+2015,10,October,Germany,972,Autumn,Q4
+2018,3,March,South Korea,977,Spring,Q1
+2023,10,October,Singapore,513,Autumn,Q4
+2015,4,April,United States,1209,Spring,Q2
+2008,3,March,South Korea,689,Spring,Q1
+2019,1,January,Bangladesh,883,Winter,Q1
+2019,5,May,Thailand,901,Spring,Q2
+2016,10,October,Germany,826,Autumn,Q4
+2014,4,April,Singapore,389,Spring,Q2
+2022,12,December,Bangladesh,609,Winter,Q4
+2019,6,June,Japan,711,Monsoon,Q2
+2010,2,February,Thailand,410,Winter,Q1
+2023,6,June,India,2827,Monsoon,Q2
+2008,4,April,Malaysia,408,Spring,Q2
+2018,11,November,Sri Lanka,464,Autumn,Q4
+2012,2,February,India,3122,Winter,Q1
+2020,5,May,South Korea,295,Spring,Q2
+2012,5,May,Bangladesh,925,Spring,Q2
+2012,9,September,Bangladesh,749,Autumn,Q3
+2009,13,March,South Korea,530,Spring,Q1
+2007,12,December,Germany,583,Winter,Q4
+2011,6,June,Bangladesh,626,Monsoon,Q2
+2024,5,May,Sri Lanka,461,Spring,Q2
+2024,7,July,Japan,800,Monsoon,Q3
+2024,10,October,Bangladesh,1452,Autumn,Q4
+2009,11,November,Sri Lanka,524,Autumn,Q4
+2020,10,October,Sri Lanka,242,Autumn,Q4
+2020,4,April,United Kingdom,422,Spring,Q2
+2016,7,July,Sri Lanka,302,Monsoon,Q3
+2024,7,July,Singapore,347,Monsoon,Q3
+2009,4,April,Canada,430,Spring,Q2
+2018,11,November,Germany,932,Autumn,Q4
+2022,7,July,Germany,243,Monsoon,Q3
+2016,8,August,South Korea,399,Monsoon,Q3
+2011,2,February,Malaysia,248,Winter,Q1
+2020,6,June,Singapore,115,Monsoon,Q2
+2008,7,July,France,250,Monsoon,Q3
+2012,11,November,Japan,801,Autumn,Q4
+2008,6,June,Australia,536,Monsoon,Q2
+2006,8,August,Singapore,186,Monsoon,Q3
+2012,11,November,United Kingdom,940,Autumn,Q4
+2024,8,August,India,3507,Monsoon,Q3
+2020,12,December,United States,466,Winter,Q4
+2019,1,January,India,4217,Winter,Q1
+2016,8,August,Japan,635,Monsoon,Q3
+2007,2,February,Sri Lanka,316,Winter,Q1
+2013,12,December,United Kingdom,872,Winter,Q4
+2024,8,August,Thailand,582,Monsoon,Q3
+2008,4,April,Canada,401,Spring,Q2
+2009,1,January,Canada,308,Winter,Q1
+2008,5,May,Canada,411,Spring,Q2
+2021,7,July,Japan,115,Monsoon,Q3
+2008,12,December,United States,815,Winter,Q4
+2015,1,January,India,3010,Winter,Q1
+2011,9,September,Canada,413,Autumn,Q3
+2018,1,January,Bangladesh,763,Winter,Q1
+2011,3,March,Japan,589,Spring,Q1
+2013,5,May,Thailand,667,Spring,Q2
+2022,6,June,United States,551,Monsoon,Q2
+2014,11,November,Japan,1064,Autumn,Q4
+2021,2,February,United States,237,Winter,Q1
+2015,8,August,China,1918,Monsoon,Q3
+2021,2,February,Singapore,66,Winter,Q1
+2011,6,June,China,1602,Monsoon,Q2
+2017,3,March,China,3847,Spring,Q1
+2019,1,January,Germany,615,Winter,Q1
+2020,5,May,Canada,165,Spring,Q2
+2011,3,March,Bangladesh,991,Spring,Q1
+2010,8,August,France,303,Monsoon,Q3
+2024,6,June,Thailand,570,Monsoon,Q2
+2013,6,June,Thailand,497,Monsoon,Q2
+2017,11,November,Germany,983,Autumn,Q4
+2013,5,May,United States,1235,Spring,Q2
+2005,2,February,South Korea,392,Winter,Q1
+2015,6,June,Malaysia,287,Monsoon,Q2
+2019,7,July,Sri Lanka,237,Monsoon,Q3
+2013,10,October,Singapore,446,Autumn,Q4
+2022,1,January,United States,587,Winter,Q1
+2024,3,March,South Korea,1269,Spring,Q1
+2024,7,July, united kingdom ,839,Monsoon,Q3
+2008,1,January,Malaysia,328,Winter,Q1
+2011,3,March,United Kingdom,1093,Spring,Q1
+2013,4,April,Germany,856,Spring,Q2
+2017,10,October,Singapore,638,Autumn,Q4
+2010,10,October,India,3823,Autumn,Q4
+2017,4,April,United States,1578,Spring,Q2
+2022,1,January,Japan,475,Winter,Q1
+2013,8,August,Canada,214,Monsoon,Q3
+2022,9,September,Japan,unknown,Autumn,Q3
+2024,1,January,South Korea,715,Winter,Q1
+2018,1,January,Thailand,600,Winter,Q1
+2015,4,April,Singapore,501,Spring,Q2
+2013,9,September,Australia,989,Autumn,Q3
+2021,3,March,France,123,Spring,Q1
+2021,8,August,United Kingdom,155,Monsoon,Q3
+2006,6,June,India,1969,Monsoon,Q2
+2022,7,July,Sri Lanka,189,Monsoon,Q3
+2024,3,March,,642,Spring,Q1
+2013,5,May,China,3533,Spring,Q2
+2012,12,December,Canada,292,Winter,Q4
+2005,3,March,Malaysia,320,Spring,Q1
+2021,9,September,France,119,Autumn,Q3
+2023,11,November,France,621,Autumn,Q4
+2013,4, April ,South Korea,635,Spring,Q2
+2020,2,February,France,173,Winter,Q1
+2017,11,November,Australia,1392,Autumn,Q4
+2024,5,May,Singapore,499,Spring,Q2
+2015,4,April,,1178,Spring,Q2
+2005,2,February,United Kingdom,732,Winter,Q1
+2023,4,April,Singapore,418,Spring,Q2
+2006,1,January,India,2054,Winter,Q1
+2007,4,April,United Kingdom,1248,Spring,Q2
+2011,9,September,Singapore,317,Autumn,Q3
+2015,3,March,United Kingdom,1190,Spring,Q1
+2024,11,November,Singapore,736,Autumn,Q4
+2024,5,May,India,5047,Spring,Q2
+2013,6,June,Sri Lanka,343,Monsoon,Q2
+2007,11,November,Malaysia,378,Autumn,Q4
+2006,2,February,United Kingdom,757,Winter,Q1
+2009,9,September,Sri Lanka,341,Autumn,Q3
+2024,7,July,United States,1202,Monsoon,Q3
+2010,11,November,Malaysia,513,Autumn,Q4
+2023,9,September,CHINA,3087,Autumn,Q3
+2014,10,October,India,5032,Autumn,Q4
+2006,11,November,United States,1432,Autumn,Q4
+2018,7,July,Thailand,366,Monsoon,Q3
+2017,9,September,India,3560,Autumn,Q3
+2019,2,February,France,602,Winter,Q1
+2012,9,September,United States,1159,Autumn,Q3
+2020,3,March,Canada,188,Spring,Q1
+2018,8,August,Bangladesh,650,Monsoon,Q3
+2005,12,December,Australia,568,Winter,Q4
+2015,10,October,Japan,1101,Autumn,Q4
+2006,5,May,Canada,399,Spring,Q2
+2012,12,December,United Kingdom,713,Winter,Q4
+2009,9,September,Bangladesh,731,Autumn,Q3
+2020,10,October,China,1849,Autumn,Q4
+2006,10,October,Germany,735,Autumn,Q4
+2009,7,July,Australia,464,Monsoon,Q3
+2005,5,May,China,1958,Spring,Q2
+2015,5,May,Australia,1036,Spring,Q2
+2010,3,March,India,3951,Spring,Q1
+2010,2,February,Sri Lanka,241,Winter,Q1
+2023,2,February,Thailand,518,Winter,Q1
+2011,5,May,Bangladesh,652,Spring,Q2
+2018,12,December,France,498,Winter,Q4
+2016,7,July,Bangladesh,570,Monsoon,Q3
+2024,4,April,Singapore,660,Spring,Q2
+2017,8,August,Australia,553,Monsoon,Q3
+2016,10,October,Canada,600,Autumn,Q4
+2011,7,July,United Kingdom,544,Monsoon,Q3
+2014,5,May,Sri Lanka,550,Spring,Q2
+2024,4,April,Malaysia,834,Spring,Q2
+2013,2,February,Bangladesh,803,Winter,Q1
+2014,4,April,Australia,1085,Spring,Q2
+2013,10,October,France,680,Autumn,Q4
+2015,5,May,Japan,840,Spring,Q2
+2021,11,November,United States,414,Autumn,Q4
+2022,1,January,Malaysia,183,Winter,Q1
+2021,10,October,China,962,Autumn,Q4
+2021,2,February,Bangladesh,169,Winter,Q1
+2010,12,December,United Kingdom,766,Winter,Q4
+2011,3,March,United States,1221,Spring,Q1
+2017,9,September,Malaysia,516,Autumn,Q3
+2014,9,September,Sri Lanka,370,Autumn,Q3
+2008,2,February,France,371,Winter,Q1
+2006,7,July,France,261,Monsoon,Q3
+2021,5,May,Sri Lanka,100,Spring,Q2
+2007,6,June,France,377,Monsoon,Q2
+2024,1,January,Bangladesh,880,Winter,Q1
+2017,2,February,China,2754,Winter,Q1
+2013,8,August,Thailand,338,Monsoon,Q3
+2015,9,September,South Korea,543,Autumn,Q3
+2021,12,December,Bangladesh,187,Winter,Q4
+2011,11,November,Sri Lanka,533,Autumn,Q4
+2010,6,June,France,379,Monsoon,Q2
+2005,3,March,Bangladesh,904,Spring,Q1
+2020,1,January,Thailand,218,Winter,Q1
+2012,11,November,France,826,Autumn,Q4
+2020,11,November,Australia,442,Autumn,Q4
+2007,6,June,Bangladesh,,Monsoon,Q2
+2006,5,May,United States,1132,Spring,Q2
+2010,8,August,United Kingdom,528,Monsoon,Q3
+2009,1,January,Japan,503,Winter,Q1
+2015,1,January,JAPAN,553,Winter,Q1
+2009,4,April,Australia,929,Spring,Q2
+2024,6,June,India,3969,Monsoon,Q2
+2020,7,July,Sri Lanka,109,Monsoon,Q3
+2012,5,May,India,3265,Spring,Q2
+2022,7,July,Singapore,137,Monsoon,Q3
+2005,10,October,India,2877,Autumn,Q4
+2023,12,December,India,4210,Winter,Q4
+2019,1,January,Australia,819,Winter,Q1
+2024,1,January,Singapore,454,Winter,Q1
+2012,8,August,France,420,Monsoon,Q3
+2021,9,September,United States,267,Autumn,Q3
+2015,11,November,Australia,,Autumn,Q4
+2020,11,November,Germany,259,Autumn,Q4
+2017,9,September,Canada,427,Autumn,Q3
+2019,2,February,Bangladesh,1020,Winter,Q1
+2005,4,April,United Kingdom,762,Spring,Q2
+2014,4,April,Japan,924,Spring,Q2
+2021,3,March,Sri Lanka,151,Spring,Q1
+2017,7,July,Australia,698,Monsoon,Q3
+2016,2,February,Germany,669,Winter,Q1
+2010,3,March,Sri Lanka,404,Spring,Q1
+2012,12,December,Japan,783,Winter,Q4
+2014,12,December,AUSTRALIA,830,Winter,Q4
+2010,9,September,India,2896,Autumn,Q3
+2006,3,March,France,536,Spring,Q1
+2009,5,May,United Kingdom,904,Spring,Q2
+2009,11,November,Bangladesh,1032,Autumn,Q4
+2017,6,June,Singapore,362,Monsoon,Q2
+2016,3,March,United States,2130,Spring,Q1
+2009,2,February,Germany,573,Winter,Q1
+2008,12,December,China,1656,Winter,Q4
+2008,13,August,Germany,430,Monsoon,Q3
+2022,6,June,China,1510,Monsoon,Q2
+2013,3,March,Singapore,513,Spring,Q1
+2023,10,October,Sri Lanka,596,Autumn,Q4
+2012,7,July,Australia,460,Monsoon,Q3
+2005,5,may,Bangladesh,700,Spring,Q2
+2015,12,December,South Korea,570,Winter,Q4
+2018,10,October,Japan,1128,Autumn,Q4
+2005,3,March,India,3161,Spring,Q1
+2007,10,October,Germany,701,Autumn,Q4
+2005,12,December,France,379,Winter,Q4
+2016,2,February,Singapore,352,Winter,Q1
+2020,3,March,United Kingdom,387,Spring,Q1
+2011,6,June,United States,1084,Monsoon,Q2
+2016,1,January,United States,1064,Winter,Q1
+2018,4,April,India,5236,Spring,Q2
+2014,7,July,United States,842,Monsoon,Q3
+2017,4,April,Australia,1295,Spring,Q2
+2015,2,February,Singapore,332,Winter,Q1
+2020,5,May,Sri Lanka,154,Spring,Q2
+2012,1,January,Germany,505,Winter,Q1
+2019,10,October,United States,1765,Autumn,Q4
+2019,8,August,Germany,500,Monsoon,Q3
+2024,7,July,China,2941,Monsoon,Q3
+2013,4,April,France,568,Spring,Q2
+2011,11,November,Japan,713,Autumn,Q4
+2020,9,September, united states ,561,Autumn,Q3
+2011,7,July,Germany,381,Monsoon,Q3
+2015,9,September,Malaysia,497,Autumn,Q3
+2010,9,September,Bangladesh,697,Autumn,Q3
+2011,11,November,Bangladesh,1026,Autumn,Q4
+2007,10,October,Canada,395,Autumn,Q4
+2013,12,December,Germany,525,Winter,Q4
+2011,1,January,Malaysia,384,Winter,Q1
+2022,5,May,Singapore,258,Spring,Q2
+2010,10,October,United States,1518,Autumn,Q4
+2009,11,November,Malaysia,498,Autumn,Q4
+2007,5,May,United Kingdom,1013,Spring,Q2
+2015,2,February,India,2634,Winter,Q1
+2018,1,January,Australia,1073,Winter,Q1
+2023,9,September,Bangladesh,800,Autumn,Q3
+2005,11,November,India,3563,Autumn,Q4
+2021,8,August,Thailand,79,Monsoon,Q3
+2021,3,March,United Kingdom,267,Spring,Q1
+2007,9,September,Germany,640,Autumn,Q3
+2011,2,February,South Korea,523,Winter,Q1
+2017,11,November,Japan,1109,Autumn,Q4
+2011,9,September,Japan,556,Autumn,Q3
+2009,11,November,Singapore,504,Autumn,Q4
+2006,9,September,Australia,603,Autumn,Q3
+2008,1,January,Japan,527,Winter,Q1
+2010,5,May,Singapore,431,Spring,Q2
+2020,2,February,Japan,307,Winter,Q1
+2013,4,April,Singapore,548,Spring,Q2
+2019,5,May,United States,1752,Spring,Q2
+2019,8,August,United Kingdom,631,Monsoon,Q3
+2011,1,January,Thailand,394,Winter,Q1
+2010,7,July,United States,761,Monsoon,Q3
+2006,4,April,Sri Lanka,498,Spring,Q2
+2019,6,June,India,2854,Monsoon,Q2
+2015,6,June,Australia,759,Monsoon,Q2
+2023,12,December,Canada,421,Winter,Q4
+2013,2,February,South Korea,386,Winter,Q1
+2005,1,January,Singapore,255,Winter,Q1
+2022,10,October,Germany,372,Autumn,Q4
+2005,8,August,Malaysia,207,Monsoon,Q3
+2018,7,July,China,2331,Monsoon,Q3
+2005,7,July,South Korea,264,Monsoon,Q3
+2011,10,October,Germany,904,Autumn,Q4
+2018,10,October,Australia,1214,Autumn,Q4
+2021,12,December,Germany,118,Winter,Q4
+2018,3,March,China,4173,Spring,Q1
+2014,4,April,South Korea,779,Spring,Q2
+2016,3,March,India,5184,Spring,Q1
+2012,12,December,Malaysia,393,Winter,Q4
+2014,6,June,South Korea,349,Monsoon,Q2
+2019,1,January,Malaysia,477,Winter,Q1
+2017,9,September,France,478,Autumn,Q3
+2007,11,November, china ,2519,Autumn,Q4
+2007,5,May,Malaysia,346,Spring,Q2
+2023,11,November,Malaysia,621,Autumn,Q4
+2014,11,November,Malaysia,646,Autumn,Q4
+2007,9,September,United Kingdom,758,Autumn,Q3
+2023,7,July,South Korea,501,Monsoon,Q3
+2014,1,January,Thailand,569,Winter,Q1
+2018,3,March,Malaysia,526,Spring,Q1
+2022,10,October,India,3035,Autumn,Q4
+2021,4,April,Canada,130,Spring,Q2
+2005,4,April,India,2985,Spring,Q2
+2014,11,November,Bangladesh,1037,Autumn,Q4
+2010,4,April,Australia,784,Spring,Q2
+2007,5,May,France,524,Spring,Q2
+2024,2,February,Thailand,710,Winter,Q1
+2024,1,January,Germany,624,Winter,Q1
+2012,12,December,South Korea,468,Winter,Q4
+2016,2,February,Sri Lanka,439,Winter,Q1
+2023,8,August,China,2808,Monsoon,Q3
+2014,2,February,United States,1137,Winter,Q1
+2016,10,October,Singapore,457,Autumn,Q4
+2023,10,October,Germany,1022,Autumn,Q4
+2005,11,November,Singapore,437,Autumn,Q4
+2010,11,November,Germany,898,Autumn,Q4
+2012,6,June,Germany,565,Monsoon,Q2
+2016,8,August,United States,1069,Monsoon,Q3
+2021,1,January,South Korea,118,Winter,Q1
+2020,9,September,Singapore,158,,Q3
+2014,3,March,Germany,972,Spring,Q1
+2010,2,February,United Kingdom,771,Winter,Q1
+2016,3,March,Australia,1179,Spring,Q1
+2006,3,March,China,2251,Spring,Q1
+2010,12,December,Bangladesh,532,Winter,Q4
+2016,12,December,Thailand,611,Winter,Q4
+2022,7,July,Thailand,255,Monsoon,Q3
+2024,1,January,Sri Lanka,434,Winter,Q1
+2017,2,February,Sri Lanka,423,Winter,Q1
+2018,7,July,Bangladesh,663,Monsoon,Q3
+2020,6,June,India,1221,Monsoon,Q2
+2008,3,March,China,2526,Spring,Q1
+2017,6,June,China,2303,Monsoon,Q2
+2010,5,May,Sri Lanka,434,Spring,Q2
+2014,12,December,South Korea,732,Winter,Q4
+2019,9,September,China,3506,Autumn,Q3
+2011,7,July,China,1641,Monsoon,Q3
+2017,4,April,United Kingdom,1233,Spring,Q2
+2020,5,May,Malaysia,118,Spring,Q2
+2006,5,May,Singapore,382,Spring,Q2
+2011,9,September,INDIA,2307,Autumn,Q3
+2021,5,May,Malaysia,99,Spring,Q2
+2012,3,March,Bangladesh,952,Spring,Q1
+2009,9,September,United Kingdom,835,Autumn,Q3
+2009,10,October,Malaysia,508,Autumn,Q4
+2010,10,October,Malaysia,372,Autumn,Q4
+2024,12,December,Bangladesh,838,Winter,Q4
+2005,8,August,France,314,Monsoon,Q3
+2019,12,December,Singapore,459,Winter,Q4
+2015,10,October,United States,1642,Autumn,Q4
+2013,2,February,India,2451,Winter,Q1
+2005,10,October,Sri Lanka,394,Autumn,Q4
+2005,9,September,China,1705,Autumn,Q3
+2024,4,April,Japan,1340,Spring,Q2
+2022,10,October,Japan,738,Autumn,Q4
+2012,11,November,Bangladesh,885,Autumn,Q4
+2007,9,September,Thailand,416,Autumn,Q3
+2010,6,June,China,1854,Monsoon,Q2
+2005,5,May,Germany,603,Spring,Q2
+2012,1,January,United Kingdom,685,Winter,Q1
+2010,2,February,Bangladesh,810,Winter,Q1
+2010,8,August,Malaysia,216,Monsoon,Q3
+2020,10,October,France,281,Autumn,Q4
+2005,3,March,Thailand,553,Spring,Q1
+2017,3,March,Germany,733,Spring,Q1
+2023,8,August,India,2785,Monsoon,Q3
+2006,4,April,Singapore,447,Spring,Q2
+2011,10,October,Singapore,571,Autumn,Q4
+2023,5,May,Thailand,661,Spring,Q2
+2022,12,December,Canada,214,Winter,Q4
+2012,2,February,Thailand,522,Winter,Q1
+2015,2,February,Bangladesh,796,Winter,Q1
+2008,11,November,South Korea,560,Autumn,Q4
+2013,11,November,India,4974,Autumn,Q4
+2021,2,February,Japan,178,Winter,Q1
+2008,11,November,Thailand,505,Autumn,Q4
+2016,8,August,France,364,MONSOON,Q3
+2012,1,January,Singapore,291,Winter,Q1
+2012,10,October,Bangladesh,1151,Autumn,Q4
+2008,9,September,Thailand,414,Autumn,Q3
+2006,5,May,Australia,748,Spring,Q2
+2005,1,January,South Korea,352,Winter,Q1
+2019,7,July,France,411,Monsoon,Q3
+2007,6,June,Japan,423,Monsoon,Q2
+2019,12,December,Sri Lanka,397,Winter,Q4
+2018,4,April,China,5208,Spring,Q2
+2013,3,March,France,620,Spring,Q1
+2005,3,March,,1001,Spring,Q1
+2019,10,October,United Kingdom,1629,Autumn,Q4
+2022,9,September,Bangladesh,546,Autumn,Q3
+2014,3,March,South Korea,768,Spring,Q1
+2010,1,January,Sri Lanka,379,Winter,Q1
+2010,7,July,Japan,352,Monsoon,Q3
+2017,3,March,Japan,1045,Spring,Q1
+2023,2,February,India,3485,WINTER,Q1
+2016,6,June,Germany,548,Monsoon,Q2
+2012,11,November,Sri Lanka,560,Autumn,Q4
+2016,5,May,Japan,919,Spring,Q2
+2014,4,April,Thailand,707,Spring,Q2
+2024,7,July,India,3897,Monsoon,Q3
+2023,9,September,United States,1391,Autumn,Q3
+2011,4,April,Sri Lanka,504,Spring,Q2
+2011,4,April,France,590,Spring,Q2
+2010,8,August,Thailand,367,Monsoon,Q3
+2015,2,February,Malaysia,386,Winter,Q1
+2016,2,February,Australia,783,Winter,Q1
+2007,5,May,Germany,644,Spring,Q2
+2010,9,September,Malaysia,412,Autumn,Q3
+2022,1,January,Bangladesh,355,Winter,Q1
+2008,9,September,China,1734,Autumn,Q3
+2018,11,November,Bangladesh,1283,Autumn,Q4
+2006,5,May,China,2121,Spring,Q2
+2017,5,May,Thailand,634,Spring,Q2
+2023,1,January,Germany,491,Winter,Q1
+2018,4,April,Canada,527,Spring,Q2
+2005,8,August,Bangladesh,396,Monsoon,Q3
+2013,4,April,Bangladesh,1057,Spring,Q2
+2022,12,December,Malaysia,258,Winter,Q4
+2009,10,October,Japan,720,Autumn,Q4
+2017,1,January,Canada,295,Winter,Q1
+2013,1,January,Australia,649,Winter,Q1
+2013,10,October,India,3945,Autumn,Q4
+2013,8,August,United Kingdom,674,Monsoon,Q3
+2014,8,August,Thailand,395,Monsoon,Q3
+2016,4,April,Bangladesh,1276,Spring,Q2
+2023,11,November,Thailand,879,Autumn,Q4
+2017,9,September,Australia,866,Autumn,Q3
+2017,4,April,Singapore,580,Spring,Q2
+2022,5,May,Germany,457,Spring,Q2
+2015,12,December,Thailand,553,Winter,Q4
+2017,1,January,Japan,740,Winter,Q1
+2008,9,September,Malaysia,322,Autumn,Q3
+2015,5,May,Germany,660,Spring,Q2
+2016,3,March,Japan,979,Spring,Q1
+2014,7,July,Germany,472,Monsoon,Q3
+2014,1,January,Malaysia,366,Winter,Q1
+2024,12,December,Canada,447,Winter,Q4
+2024,9,September,Malaysia,659,Autumn,Q3
+2007,11,November,Germany,621,Autumn,Q4
+2023,2,February,Singapore,281,Winter,Q1
+2023,4,April,United States,1955,Spring,Q2
+2023,2,February,Sri Lanka,433,Winter,Q1
+2022,10,October,United Kingdom,738,Autumn,Q4
+2009,6,June,United Kingdom,589,Monsoon,Q2
+2013,11,November,France,438,Autumn,Q4
+2017,11,November,Singapore,621,Autumn,Q4
+2010,4,April,Japan,683,Spring,Q2
+2009,5,May,Sri Lanka,427,Spring,Q2
+2021,6,June,Canada,55,Monsoon,Q2
+2010,6,June,Australia,487,Monsoon,Q2
+2024,9,September,Thailand,908,Autumn,Q3
+2022,9,September,Malaysia,274,Autumn,Q3
+2015,1,January,Bangladesh,737,Winter,Q1
+2011,11,November,Singapore,466,Autumn,Q4
+2019,11,November,Thailand,1110,Autumn,Q4
+2018,5,May,Australia,1258,Spring,Q2
+2018,7,July,Canada,289,Monsoon,Q3
+2006,11,November,Germany,794,Autumn,Q4
+2019,3,March,China,3875,Spring,Q1
+2023,3,March,United Kingdom,1339,Spring,Q1
+2015,11,November,France,670,Autumn,Q4
+2020,8,August,China,826,Monsoon,Q3
+2016,6,June,Japan,655,Monsoon,Q2
+2021,7,July,Australia,142,Monsoon,Q3
+2011,12,December,Japan,534,Winter,Q4
+2007,11,November,France,675,Autumn,Q4
+2021,6,June,Japan,139,Monsoon,Q2
+2013,7,July,Thailand,434,Monsoon,Q3
+2020,8,August,Singapore,133,Monsoon,Q3
+2006,4,April,India,3363,Spring,Q2
+2009,1,January,Germany,392,Winter,Q1
+2022,2,,Sri Lanka,203,Winter,Q1
+2020,4,April,Sri Lanka,173,Spring,Q2
+2015,5,May,Bangladesh,822,Spring,Q2
+2021,10,October,South Korea,180,Autumn,Q4
+2013,1,January,Sri Lanka,334,Winter,Q1
+2023,6,June,Australia,867,Monsoon,Q2
+2010,2,February,Singapore,370,Winter,Q1
+2009,8,August,France,260,Monsoon,Q3
+2019,3,March,France,730,Spring,Q1
+2019,11,November,South Korea,885,Autumn,Q4
+2007,10,October,Japan,571,Autumn,Q4
+2017,1,January,Malaysia,427,Winter,Q1
+2005,4,April,Thailand,526,Spring,Q2
+2015,6,June,India,2643,MONSOON,Q2
+2006,8,August,United States,692,Monsoon,Q3
+2021,1,January,Sri Lanka,75,Winter,Q1
+2008,5,May,Germany,793,Spring,Q2
+2019,7,July,Malaysia,331,Monsoon,Q3
+2016,6,June,France,292,Monsoon,Q2
+2020,11,November,Japan,-432,Autumn,Q4
+2015,8,August,South Korea,408,Monsoon,Q3
+2016,5,May,France,498,Spring,Q2
+2014,6,June,India,2543,Monsoon,Q2
+2005,1,January,Bangladesh,539,Winter,Q1
+2018,11,November,Canada,436,Autumn,Q4
+2015,6,June,China,2277,Monsoon,Q2
+2021,5,May,Thailand,147,,Q2
+2017,10,October,Japan,1272,Autumn,Q4
+2016,2,February,China,2527,Winter,Q1
+2008,7,July,United Kingdom,535,Monsoon,Q3
+2012,4,April,Thailand,665,Spring,Q2
+2022,9,September,Thailand,357,Autumn,Q3
+2020,1,January,Bangladesh,276,Winter,Q1
+2013,7,July,Sri Lanka,287,Monsoon,Q3
+2022,6,June,France,298,Monsoon,Q2
+2017,12,December,Australia,988,Winter,Q4
+2008,8,August,India,1977,Monsoon,Q3
+2019,2,February,Canada,477,Winter,Q1
+2017,10,October,Canada,503,Autumn,Q4
+2007,8,August,Japan,375,Monsoon,Q3
+2018,2,February,France,548,Winter,Q1
+2021,10,October,France,164,Autumn,Q4
+2007,11,November,South Korea,678,Autumn,Q4
+2023,9,September,India,3601,Autumn,Q3
+2005,11,November,Bangladesh,678,Autumn,Q4
+2014,6,June,Canada,341,Monsoon,Q2
+2023,8,August,South Korea,438,Monsoon,Q3
+2023,9,September,United Kingdom,1154,Autumn,Q3
+2005,9,September,Thailand,452,Autumn,Q3
+2013,7,July,India,1969,Monsoon,Q3
+2020,11,November,France,285,Autumn,Q4
+2007,12,December,France,482,Winter,Q4
+2007,2,February,France,315,Winter,Q1
+2009,7,July,China,1422,Monsoon,Q3
+2018,8,August,Sri Lanka,322,Monsoon,Q3
+2015,7,July,Germany,366,Monsoon,Q3
+2011,3,March,India,3231,Spring,Q1
+2016,12,December,France,unknown,Winter,Q4
+2006,2,February,China,1425,Winter,Q1
+2017,11,November,Japan,1109,Autumn,Q4
+2013,12,December,Singapore,367,Winter,Q4
+2017,7,July,Singapore,331,Monsoon,Q3
+2016,12,December,Singapore,420,Winter,Q4
+2015,11,November,United States,1477,Autumn,Q4
+2009,8,August,Sri Lanka,237,Monsoon,Q3
+2020,7,July,China,678,Monsoon,Q3
+2023,2,February,South Korea,672,Winter,Q1
+2022,3,March,Canada,272,Spring,Q1
+2007,4,april,South Korea,531,Spring,Q2
+2006,12,December,Germany,556,Winter,Q4
+2015,5,May,Sri Lanka,460,Spring,Q2
+2011,2,February,Germany,711,Winter,Q1
+2007,12,December,China,1683,Winter,Q4
+2013,10,October,South Korea,791,Autumn,Q4
+2015,11,November, canada ,563,Autumn,Q4
+2011,4,April,United Kingdom,998,Spring,Q2
+2012,10,October,Malaysia,525,Autumn,Q4
+2015,7,July,JAPAN,539,Monsoon,Q3
+2022,5,May,Japan,558,Spring,Q2
+2012,5,May,South Korea,647,Spring,Q2
+2013,9,September,Japan,769,Autumn,Q3
+2006,1,January,Malaysia,260,Winter,Q1
+2019,7,July,Japan,600,Monsoon,Q3
+2024,10,October,Thailand,1003,Autumn,Q4
+2005,7,July,Thailand,318,Monsoon,Q3
+2005,6,June,China,1275,Monsoon,Q2
+2011,5,May,United Kingdom,1190,Spring,Q2
+2019,12,December,Germany,714,Winter,Q4
+2012,4,April,United Kingdom,1103,Spring,Q2
+2009,3,March,France,573,Spring,Q1
+2007,1,January,Japan,534,Winter,Q1
+2012,3,March,Australia,1006,Spring,Q1
+2014,9,September,United States,1075,Autumn,Q3
+2018,3,March,Australia,1119,Spring,Q1
+2008,1,January,China,1822, Winter ,Q1
+2014,12,December,Japan,612,Winter,Q4
+2016,3,March,United Kingdom,1368,Spring,Q1
+2012,5,May,United Kingdom,951,Spring,Q2
+2008,4,April,Germany,729,Spring,Q2
+2005,12,December,Thailand,331,Winter,Q4
+2009,1,January,China,1743,Winter,Q1
+2017,9,September,South Korea,698,Autumn,Q3
+2023,6,June,Sri Lanka,263,Monsoon,Q2
+2009,4,April,Malaysia,462,Spring,Q2
+2016,12,December,United Kingdom,1050,Winter,Q4
+2018,11,November,India,,Autumn,Q4
+2019,1,January,China,2831,Winter,Q1
+2018,4,April,South Korea,909,Spring,Q2
+2013,1,January,Canada,341,Winter,Q1
+2010,11,November,Japan,850,Autumn,Q4
+2013,5,May,Malaysia,436,Spring,Q2
+2013,11,November,Canada,648,Autumn,Q4
+2022,3,March,France,402,Spring,Q1
+2009,9,September,Malaysia,416,Autumn,Q3
+2007,7,July,United States,692,Monsoon,Q3
+2009,12,December,Canada,361,Winter,Q4
+2008,12,December,Australia,707,Winter,Q4
+2019,6,June,Singapore,397,Monsoon,Q2
+2010,5,May,France,568,Spring,Q2
+2018,10,October,Sri Lanka,645,Autumn,Q4
+2007,5,May,Australia,773,Spring,Q2
+2013,11,November,Thailand,858,Autumn,Q4
+2013,9,September,Thailand,596,Autumn,Q3
+2014,9,September,Canada,402,Autumn,Q3
+2020,5,May,China,1660,Spring,Q2
+2014,12,December,United Kingdom,735,Winter,Q4
+2014,10,October,Malaysia,512,Autumn,Q4
+2012,3,March,Thailand,599,Spring,Q1
+2008,3,March,Germany,775,Spring,Q1
+2023,1,January,Bangladesh,865,Winter,Q1
+2021,2,February,China,729,Winter,Q1
+2020,1,January,South Korea,219,Winter,Q1
+2011,4,April,Germany,738,Spring,Q2
+2015,8,August,Sri Lanka,349,Monsoon,Q3
+2021,9,September,Bangladesh,185,Autumn,Q3
+2010,11,November,Thailand,774,Autumn,Q4
+2018,6,June,France,504,Monsoon,Q2
+2020,10,October,Thailand,305,Autumn,Q4
+2017,9,September,Germany,653,Autumn,Q3
+2010,5,May,South Korea,658,Spring,Q2
+2005,4,April,Sri Lanka,358,Spring,Q2
+2006,9,September,Singapore,339,Autumn,Q3
+2019,2,February,India,3062,Winter,Q1
+2019,6,June,Malaysia,273,Monsoon,Q2
+2019,3,March,India,4744,Spring,Q1
+2006,3,March,Bangladesh,666,Spring,Q1
+2018,6,June,United Kingdom,864,Monsoon,Q2
+2024,11,November,United Kingdom,1535,Autumn,Q4
+2008,7,July,Malaysia,255,Monsoon,Q3
+2014,12,December,Singapore,345,Winter,Q4
+2023,12,December,Singapore,324,Winter,Q4
+2012,6,June,Sri Lanka,314,Monsoon,Q2
+2006,11,November,India,3412,Autumn,Q4
+2010,1,January,France,367,Winter,Q1
+2022,11,November,China,2401,Autumn,Q4
+2018,10,October,France,753,Autumn,Q4
+2005,4,April,China,1970,Spring,Q2
+2011,5,May,India,3520,Spring,Q2
+2021,12,December,Sri Lanka,84,Winter,Q4
+2022,5,May,United Kingdom,750,Spring,Q2
+2010,5,May,Germany,681,Spring,Q2
+2014,5,May,Canada,547,Spring,Q2
+2024,2,February,Sri Lanka,407,Winter,Q1
+2017,10,October,Australia,1273,Autumn,Q4
+2007,4,April,Bangladesh,894,Spring,Q2
+2009,6,June,Australia,516,Monsoon,Q2
+2015,2,February,United Kingdom,1070,Winter,Q1
+2019,10,October,India,4602,Autumn,Q4
+2006,11,November,United Kingdom,1012,Autumn,Q4
+2009,9,September,Singapore,326,Autumn,Q3
+2020,4,April,Japan,366,Spring,Q2
+2005,4,April,Australia,800,,Q2
+2022,2,February,Singapore,203,Winter,Q1
+2020,12,December,Germany,236,Winter,Q4
+2024,10,October,United States,2154,Autumn,Q4
+2007,1,January,Singapore,304,Winter,Q1
+2018,1,January,United States,1230,Winter,Q1
+2021,1,January,Canada,75,Winter,Q1
+2013,12,December,India,3141,Winter,Q4
+2017,1,January,France,503,Winter,Q1
+2012,12,December,Singapore,388,Winter,Q4
+2013,3,March,Malaysia,531,,Q1
+2017,12,December,Japan,760,Winter,Q4
+2008,5,May,China,2191,Spring,Q2
+2020,9,September,Thailand,209,Autumn,Q3
+2017,2,February,Canada,370,Winter,Q1
+2021,3,March,China,793,Spring,Q1
+2009,10, October ,France,557,Autumn,Q4
+2019,4,April,United Kingdom,1468,Spring,Q2
+2010,6,June,Singapore,264,Monsoon,Q2
+2017,7,July,Thailand,485,Monsoon,Q3
+2021,6,June,Bangladesh,153,Monsoon,Q2
+2012,3,March,Malaysia,467,Spring,Q1
+2009,2,February,Japan,532,Winter,Q1
+2020,6,June,South Korea,152,Monsoon,Q2
+2015,10,October,South Korea,476,Autumn,Q4
+2014,8,August,Canada,309,Monsoon,Q3
+2012,8,August,South Korea,315,Monsoon,Q3
+2019,4,April,Japan,1373,Spring,Q2
+2023,2,February,Bangladesh,814,Winter,Q1
+2015,1,January,Canada,331,Winter,Q1
+2013,7,July,United Kingdom,654,Monsoon,Q3
+2021,12,December,China,652,Winter,Q4
+2006,6,June,China,1302,Monsoon,Q2
+2007,9,September,Singapore,269,Autumn,Q3
+2007,7,July,China,1222,Monsoon,Q3
+2020,9,September,Australia,400,Autumn,Q3
+2019,12,December,South Korea,666,Winter,Q4
+2015,2,February,Thailand,467,Winter,Q1
+2006,1,January,Canada,193,Winter,Q1
+2018,9,,Germany,699,Autumn,Q3
+2020,3,March,United States,631,Spring,Q1
+2024,4,April,France,807,Spring,Q2
+2007,12,December,Singapore,285,Winter,Q4
+2013,7,July,Singapore,287,Monsoon,Q3
+2017,5,May,China,3205,Spring,Q2
+2011,7,July,Bangladesh,523,Monsoon,Q3
+2019,9,September,,447,Autumn,Q3
+2009,5,May,China,2874,Spring,Q2
+2022,1,January,Sri Lanka,210,Winter,Q1
+2008,8,August,China,1231,Monsoon,Q3
+2021,12,December,Singapore,83,Winter,Q4
+2017,7,July,Germany,510,Monsoon,Q3
+2016,1,January,Bangladesh,846,Winter,Q1
+2011,4,April,Bangladesh,1040,Spring,Q2
+2007,4,April,Malaysia,414,Spring,Q2
+2007,6,June,Singapore,271,Monsoon,Q2
+2019,10,October,Sri Lanka,677,Autumn,Q4
+2005,12,December,United Kingdom,675,Winter,Q4
+2013,10,October,Japan,824,Autumn,Q4
+2011,8,August,Singapore,247,Monsoon,Q3
+2021,9,September,Japan,169,Autumn,Q3
+2024,8,August,United Kingdom,723,Monsoon,Q3
+2022,5,May,South Korea,449,Spring,Q2
+2013,8,August,Malaysia,236,Monsoon,Q3
+2008,2,February,Australia,642,Winter,Q1
+2010,7,July,South Korea,349,Monsoon,Q3
+2013,1,January,South Korea,500,Winter,Q1
+2013,6,June,Malaysia,302,Monsoon,Q2
+2014,6,June,France,434,Monsoon,Q2
+2006,1,January,United Kingdom,570,Winter,Q1
+2009,2,February,Bangladesh,644,Winter,Q1
+2021,5,May,Germany,173,Spring,Q2
+2023,11,November,Canada,539,Autumn,Q4
+2017,7,July,Sri Lanka,341,Monsoon,Q3
+2007,3,March,United Kingdom,853,Spring,Q1
+2008,9,September,Germany,534,Autumn,Q3
+2008,4,April,China,2254,Spring,Q2
+2009,7,July,United Kingdom,536,Monsoon,Q3
+2009,9,September,Japan,622,Autumn,Q3
+2008,12,December,Bangladesh,630,Winter,Q4
+2013,1,January,United States,1070,Winter,Q1
+2015,10,October,Thailand,973,Autumn,Q4
+2024,2,February,Canada,487,Winter,Q1
+2009,9,September,Thailand,463,Autumn,Q3
+2024,3,March,United Kingdom,1384,Spring,Q1
+2019,10,October,Singapore,696,Autumn,Q4
+2010,3,March,China,2655,Spring,Q1
+2021,12,December,Malaysia,109,Winter,Q4
+2012,5,May,Singapore,485,Spring,Q2
+2014,11,November,Thailand,695,Autumn,Q4
+2006,3,March,Australia,1015,Spring,Q1
+2013,2,February,Canada,342,Winter,Q1
+2005,6,June,Australia,530,Monsoon,Q2
+2021,8,August,Singapore,53,Monsoon,Q3
+2021,10,October,Singapore,108,Autumn,Q4
+2012,1,January,Japan,627,Winter,Q1
+2011,2,February,Bangladesh,564,Winter,Q1
+2013,1,January,Thailand,427,Winter,Q1
+2017,8,August,China,2108,Monsoon,Q3
+2022,3,March,South Korea,448,Spring,Q1
+2024,11,November,Sri Lanka,665,Autumn,Q4
+2009,11,November,India,3457,Autumn,Q4
+2016,2,February,Thailand,701,Winter,Q1
+2005,6,June,Singapore,271,Monsoon,Q2
+2008,2,February,Thailand,357,Winter,Q1
+2007,1,January,United Kingdom,600,Winter,Q1
+2018,3,March,Japan,982,Spring,Q1
+2020,12,December,Sri Lanka,156,Winter,Q4
+2019,5,May,China,4797,Spring,Q2
+2016,1,January,Singapore,357,Winter,Q1
+2013,9,September,South Korea,653,Autumn,Q3
+2013,6,June,Australia,729,Monsoon,Q2
+2018,11,November,France,672,Autumn,Q4
+2006,6,June,Japan,457,Monsoon,Q2
+2010,10,October,Sri Lanka,491,Autumn,Q4
+2005,9,September,France,350,Autumn,Q3
+2017,8,August,United Kingdom,828,Monsoon,Q3
+2017,2,February,United States,1041,Winter,Q1
+2020,8,August,United States,325,Monsoon,Q3
+2011,7,July,Singapore,215,Monsoon,Q3
+2013,8,August,France,336,Monsoon,Q3
+2005,10,October,Malaysia,354,Autumn,Q4
+2005,2,February,France,369,Winter,Q1
+2022,6,June,Thailand,316,Monsoon,Q2
+2005,12,December,China,1570,Winter,Q4
+2014,11,November,China,3292,Autumn,Q4
+2022,8,August, australia ,421,Monsoon,Q3
+2016,7,July,Singapore,342,Monsoon,Q3
+2014,6,June,Australia,788,Monsoon,Q2
+2007,10,October,South Korea,611,Autumn,Q4
+2017,1,January,Sri Lanka,303,Winter,Q1
+2006,10,October,Thailand,677,Autumn,Q4
+2013,5,May,India,4123,Spring,Q2
+2016,5,May,Thailand,760,Spring,Q2
+2008,6,June,Bangladesh,482,Monsoon,Q2
+2009,12,December,Japan,651,Winter,Q4
+2016,8,August,Germany,516,Monsoon,Q3
+2011,4,April,Thailand,589,Spring,Q2
+2013,4,April,Malaysia,485,Spring,Q2
+2021,11,November,Japan,228,Autumn,Q4
+2023,8,August,Canada,325,Monsoon,Q3
+2023,11,November,China,3916,Autumn,Q4
+2023,7,July,Malaysia,321,Monsoon,Q3
+2005,9,September,Germany,495,Autumn,Q3
+2010,6,June,United Kingdom,631,Monsoon,Q2
+2012,2,February,South Korea,484,Winter,Q1
+2011,1,January,China,1980,Winter,Q1
+2006,9,September,Japan,511,Autumn,Q3
+2006,10,October,South Korea,504,Autumn,Q4
+2014,10,October,South Korea,761,Autumn,Q4
+2015,7,July,France,338,Monsoon,Q3
+2011,10,October,United States,1587,Autumn,Q4
+2022,11,November,Canada,304,Autumn,Q4
+2011,10,October,United Kingdom,1035,Autumn,Q4
+2021,3,March,India,969,Spring,Q1
+2015,12,December,Canada,331,Winter,Q4
+2010,1,January,China,1574,Winter,Q1
+2017,1,January,United Kingdom,888,Winter,Q1
+2018,9,September,Australia,827,Autumn,Q3
+2012,2,February,Bangladesh,757,Winter,Q1
+2016,5,May,India,4384,Spring,Q2
+2015,5,May,Singapore,558,Spring,Q2
+2022,7,July,South Korea,245,Monsoon,Q3
+2009,5,May,France,469,Spring,Q2
+2017,7,July,United Kingdom,577,Monsoon,Q3
+2005,1,January,Japan,354,Winter,Q1
+2021,9,September,Singapore,99,Autumn,Q3
+2024,5,May,Thailand,777,Spring,Q2
+2010,9, September ,France,546,Autumn,Q3
+2024,10,October,France,556,Autumn,Q4
+2021,6,june,Australia,190,Monsoon,Q2
+2023,3,March,Australia,1123,Spring,Q1
+2019,11,November,Singapore,610,Autumn,Q4
+2010,7,July,Malaysia,259,Monsoon,Q3
+2018,3,March,Bangladesh,1114,Spring,Q1
+2015,1,January,United Kingdom,942,Winter,Q1
+2019,3,March,Australia,1316,Spring,Q1
+2024,12,December,Malaysia,516,Winter,Q4
+2015,5,May,Thailand,579,Spring,Q2
+2008,8,August,United States,633,Monsoon,Q3
+2008,7,July,South Korea,290,Monsoon,Q3
+2010,12,December,China,1754,Winter,Q4
+2006,2,February,Australia,608,Winter,Q1
+2018,4,April,United States,2067,Spring,Q2
+2020,12,December,India,1226,Winter,Q4
+2013,6,June,Germany,497,Monsoon,Q2
+2011,2,February,Australia,666,Winter,Q1
+2007,3,March,China,2543,Spring,Q1
+2010,10,October,China,2993,Autumn,Q4
+2022,7,July,Bangladesh,373,Monsoon,Q3
+2009,11,November,United States,1368,Autumn,Q4
+2015,9,September,Canada,492,Autumn,Q3
+2011,3,March,Australia,826,Spring,Q1
+2011,9,September,Bangladesh,727,Autumn,Q3
+2018,8,August,France,431,Monsoon,Q3
+2011,11,November,India,,Autumn,Q4
+2023,4,April,China,4905,Spring,Q2
+2012,7,July,Singapore,238,Monsoon,Q3
+2005,9,September,Singapore,319,Autumn,Q3
+2009,1,January,Bangladesh,540,Winter,Q1
+2024,9,September,United Kingdom,1250,Autumn,Q3
+2024,9,September,Australia,1272,Autumn,Q3
+2016,8,August,Sri Lanka,248,Monsoon,Q3
+2011,8,August,Malaysia,259,Monsoon,Q3
+2018,10,October,Bangladesh,,Autumn,Q4
+2011,5,May,Thailand,556,Spring,Q2
+2006,7,July,South Korea,240,Monsoon,Q3
+2009,7,July,Malaysia,301,Monsoon,Q3
+2012,5,May,Malaysia,453,Spring,Q2
+2021,1,January,Germany,139,Winter,Q1
+2018,10,October,Thailand,970,Autumn,Q4
+2010,6,June,Sri Lanka,338,Monsoon,Q2
+2016,1,January,China,2477,Winter,Q1
+2020,2,February,United Kingdom,382,Winter,Q1
+2016,5,May,United Kingdom,1033,Spring,Q2
+2011,12,December,Sri Lanka,291,WINTER,Q4
+2009,4,April,South Korea,578,Spring,Q2
+2020,2,February,United States,332,Winter,Q1
+2021,3,March,Germany,164,Spring,Q1
+2022,5,May,United States,620,Spring,Q2
+2007,11,November,Canada,321,Autumn,Q4
+2011,5,May,United States,1181,Spring,Q2
+2024,5,May,Japan,1322,Spring,Q2
+2020,9,September,France,221,Autumn,Q3
+2021,7,July,France,75,Monsoon,Q3
+2007,12,December,United States,783,Winter,Q4
+2016,6,June,Canada,391,Monsoon,Q2
+2010,10,October,Canada,447,Autumn,Q4
+2008,3,March,Singapore,446,Spring,Q1
+2019,10,October,Canada,612,Autumn,Q4
+2024,5,May,Malaysia,547,Spring,Q2
+2013,5,May,Australia,906,Spring,Q2
+2018,12,December,India,3663,Winter,Q4
+2020,10,October,South Korea,362,Autumn,Q4
+2019,5,May,United Kingdom,1500,Spring,Q2
+2019,6,June,Bangladesh,764,Monsoon,Q2
+2010,10,October,Bangladesh,939,Autumn,Q4
+2022,6,June,United Kingdom,483,Monsoon,Q2
+2007,7,July,Bangladesh,420,Monsoon,Q3
+2017,5,May,Japan,1236,Spring,Q2
+2015,7,July,Singapore,281,Monsoon,Q3
+2017,7,July,Japan,499,Monsoon,Q3
+2007,10,October,Australia,1064,Autumn,Q4
+2023,3,March,Germany,642,Spring,Q1
+2019,4,April,Sri Lanka,609,Spring,Q2
+2005,1,January,India,1437,Winter,Q1
+2021,4,April,France,135,Spring,Q2
+2013,3,March,India,4104,Spring,Q1
+2012,2,February,Germany,559,Winter,Q1
+2024,8,August,South Korea,652,Monsoon,Q3
+2023,8,August,France,422,Monsoon,Q3
+2021,3,March,Thailand,168,Spring,Q1
+2023,4,April,Sri Lanka,614,Spring,Q2
+2014,12,December,Canada,441,Winter,Q4
+2024,3,March,Singapore,667,Spring,Q1
+2023,8,August,United States,908,Monsoon,Q3
+2018,2,February,Singapore,390,Winter,Q1
+2021,1,January,Thailand,124,Winter,Q1
+2015,7,July,China,1990,Monsoon,Q3
+2017,4,April,Germany,691,Spring,Q2
+2005,11,November,South Korea,474,Autumn,Q4
+2020,6,June,Bangladesh,298,Monsoon,Q2
+2011,2,February,United Kingdom,744,Winter,Q1
+2023,8,August,United Kingdom,727,Monsoon,Q3
+2021,8,August,Bangladesh,116,Monsoon,Q3
+2023,3,March,Japan,1067,Spring,Q1
+2021,4,April,United Kingdom,215,Spring,Q2
+2012,3,March,China,2815,Spring,Q1
+2020,8,August,India,864,Monsoon,Q3
+2011,8,August,South Korea,342,Monsoon,Q3
+2009,4,April,India,3078,Spring,Q2
+2019,2,February,United Kingdom,853,Winter,Q1
+2010,12,December,Canada,408,Winter,Q4
+2006,6,June,Germany,474,Monsoon,Q2
+2018,5,May,United States,1849,Spring,Q2
+2016,10,October,United States,1526,Autumn,Q4
+2008,8,August,Singapore,205,Monsoon,Q3
+2024,3,March,Bangladesh,1372,Spring,Q1
+2017,1,January,Australia,1003,Winter,Q1
+2009,9,September,India,2267,Autumn,Q3
+2015,9,September,China,2975,Autumn,Q3
+2010,9,September,South Korea,480,Autumn,Q3
+2021,8,August,Canada,67,Monsoon,Q3
+2017,5,May,France,589,Spring,Q2
+2017,5,May,Sri Lanka,632,Spring,Q2
+2012,9,September,Canada,399,Autumn,Q3
+2014,2,February,Germany,784,Winter,Q1
+2005,4,April,Germany,708,Spring,Q2
+2007,12,December,Bangladesh,697,Winter,Q4
+2008,5,May,India,,Spring,Q2
+2020,10,October,India,1713,Autumn,Q4
+2021,4,April,Malaysia,128,Spring,Q2
+2007,1,January,France,380,Winter,Q1
+2006,6,June,Thailand,348,Monsoon,Q2
+2023,2,February,France,477,Winter,Q1
+2005,4,April,Japan,706,Spring,Q2
+2022,12,December,Singapore,211,Winter,Q4
+2019,3,March,Malaysia,545,Spring,Q1
+2023,2,February,Canada,374,Winter,Q1
+2007,1,January,Canada,271,Winter,Q1
+2007,6,June,Sri Lanka,263,Monsoon,Q2
+2006,10,October,Singapore,420,Autumn,Q4
+2014,4,April,Sri Lanka,515,Spring,Q2
+2018,2,February,Malaysia,514,Winter,Q1
+2009,10,October,Sri Lanka,450,Autumn,Q4
+2016,5,May,Malaysia,577,Spring,Q2
+2008,10,October,United States,1266,Autumn,Q4
+2008,1,January,Canada,246,Winter,Q1
+2010,11,November,United States,1228,Autumn,Q4
+2010,7,July,Germany,378,Monsoon,Q3
+2014,11,November,France,605,Autumn,Q4
+2023,6,June,Canada,339,Monsoon,Q2
+2023,8,August,Thailand,449,Monsoon,Q3
+2022,10,October,Australia,688,Autumn,Q4
+2019,4,April,India,5465,Spring,Q2
+2016,7,July,Japan,552,Monsoon,Q3
+2016,7,July,Germany,504,Monsoon,Q3
+2022,11,November,Japan,780,Autumn,Q4
+2019,12,December,United Kingdom,1220,Winter,Q4
+2013,8,August,Australia,571,Monsoon,Q3
+2014,3,March,China,2733,Spring,Q1
+2023,3,March,France,734,Spring,Q1
+2017,8,August,Sri Lanka,299,Monsoon,Q3
+2018,4,April,Bangladesh,1029,Spring,Q2
+2014,5,May,Malaysia,523,Spring,Q2
+2017,7,July,China,1561,Monsoon,Q3
+2016,2,February,South Korea,680,Winter,Q1
+2020,1,January,Singapore,142,Winter,Q1
+2015,8,August,France,444,Monsoon,Q3
+2005,13,October,France,614,Autumn,Q4
+2017,6,June,India,2955,Monsoon,Q2
+2014,2,February,Singapore,372,Winter,Q1
+2015,6,June,United States,1032,Monsoon,Q2
+2021,3,March,Australia,257,Spring,Q1
+2016,9,September,Bangladesh,923,Autumn,Q3
+2009,6,June,Thailand,411,Monsoon,Q2
+2024,12,December,Singapore,461,Winter,Q4
+2007,5,May,United States,989,Spring,Q2
+2016,7,July,China,1668,Monsoon,Q3
+2020,8,august,Thailand,150,Monsoon,Q3
+2016,4,April,Canada,679,Spring,Q2
+2020,12,December,Australia,350,Winter,Q4
+2016,5,May,Australia,1144,Spring,Q2
+2012,1,January,China,1822,Winter,Q1
+2023,6,June,United States,1264,Monsoon,Q2
+2012,7,July,China,1390,Monsoon,Q3
+2017,4,April,Canada,602,Spring,Q2
+2017,2,February,Australia,735,Winter,Q1
+2008,1,January,Thailand,457,Winter,Q1
+2005,1,January,Thailand,281,Winter,Q1
+2024,7,July,Bangladesh,894,Monsoon,Q3
+2019,8,August,Malaysia,263,Monsoon,Q3
+2016,12,December,Malaysia,457,Winter,Q4
+2011,11,November,Canada,506,Autumn,Q4
+2020,6,June,United Kingdom,344,Monsoon,Q2
+2016,8,August,China,1702,Monsoon,Q3
+2006,9,September, india ,2405,Autumn,Q3
+2021,1,January,Bangladesh,169,Winter,Q1
+2012,12,December,Bangladesh,665,Winter,Q4
+2013,6,June,France,362,Monsoon,Q2
+2006,3,March,Canada,386,Spring,Q1
+2009,1,January,Thailand,347,Winter,Q1
+2024,4,April,Germany,965,Spring,Q2
+2015,12,December,Australia,988,Winter,Q4
+2005,4,April,Bangladesh,851,Spring,Q2
+2008,4,April,Australia,749,Spring,Q2
+2006,1,January,Australia,559,Winter,Q1
+2015,2,February,China,2115,Winter,Q1
+2020,7,July,Singapore,98,Monsoon,Q3
+2005,5,May,France,460,Spring,Q2
+2005,12,December,India,2394,Winter,Q4
+2007,9,September,Canada,264,Autumn,Q3
+2010,8,August,China,1568,Monsoon,Q3
+2022,3,March,China,2336,Spring,Q1
+2008,5,May,Singapore,347,Spring,Q2
+2020,12,December,Thailand,194,Winter,Q4
+2010,12,December,India,2488,Winter,Q4
+2008,1,January,Bangladesh,502,Winter,Q1
+2015,7,July,United States,822,Monsoon,Q3
+2023,6,June,South Korea,528,Monsoon,Q2
+2020,8,August,Sri Lanka,112,Monsoon,Q3
+2006,3,March,Singapore,365,Spring,Q1
+2007,10,October,United Kingdom,1041,Autumn,Q4
+2015,2,February,South Korea,605,Winter,Q1
+2012,4,April,Japan,802,Spring,Q2
+2019,8,August,Japan,689,Monsoon,Q3
+2011,1,January,Australia,665,Winter,Q1
+2024,11,November,China,5950,Autumn,Q4
+2012,10,October,United Kingdom,909,Autumn,Q4
+2017,8,August,Malaysia,329,Monsoon,Q3
+2023,3,March,South Korea,759,Spring,Q1
+2011,1,January,Singapore,307,Winter,Q1
+2006,2,February,Canada,325,Winter,Q1
+2019,11,November,Australia,1545,Autumn,Q4
+2016,10,October,South Korea,,Autumn,Q4
+2024,12,December,China,4517,Winter,Q4
+2007,6,June,United States,630,Monsoon,Q2
+2008,2,February,India,2083,Winter,Q1
+2009,7,July,United States,472,Monsoon,Q3
+2020,4,April,,1377,Spring,Q2
+2006,6,june,France,-329,Monsoon,Q2
+2012,7,July,India,2384,Monsoon,Q3
+2022,10,October,United States,882,Autumn,Q4
+2015,10,October,India,4945,Autumn,Q4
+2021,4,April,Bangladesh,212,Spring,Q2
+2022,3,March,Sri Lanka,303,Spring,Q1
+2018,1,January,Singapore,365,Winter,Q1
+2022,7,July,India,1377,Monsoon,Q3
+2021,4,April,Germany,186,Spring,Q2
+2009,5,May,Canada,463,Spring,Q2
+2023,11,November,India,5397,Autumn,Q4
+2008,10,October,Germany,871,Autumn,Q4
+2016,4,April,India,4575,Spring,Q2
+2017,12,December,India,3029,Winter,Q4
+2010,3,March,United Kingdom,689,Spring,Q1
+2013,6,June,China,2089,Monsoon,Q2
+2009,10,October,Germany,815,Autumn,Q4
+2013,11,November,South Korea,889,Autumn,Q4
+2021,12,December,Canada,87,Winter,Q4
+2009,12,December,Malaysia,321,Winter,Q4
+2015,10,October,Sri Lanka,485,Autumn,Q4
+2011,5,May,Japan,901,Spring,Q2
+2006,2,February,Bangladesh,597,Winter,Q1
+2013,1,January,Singapore,327,Winter,Q1
+2013,9,September,United Kingdom,916,Autumn,Q3
+2013,11,November,Canada,648,Autumn,Q4
+2014,10,October,France,783,Autumn,Q4
+2019,1,January,Japan,833,Winter,Q1
+2017,6,June,Germany,557,Monsoon,Q2
+2016,9,September,United Kingdom,941,Autumn,Q3
+2020,6,June,Sri Lanka,161,Monsoon,Q2
+2019,1,January,Thailand,608,Winter,Q1
+2010,4,April,United Kingdom,1250,Spring,Q2
+2008,1,January,South Korea,382,Winter,Q1
+2024,12,December,India,4661,Winter,Q4
+2024,4,April,United Kingdom,1514,Spring,Q2
+2020,9,September,Canada,146,Autumn,Q3
+2017,10,October,Malaysia,657,Autumn,Q4
+2013,2,February,Sri Lanka,387,Winter,Q1
+2023,12,December,France,405,Winter,Q4
+2024,6,June,Bangladesh,960,Monsoon,Q2
+2022,11,November,United Kingdom,847,Autumn,Q4
+2017,12,December,France,529,Winter,Q4
+2015,9,September,Sri Lanka,423,Autumn,Q3
+2014,8,August,United Kingdom,591,Monsoon,Q3
+2020,2, February ,Thailand,200,Winter,Q1
+2019,8,August,Bangladesh,637,Monsoon,Q3
+2008,8,August,Thailand,298,Monsoon,Q3
+2024,12,December,United States,1824,Winter,Q4
+2019,9,September,Thailand,617,Autumn,Q3
+2006,9,September,South Korea,460,Autumn,Q3
+2019,8,August,France,442,Monsoon,Q3
+2010,11,November,Canada,503,Autumn,Q4
+2023,6,June,United Kingdom,555,Monsoon,Q2
+2006,10,October,Japan,625,Autumn,Q4
+2006,7,July,Sri Lanka,207,Monsoon,Q3
+2010,10,October,United Kingdom,1058,Autumn,Q4
+2018,6,June,India,3736,Monsoon,Q2
+2023,4,April,France,718,Spring,Q2
+2020,4,April,South Korea,277,Spring,Q2
+2024,7,July,Thailand,540,Monsoon,Q3
+2022,7,July,Malaysia,157,Monsoon,Q3
+2012,6,June,United Kingdom,590,Monsoon,Q2
+2005,5,May,Thailand,570,Spring,Q2
+2021,3,March,South Korea,152,Spring,Q1
+2022,7,July,Australia,358,Monsoon,Q3
+2016,6,June,China,2640,Monsoon,Q2
+2017,5,May,South Korea,827,Spring,Q2
+2018,5,May,France,680,Spring,Q2
+2006,3,March,Sri Lanka,348,Spring,Q1
+2013,10,October,United States,1804,Autumn,Q4
+2018,10,October,Malaysia,578,Autumn,Q4
+2012,10,October,South Korea,691,Autumn,Q4
+2020,3,March,Japan,357,Spring,Q1
+2006,4,April,Bangladesh,679,Spring,Q2
+2024,7,July,Sri Lanka,296,Monsoon,Q3
+2012,3,March,Sri Lanka,469,Spring,Q1
+2015,11,November,South Korea,851,Autumn,Q4
+2011,11,November,Thailand,674,Autumn,Q4
+2015,1,January,China,2750,Winter,Q1
+2017,3,March,Canada,584,Spring,Q1
+2017,1,January,Thailand,573,Winter,Q1
+2021,11,November,China,860,Autumn,Q4
+2018,7,July,India,2735,Monsoon,Q3
+2019,10,October,Bangladesh,1052,Autumn,Q4
+2005,7,July,Bangladesh,389,Monsoon,Q3
+2010,6,June,Canada,274,Monsoon,Q2
+2020,12,December,China,1137,Winter,Q4
+2015,8,August,Canada,261,Monsoon,Q3
+2010,2,February,United States,850,Winter,Q1
+2021,11,November,United Kingdom,293,Autumn,Q4
+2015,5,May,India,4162,Spring,Q2
+2014,6,June,Germany,477,Monsoon,Q2
+2011,6,June,Malaysia,299,Monsoon,Q2
+2018,7,July,United States,1069,Monsoon,Q3
+2014,5,May,Singapore,359,Spring,Q2
+2006,11,November,China,2383,Autumn,Q4
+2005,10,October,Germany,679,Autumn,Q4
+2023,6,June,Japan,794,Monsoon,Q2
+2013,1,January,Japan,524,Winter,Q1
+2015,12,December,United States,1366,Winter,Q4
+2006,2,February,India,2237,Winter,Q1
+2021,7,July,Bangladesh,106,Monsoon,Q3
+2021,8,August,,95,Monsoon,Q3
+2005,12,December,Malaysia,267,Winter,Q4
+2018,6,June,Australia,734,Monsoon,Q2
+2006,3,March,India,2804,Spring,Q1
+2014,10,October,Canada,507,Autumn,Q4
+2017,3,March,India,4511,Spring,Q1
+2014,7,July,China,1653,Monsoon,Q3
+2014,9,September,United Kingdom,888,Autumn,Q3
+2023,6,June,France,449,Monsoon,Q2
+2011,1,January,Bangladesh,523,Winter,Q1
+2014,9,September,Japan,987,Autumn,Q3
+2019,7,July,Bangladesh,747,Monsoon,Q3
+2022,10,October,Singapore,226,Autumn,Q4
+2011,10,October,Malaysia,499,Autumn,Q4
+2018,12,December,Malaysia,487,Winter,Q4
+2016,2,February,Japan,746,Winter,Q1
+2024,12,December,Australia,1274,Winter,Q4
+2016,12,December,Germany,733,Winter,Q4
+2024,10,October,India,5086,Autumn,Q4
+2005,7,July,Germany,322,Monsoon,Q3
+2024,3,March,France,799,Spring,Q1
+2007,5,May,India,3314,Spring,Q2
+2016,7,July,United States,878,Monsoon,Q3
+2014,4,April,India,4056,Spring,Q2
+2023,12,December,Australia,915,Winter,Q4
+2023,5,May,Bangladesh,967,Spring,Q2
+2021,6,June,Sri Lanka,67,Monsoon,Q2
+2024,11,November,Thailand,1075,Autumn,Q4
+2012,12,December,France,415,Winter,Q4
+2022,2,February,Malaysia,240,Winter,Q1
+2016,10,October,Bangladesh,1251,Autumn,Q4
+2016,4,April,South Korea,639,Spring,Q2
+2017,7,July,Canada,293,Monsoon,Q3
+2024,9,September,United States,1372,Autumn,Q3
+2020,1,January,India,1155,Winter,Q1
+2012,3,March,Singapore,469,Spring,Q1
+2022,1,January,France,312,Winter,Q1
+2008,7,July, china ,1328,Monsoon,Q3
+2021,5,May,China,764,Spring,Q2
+2011,8,August,United States,890,Monsoon,Q3
+2010,3,March,Germany,771,Spring,Q1
+2010,4,April,Sri Lanka,376,Spring,Q2
+2018,4,April,France,764,Spring,Q2
+2009,7,July,Japan,371,Monsoon,Q3
+2009,1,January,United States,944,Winter,Q1
+2021,10,October,United States,465,Autumn,Q4
+2005,11,November,Australia,798,Autumn,Q4
+2023,3,March,Thailand,773,Spring,Q1
+2020,5,May,France,199,Spring,Q2
+2006,1,January,South Korea,416,Winter,Q1
+2017,1,January,Singapore,377,Winter,Q1
+2007,5,May,China,1848,Spring,Q2
+2009,9,September,China,1931,Autumn,Q3
+2006,6,June,Canada,270,Monsoon,Q2
+2016,3,March,Canada,617,Spring,Q1
+2015,8,August,United States,811,,Q3
+2009,2,February,United States,1110,Winter,Q1
+2013,12,December,Sri Lanka,401,Winter,Q4
+2005,3,March,Japan,643,Spring,Q1
+2020,5,May,India,1634,Spring,Q2
+2010,7,July,Singapore,233,Monsoon,Q3
+2014,7,July,Australia,633,Monsoon,Q3
+2017,3,March,Malaysia,511,Spring,Q1
+2010,1,January,India,2393,Winter,Q1
+2024,10,October,Canada,706,Autumn,Q4
+2005,6,June,United Kingdom,459,Monsoon,Q2
+2022,9,September,Singapore,177,Autumn,Q3
+2024,6,June,Singapore,463,Monsoon,Q2
+2015,6,June,Bangladesh,781,Monsoon,Q2
+2018,6,June,Germany,595,Monsoon,Q2
+2007,3,March,Sri Lanka,388,Spring,Q1
+2017,6,June,South Korea,434,Monsoon,Q2
+2007,2,February,Malaysia,334,Winter,Q1
+2021,6,June,Thailand,99,Monsoon,Q2
+2009,4,April,Singapore,513,Spring,Q2
+2005,12,December,Sri Lanka,360,Winter,Q4
+2012,10,October,Japan,954,Autumn,Q4
+2017,2,February,Malaysia,513,Winter,Q1
+2019,5,May,Canada,501,Spring,Q2
+2022,8,August,South Korea,254,Monsoon,Q3
+2022,3,March,Malaysia,288,Spring,Q1
+2007,4,April,Germany,561,Spring,Q2
+2013,8,August,Sri Lanka,288,Monsoon,Q3
+2012,11,November,Singapore,533,Autumn,Q4
+2011,8,August,India,1520,Monsoon,Q3
+2011,12,December,Australia,830,Winter,Q4
+2008,6,June,South Korea,425,Monsoon,Q2
+2022,4,April,Australia,616,Spring,Q2
+2014,9,September,South Korea,555,Autumn,Q3
+2013,4,April,India,3691,Spring,Q2
+2010,4,April,Singapore,386,Spring,Q2
+2005,7,July,France,241,Monsoon,Q3
+2005,10,October,Bangladesh,901,Autumn,Q4
+2022,5,May,China,2224,Spring,Q2
+2022,1,January,Australia,509,Winter,Q1
+2021,8, August ,China,487,Monsoon,Q3
+2021,3,March,Malaysia,98,Spring,Q1
+2005,4,April,France,517,Spring,Q2
+2005,5,May,Japan,572,Spring,Q2
+2015,9,September,United States,1067,Autumn,Q3
+2014,1,January,India,2924,Winter,Q1
+2021,11,November,Germany,197,Autumn,Q4
+2015,10,October,Australia,1347,Autumn,Q4
+2021,10,October,Australia,236,Autumn,Q4
+2010,5,May,Bangladesh,933,Spring,Q2
+2012,3,March,India,3226,Spring,Q1
+2022,3,March,India,3213,Spring,Q1
+2009,12,December,France,438,Winter,Q4
+2023,8,August,Bangladesh,583,Monsoon,Q3
+2008,6,June,Sri Lanka,276,Monsoon,Q2
+2012,2,February,Australia,847,Winter,Q1
+2023,8,August,Japan,444,Monsoon,Q3
+2016,11,November,Bangladesh,1151,Autumn,Q4
+2005,3,March,France,477,Spring,Q1
+2010,8,August,Singapore,252,Monsoon,Q3
+2018,3,March,India,3517,Spring,Q1
+2013,3,March,South Korea,620,Spring,Q1
+2008,7,July,Australia,466,Monsoon,Q3
+2017,12,December,United Kingdom,993,Winter,Q4
+2005,6,June,Canada,250,Monsoon,Q2
+2023,5,may,South Korea,776,Spring,Q2
+2015,5,May,South Korea,673,Spring,Q2
+2005,9,September,Malaysia,243,Autumn,Q3
+2021,9,September,South Korea,131,Autumn,Q3
+2009,4,April,China,2635,Spring,Q2
+2009,1,January,France,389,Winter,Q1
+2023,8,August,Malaysia,280,Monsoon,Q3
+2007,9,September,South Korea,507,Autumn,Q3
+2010,2,February,Germany,590,Winter,Q1
+2009,8,August,Malaysia,295,Monsoon,Q3
+2008,12,December,Canada,293,Winter,Q4
+2013,10,October,United Kingdom,1173,Autumn,Q4
+2007,2,February,Canada,294,Winter,Q1
+2008,5,May,France,515,Spring,Q2
+2014,7,July,Sri Lanka,275,Monsoon,Q3
+2008,8,August,Japan,322,Monsoon,Q3
+2005,7,July,Singapore,178,Monsoon,Q3
+2005,5,May,Sri Lanka,364,Spring,Q2
+2011,11,November,Australia,835,Autumn,Q4
+2013,7,July,Germany,463,Monsoon,Q3
+2007,7,July,Germany,360,Monsoon,Q3
+2012,4,April,Canada,541,Spring,Q2
+2015,6,June,Sri Lanka,341,Monsoon,Q2
+2020,3,March,Bangladesh,403,Spring,Q1
+2013,3,March,Canada,484,Spring,Q1
+2010,12,December,Malaysia,472,Winter,Q4
+2008,11,November,Malaysia,415,Autumn,Q4
+2022,11,November,Bangladesh,655,Autumn,Q4
+2018,6,June,Canada,376,Monsoon,Q2
+2017,12,December,China,2929,Winter,Q4
+2016,10,October,Malaysia,551,Autumn,Q4
+2008,6,June,Malaysia,264,Monsoon,Q2
+2018,5,May,Bangladesh,907,Spring,Q2
+2005,1,January,United Kingdom,690,Winter,Q1
+2013,11,November,China,3127,Autumn,Q4
+2018,5,May,Thailand,842,Spring,Q2
+2009,5,May,United States,1458,Spring,Q2
+2014,10,October,United States,1799,Autumn,Q4
+2019,4,April,Thailand,894,Spring,Q2
+2011,12,December,United Kingdom,848,Winter,Q4
+2017,6,June,United States,1159,Monsoon,Q2
+2018,2,February,Bangladesh,1042,Winter,Q1
+2023,9,September,Australia,1027,Autumn,Q3
+2023,7,July,United States,868,Monsoon,Q3
+2007,6,June,Thailand,368,Monsoon,Q2
+2013,11,November,Singapore,523,Autumn,Q4
+2011,11,November,Malaysia,555,Autumn,Q4
+2017,2,February,South Korea,617,Winter,Q1
+2011,3,March,Malaysia,467,Spring,Q1
+2006,8,August,Australia,380,Monsoon,Q3
+2023,10,October,China,4287,Autumn,Q4
+2018,9,September,Canada,426,Autumn,Q3
+2007,7,July,Sri Lanka,193,Monsoon,Q3
+2019,6,June,United States,1090,Monsoon,Q2
+2015,8,August,Japan,530,Monsoon,Q3
+2020,4,April,India,1548,Spring,Q2
+2011,6,June,Germany,458,Monsoon,Q2
+2022,5,May,France,468,Spring,Q2
+2007,9,September,India,2422,Autumn,Q3
+2023,9,September,Sri Lanka,526,Autumn,Q3
+2020,11,November,India,-1806,Autumn,Q4
+2008,8,August,United Kingdom,501,Monsoon,Q3
+2009,12,December,India,2435,Winter,Q4
+2012,9,September,China,1847,Autumn,Q3
+2014,3,March,Bangladesh,913,Spring,Q1
+2016,5,May,Canada,422,Spring,Q2
+2010,11,November,France,618,Autumn,Q4
+2017,9,September,United Kingdom,1146,Autumn,Q3
+2006,12,December,United States,834,Winter,Q4
+2023,4,April,Bangladesh,1019,Spring,Q2
+2014,2,February,Thailand,563,Winter,Q1
+2015,8,August,India,2468,Monsoon,Q3
+2015,6,June,Canada,317,Monsoon,Q2
+2018,6,June,South Korea,518,Monsoon,Q2
+2020,3,March,Malaysia,156,Spring,Q1
+2008,4,April,United States,1253,Spring,Q2
+2012,4,April,France,692,Spring,Q2
+2011,6,June,Japan,564,Monsoon,Q2
+2024,12,December,Japan,1284,Winter,Q4
+2010,2,February,Australia,710,Winter,Q1
+2012,11,November,Germany,915,Autumn,Q4
+2012,2,February,United Kingdom,837,Winter,Q1
+2006,7,July,China,1098,Monsoon,Q3
+2019,12,December,United States,1313,Winter,Q4
+2023,1,January,United States,1068,Winter,Q1
+2023,1,January,Canada,340,Winter,Q1
+2008,8,August,Sri Lanka,259,Monsoon,Q3
+2012,10,October,Singapore,316,Autumn,Q4
+2014,12,December,Germany,655,Winter,Q4
+2022,12,December,United States,780,Winter,Q4
+2021,12,December,Thailand,134,Winter,Q4
+2019,5,May,Germany,857,Spring,Q2
+2014,1,January,Germany,551,Winter,Q1
+2013,6,June,South Korea,497,Monsoon,Q2
+2018,5,May,Canada,518,Spring,Q2
+2016,7,July,Thailand,475,Monsoon,Q3
+2016,6,June,India,2706,Monsoon,Q2
+2022,12,December,United Kingdom,599,Winter,Q4
+2015,9,,United Kingdom,1139,Autumn,Q3
+2021,5,May,Singapore,111,Spring,Q2
+2020,5,May,Thailand,217,Spring,Q2
+2012,2,February,Singapore,434,Winter,Q1
+2011,12,December,Thailand,537,Winter,Q4
+2007,10,October,France,615,Autumn,Q4
+2023,4,April,Malaysia,491,Spring,Q2
+2007,11,November,Japan,722,Autumn,Q4
+2013,1,January,Bangladesh,691,Winter,Q1
+2007,3,March,Canada,385,Spring,Q1
+2016,6,June,Bangladesh,767,Monsoon,Q2
+2020,3,March,India,1852,Spring,Q1
+2017,6,June,United Kingdom,745,Monsoon,Q2
+2009,8,August,Thailand,unknown,Monsoon,Q3
+2019,12,December,Thailand,628,Winter,Q4
+2011,6,June,South Korea,412,Monsoon,Q2
+2013,2,February,Malaysia,unknown,Winter,Q1
+2016,4,April,Singapore,544,Spring,Q2
+2005,5,May,Australia,684,Spring,Q2
+2015,1,January,Sri Lanka,455,Winter,Q1
+2015,3,March,Canada,567,Spring,Q1
+2014,8,August,Germany,440,Monsoon,Q3
+2014,10,October,Germany,781,Autumn,Q4
+2024,5,May,France,617,Spring,Q2
+2018,11,November,Japan,1072,Autumn,Q4
+2020,10,October,Germany,389,Autumn,Q4
+2023,10,October,France,515,Autumn,Q4
+2015,3,March,Thailand,705,Spring,Q1
+2014,12,December,Malaysia,377,Winter,Q4
+2024,6,June,Sri Lanka,423,Monsoon,Q2
+2023,3,March,China,4041,Spring,Q1
+2007,2,February,Germany,489,Winter,Q1
+2005,11,November,France,500,Autumn,Q4
+2006,3,March,Japan,590,Spring,Q1
+2019,6,June,Sri Lanka,413,Monsoon,Q2
+2007,3,March,South Korea,587,Spring,Q1
+2015,9,September,Thailand,655,Autumn,Q3
+2010,7,July,United Kingdom,487,Monsoon,Q3
+2016,6,June,Australia,955,Monsoon,Q2
+2005,1,January,Sri Lanka,222,Winter,Q1
+2010,12,December,Australia,618,Winter,Q4
+2007,8,August,Bangladesh,452,Monsoon,Q3
+2018,5,May,United Kingdom,1179,SPRING,Q2
+2014,1,January,Australia,769,Winter,Q1
+2008,9,September,South Korea,405,Autumn,Q3
+2023,3,March,Malaysia,359,Spring,Q1
+2006,12,December,Thailand,310,Winter,Q4
+2015,9,September,Bangladesh,1073,Autumn,Q3
+2015,11,November,India,4875,Autumn,Q4
+2015,3,March,Australia,1213,Spring,Q1
+2010,11,November,Singapore,537,Autumn,Q4
+2009,5,May,Japan,811,Spring,Q2
+2019,9,September,United States,1847,Autumn,Q3
+2024,6,June,Australia,1131,Monsoon,Q2
+2020,6,June,China,894,Monsoon,Q2
+2019,4,April,Germany,1028,Spring,Q2
+2014,3,March,Malaysia,549,Spring,Q1
+2021,3,March,Japan,214,Spring,Q1
+2008,11,November,Canada,546,Autumn,Q4
+2012,8,August,United Kingdom,510,Monsoon,Q3
+2007,5,May,Sri Lanka,437,Spring,Q2
+2017,12,December,Thailand,603,Winter,Q4
+2006,4,April,South Korea,549,Spring,Q2
+2016,12,December,South Korea,605,WINTER,Q4
+2018,4,April,Singapore,647,Spring,Q2
+2014,8,August,United States,653,Monsoon,Q3
+2014,4,April,United Kingdom,1385,Spring,Q2
+2012,10,October,United States,1427,Autumn,Q4
+2020,6,June,United States,321,Monsoon,Q2
+2019,10,October,Thailand,954,Autumn,Q4
+2023,5,May,France,618,Spring,Q2
+2009,8,August,India,2054,Monsoon,Q3
+2012,8,August,United States,852,Monsoon,Q3
+2021,13,December,United States,275,Winter,Q4
+2016,7,July,Malaysia,300,Monsoon,Q3
+2009,4,April,Japan,798,Spring,Q2
+2020,8,August,United Kingdom,219,Monsoon,Q3
+2014,11,November,Germany,982,Autumn,Q4
+2009,10,October,China,2762,Autumn,Q4
+2023,5,May,China,4527,Spring,Q2
+2005,6,June,United States,521,Monsoon,Q2
+2020,6,June,Malaysia,133,Monsoon,Q2
+2024,10,October,Singapore,707,Autumn,Q4
+2017,3,March,Singapore,519,Spring,Q1
+2022,10,October,France,504,Autumn,Q4
+2024,5,May,United Kingdom,1695,Spring,Q2
+2019,9,September,Germany,763,Autumn,Q3
+2014,4,April,Germany,845,Spring,Q2
+2009,9,September,Australia,661,Autumn,Q3
+2016,4,April,United States,1715,Spring,Q2
+2024,3,March,Thailand,1033,Spring,Q1
+2007,2,February,China,1573,Winter,Q1
+2006,10,October,Bangladesh,859,Autumn,Q4
+2023,2,February,Germany,707,Winter,Q1
+2022,12,December,South Korea,336,Winter,Q4
+2009,12,December,South Korea,481,Winter,Q4
+2006,3,March,United Kingdom,852,Spring,Q1
+2016,6,June,United Kingdom,901,Monsoon,Q2
+2009,5,May,Bangladesh,720,Spring,Q2
+2006,7,July,Japan,314,Monsoon,Q3
+2022,6,June,Sri Lanka,233,Monsoon,Q2
+2022,8,August,Bangladesh,330,Monsoon,Q3
+2008,10,October,South Korea,512,Autumn,Q4
+2024,12,December,South Korea,879,Winter,Q4
+2005,8,August,United States,578,Monsoon,Q3
+2015,1,January,France,486,Winter,Q1
+2023,10,October,Canada,451,Autumn,Q4
+2009,10,October,India,3802,Autumn,Q4
+2015,11,November,Bangladesh,1259,Autumn,Q4
+2024,10,October,Japan,1391,Autumn,Q4
+2024,6,June,South Korea,737,Monsoon,Q2
+2015,1,January,United States,1223,Winter,Q1
+2011,12,December,France,498,Winter,Q4
+2006,5,May,France,,,Q2
+2012,8,August,Australia,516,Monsoon,Q3
+2012,8,August,Bangladesh,566,Monsoon,Q3
+2013,3,March,Germany,924,Spring,Q1
+2022,8,August,China,1172,Monsoon,Q3
+2023,6,June,Malaysia,416,Monsoon,Q2
+2008,7,July,Thailand,300,Monsoon,Q3
+2024,2,February,India,4518,Winter,Q1
+2007,8,August,Thailand,282,Monsoon,Q3
+2016,9,September,Canada,374,Autumn,Q3
+2005,7,July,United Kingdom,509,Monsoon,Q3
+2021,1,January,Japan,144,Winter,Q1
+2023,12,December,United Kingdom,762,Winter,Q4
+2007,12,December,Canada,312,Winter,Q4
+2020,4,April,France,289,Spring,Q2
+2008,12,December,India,2049,Winter,Q4
+2008,6,June,United Kingdom,594,Monsoon,Q2
+2008,10,October,Australia,945,Autumn,Q4
+2008,5,May,United States,927,Spring,Q2
+2008,9,September,Australia,596,Autumn,Q3
+2024,3,March,Australia,1297,Spring,Q1
+2009,7,July,India,1587,Monsoon,Q3
+2018,8,August,Japan,620,Monsoon,Q3
+2006,4,April,Malaysia,389,Spring,Q2
+2015,7,July,Sri Lanka,310,Monsoon,Q3
+2011,1,January,Germany,412,Winter,Q1
+2011,2,February,Thailand,478,Winter,Q1
+2006,10,October,United Kingdom,891,Autumn,Q4
+2019,7,July,Thailand,504,Monsoon,Q3
+2014,2,February,Japan,693,Winter,Q1
+2017,4, April ,Malaysia,675,Spring,Q2
+2012,3,March,Canada,401,Spring,Q1
+2010,2,February,France,,Winter,Q1
+2008,3,March,Japan,624,Spring,Q1
+2019,6,June,United Kingdom,770,Monsoon,Q2
+2010,4,April,Canada,492,Spring,Q2
+2018,6,June,Japan,709,Monsoon,Q2
+2016,11,November,Canada,601,Autumn,Q4
+2013,1,January,China,2040,Winter,Q1
+2015,3,March,Sri Lanka,623,Spring,Q1
+2015,2,February,Japan,783,Winter,Q1
+2019,12,December,India,4516,Winter,Q4
+2010,5,May,United States,1053,Spring,Q2
+2018,1,January,Germany,778,WINTER,Q1
+2010,1,January,Malaysia,337,Winter,Q1
+2009,12,December,United Kingdom,760,Winter,Q4
+2013,10,October,Germany,944,Autumn,Q4
+2019,2,February,Japan,955,Winter,Q1
+2010,4,April,Malaysia,373,Spring,Q2
+2020,9,September,South Korea,241,Autumn,Q3
+2009,8,August,United States,603,Monsoon,Q3
+2014,11,November,Singapore,483,Autumn,Q4
+2023,8,August,Germany,378,Monsoon,Q3
+2005,1,January,Australia,433,Winter,Q1
+2015,12,December,Malaysia,390,Winter,Q4
+2014,6,June,United Kingdom,694,Monsoon,Q2
+2009,3,March,Sri Lanka,409,Spring,Q1
+2019,9,September,France,651,Autumn,Q3
+2008,2,February,South Korea,436,Winter,Q1
+2007,9,September,France,392,Autumn,Q3
+2008,1,January,Australia,559,Winter,Q1
+2015,4,April,South Korea,820,Spring,Q2
+2019,11,November,Germany,1229,Autumn,Q4
+2008,6,June,Germany,471,Monsoon,Q2
+2010,5,May,India,2771,Spring,Q2
+2021,4,April,Japan,255,Spring,Q2
+2023,7,July,Singapore,284,Monsoon,Q3
+2017,8,August,United States,1038,Monsoon,Q3
+2020,8,August,Germany,155,Monsoon,Q3
+2017,2,February,Thailand,695,Winter,Q1
+2012,6,June,Bangladesh,708,Monsoon,Q2
+2005,5,May,South Korea,429,Spring,Q2
+2024,9,September,South Korea,988,Autumn,Q3
+2021,12,December,France,109,Winter,Q4
+2022,4,April,Malaysia,308,Spring,Q2
+2023,5,May,United Kingdom,1202,Spring,Q2
+2019,2,February,Thailand,724,Winter,Q1
+2009,12,December,Bangladesh,696,Winter,Q4
+2010,2,February,Japan,570,Winter,Q1
+2018,10,October,South Korea,1085,Autumn,Q4
+2019,7,July,United Kingdom,747,Monsoon,Q3
+2013,4,April,United Kingdom,1098,Spring,Q2
+2021,4,April,Australia,,Spring,Q2
+2018,11,November,Malaysia,599,Autumn,Q4
+2021,7,July,Canada,53,Monsoon,Q3
+2012,8,August,India,2171,Monsoon,Q3
+2011,9,September,Australia,816,Autumn,Q3
+2016,4,April,China,3691,Spring,Q2
+2019,3,March,Singapore,546,Spring,Q1
+2011,10,October,Thailand,691,Autumn,Q4
+2010,9,September,United States,968,Autumn,Q3
+2024,3,March,India,5732,Spring,Q1
+2006,10,,Canada,348,Autumn,Q4
+2016,9,September,Malaysia,448,Autumn,Q3
+2020,12,December,Japan,287,Winter,Q4
+2024,1,January,Thailand,659,Winter,Q1
+2011,8,August,France,311,Monsoon,Q3
+2023,9,September,South Korea,681,Autumn,Q3
+2020,6,June,France,142,Monsoon,Q2
+2009,11,November,South Korea,584,Autumn,Q4
+2015,6,June,Thailand,402,Monsoon,Q2
+2020,10,October,United Kingdom,504,Autumn,Q4
+2012,9,September,Singapore,423,Autumn,Q3
+2022,2,February,Japan,468,Winter,Q1
+2012,5,May,Canada,430,Spring,Q2
+2023,1,January,Thailand,483,Winter,Q1
+2012,7,July,France,370,Monsoon,Q3
+2018,5,May,Malaysia,606,Spring,Q2
+2015,3,March,Germany,783,Spring,Q1
+2022,12,December,Thailand,317,Winter,Q4
+2021,7,July,China,473,Monsoon,Q3
+2018,1,January,India,2785,Winter,Q1
+2023,4,April,Australia,1104,Spring,Q2
+2005,12,December,Canada,286,Winter,Q4
+2021,4,April,Thailand,170,Spring,Q2
+2024,2,February,Malaysia,514,Winter,Q1
+2024,4,April,Bangladesh,1044,Spring,Q2
+2014,5,May,Bangladesh,1049,Spring,Q2
+2011,3,March,Germany,707,Spring,Q1
+2021,10,October,Bangladesh,243,Autumn,Q4
+2018,2,February,China,2906,Winter,Q1
+2022,3,March,Germany,534,Spring,Q1
+2015,4,April,China,3623,Spring,Q2
+2019,5,May,Singapore,472,Spring,Q2
+2023,12,December,Germany,702,Winter,Q4
+2023,12,December,China,3059,Winter,Q4
+2011,4,April,South Korea,698,Spring,Q2
+2013,8,August,India,1991,Monsoon,Q3
+2024,6,June,China,3091,Monsoon,Q2
+2022,9,September,Sri Lanka,276,Autumn,Q3
+2014,5,May,Japan,875,Spring,Q2
+2022,11,November,Australia,769,Autumn,Q4
+2007,3,March,Bangladesh,742,Spring,Q1
+2012,4,April,Singapore,479,Spring,Q2
+2015,1,January,Germany,584,Winter,Q1
+2009,11,November,China,2954,Autumn,Q4
+2011,12,December,Germany,543,Winter,Q4
+2019,3,March,Thailand,901,Spring,Q1
+2015,10,October,Bangladesh,1382,Autumn,Q4
+2014,10,October,Sri Lanka,570,Autumn,Q4
+2020,11,November,Malaysia,237,Autumn,Q4
+2018,11,November,Singapore,659,Autumn,Q4
+2008,10,October,Canada,411,Autumn,Q4
+2024,7,July,Malaysia,333,Monsoon,Q3
+2023,1,January,France,432,Winter,Q1
+2006,4,April,Japan,666,Spring,Q2
+2018,1,January,SOUTH KOREA,511,Winter,Q1
+2016,2,February,United States,1177,Winter,Q1
+2020,6,June,Germany,183,Monsoon,Q2
+2020,7,July,Thailand,156,Monsoon,Q3
+2024,5,May,China,6081,Spring,Q2
+2020,2,February,India,1406,Winter,Q1
+2014,9,September,France,393,Autumn,Q3
+2007,7,July,India,1355,Monsoon,Q3
+2015,2,February,France,502,Winter,Q1
+2019,9,September,South Korea,908,Autumn,Q3
+2006,1,January,Bangladesh,579,Winter,Q1
+2009,2,February,Singapore,335,Winter,Q1
+2014,5,May,United States,1300,Spring,Q2
+2018,12,December,United States,1481,Winter,Q4
+2021,6,June,France,87,Monsoon,Q2
+2018,12,December,Singapore,433,Winter,Q4
+2016,10,October,China,3706,Autumn,Q4
+2007,3,March,Germany,779,Spring,Q1
+2022,8,August,Canada,199,Monsoon,Q3
+2015,10,October,Canada,617,Autumn,Q4
+2019,4,April,Australia,1453,Spring,Q2
+2023,1,January,Singapore,384,Winter,Q1
+2014,2,February,South Korea,507,Winter,Q1
+2017,4,April,South Korea,1183,Spring,Q2
+2010,7,July,India,1995,Monsoon,Q3
+2020,1,January,Germany,234,Winter,Q1
+2024,4,April,India,6034,Spring,Q2
+2005,1,January,Malaysia,237,Winter,Q1
+2016,3,March,China,4145,Spring,Q1
+2017,8,August, japan ,606,Monsoon,Q3
+2008,7,July,United States,629,Monsoon,Q3
+2024,2,February,France,580,Winter,Q1
+2023,4,April,Thailand,965,Spring,Q2
+2015,2,February,Germany,624,Winter,Q1
+2012,1,January,United States,1036,Winter,Q1
+2019,6,June,China,2426,Monsoon,Q2
+2006,4,April,United Kingdom,899,Spring,Q2
+2009,2,February,South Korea,396,Winter,Q1
+2006,6,June,Sri Lanka,235,Monsoon,Q2
+2024,1,January,Australia,940,Winter,Q1
+2021,1,January,Malaysia,81,Winter,Q1
+2020,10,October,Japan,331,Autumn,Q4
+2011,5,May,Malaysia,415,Spring,Q2
+2013,12,December,Malaysia,452,Winter,Q4
+2016,3,March,Thailand,741,Spring,Q1
+2008,11,November,China,2620,Autumn,Q4
+2012,11,November,Canada,598,Autumn,Q4
+2016,10,October,India,5004,Autumn,Q4
+2010,6,June,Malaysia,263,Monsoon,Q2
+2016,1,January,United Kingdom,761,Winter,Q1
+2005,8,August,Canada,165,Monsoon,Q3
+2013,4,April,China,3280,Spring,Q2
+2019,6,June,Thailand,531,Monsoon,Q2
+2023,3,March,Canada,457,Spring,Q1
+2006,8,August,Sri Lanka,247,Monsoon,Q3
+2023,5,May,Malaysia,549,Spring,Q2
+2005,4,April,United States,1268,Spring,Q2
+2020,4,April,Germany,323,Spring,Q2
+2014,10,October,Bangladesh,1123,Autumn,Q4
+2014,5,May,South Korea,675,Spring,Q2
+2006,6,June,South Korea,343,Monsoon,Q2
+2009,11,November,Australia,919,Autumn,Q4
+2007,7,July,Australia,355,Monsoon,Q3
+2007,5,May,Singapore,387,Spring,Q2
+2008,5,May,Bangladesh,760,Spring,Q2
+2019,11,November,Malaysia,468,Autumn,Q4
+2015,5,May,China,2505,Spring,Q2
+2020,2,February,Sri Lanka,140,Winter,Q1
+2022,5,May,India,2969,Spring,Q2
+2015,9,September,France,612,Autumn,Q3
+2009,2,February,France,518,Winter,Q1
+2007,4,April,Canada,371,Spring,Q2
+2006,2,February,Germany,447,Winter,Q1
+2020,6,June,Australia,325,Monsoon,Q2
+2013,10,October,Sri Lanka,568,Autumn,Q4
+2017,1,January,Bangladesh,682,Winter,Q1
+2006,10,October,China,2479,Autumn,Q4
+2016,10,October,United Kingdom,1175,Autumn,Q4
+2018,2,February,Sri Lanka,431,Winter,Q1
+2007,2,February,United Kingdom,674,Winter,Q1
+2016,6,June,Malaysia,388,Monsoon,Q2
+2018,12,December,Sri Lanka,415,Winter,Q4
+2006,2,February,Singapore,272,Winter,Q1
+2023,7,July,France,264,Monsoon,Q3
+2008,3,March,Bangladesh,867,Spring,Q1
+2011,3,March,Canada,368,Spring,Q1
+2016,11,November,Germany,951,Autumn,Q4
+2023,1,January,United Kingdom,780,Winter,Q1
+2013,4,April,Sri Lanka,489,Spring,Q2
+2017,11,November,Thailand,750,Autumn,Q4
+2012,7,July,United States,776,Monsoon,Q3
+2019,10,October,Malaysia,704,Autumn,Q4
+2022,3,March,Singapore,280,Spring,Q1
+2013,6,June,Canada,237,Monsoon,Q2
+2006,1,January,United States,813,Winter,Q1
+2009,4,April,United Kingdom,927,Spring,Q2
+2011,3,March,Sri Lanka,524,Spring,Q1
+2007,10,October,Malaysia,429,Autumn,Q4
+2005,2,February,Germany,512,Winter,Q1
+2014,1,January,France,399,Winter,Q1
+2022,4,April,Bangladesh,616,Spring,Q2
+2011,3,March,South Korea,837,Spring,Q1
+2024,8,August,Bangladesh,532,Monsoon,Q3
+2018,5,May,China,4071,Spring,Q2
+2008,1,January,Germany,437,Winter,Q1
+2012,2,February,Malaysia,326,Winter,Q1
+2012,7,July,Malaysia,230,Monsoon,Q3
+2007,4,April,Singapore,458,Spring,Q2
+2005,6,June,Thailand,323,Monsoon,Q2
+2007,1,January,South Korea,425,Winter,Q1
+2014,9,September,Thailand,617,Autumn,Q3
+2012,3,March,United Kingdom,1297,Spring,Q1
+2018,9,September,Japan,1034,Autumn,Q3
+2018,8,August,Australia,658,Monsoon,Q3
+2009,1,January,Malaysia,256,Winter,Q1
+2022,1,January,Germany,376,Winter,Q1
+2006,4,April,Australia,881,Spring,Q2
+2022,4,April,India,3465,Spring,Q2
+2009,5,May,South Korea,554,Spring,Q2
+2020,4,April,Thailand,311,Spring,Q2
+2013,2,February,China,2438,Winter,Q1
+2011,11,November,South Korea,513,Autumn,Q4
+2006,5,May,South Korea,504,Spring,Q2
+2007,1,January,Australia,699,Winter,Q1
+2024,1,January,Canada,426,Winter,Q1
+2017,11,November,France,723,Autumn,Q4
+2018,2,February,Australia,849,Winter,Q1
+2022,6,June,Japan,477,Monsoon,Q2
+2014,1,January,Bangladesh,582,Winter,Q1
+2019,3,March,Sri Lanka,519,Spring,Q1
+2010,10,October,France,600,Autumn,Q4
+2019,8,August,United States,1079,Monsoon,Q3
+2019,2,February,Malaysia,473,Winter,Q1
+2006,1,January,France,343,Winter,Q1
+2011,4,April,Canada,483,Spring,Q2
+2023,10,October,Australia,1346,Autumn,Q4
+2016,4,April,Thailand,986,Spring,Q2
+2007,8,August,Malaysia,254,Monsoon,Q3
+2017,10,October,Bangladesh,1319,Autumn,Q4
+2006,11,November,Australia,,Autumn,Q4
+2024,5,May,South Korea,897,Spring,Q2
+2022,4,April,Thailand,454,Spring,Q2
+2010,1,January,Thailand,391,Winter,Q1
+2021,1,January,India,691,Winter,Q1
+2013,4,April,United States,1523,Spring,Q2
+2016,9,September,Singapore,371,Autumn,Q3
+2022,12,December,France,299,Winter,Q4
+2009,1,January,Australia,666,Winter,Q1
+2017,12,December,Canada,458,Winter,Q4
+2015,9,September,Germany,660,Autumn,Q3
+2024,3,March,Malaysia,642,Spring,Q1
+2013,8,August,Bangladesh,564,Monsoon,Q3
+2020,8,August,Japan,242,Monsoon,Q3
+2005,10,October,Australia,807,Autumn,Q4
+2005,6,June,India,1991,Monsoon,Q2
+2011,2,February,France,465,Winter,Q1
+2010,6,June,South Korea,438,Monsoon,Q2
+2007,12,December,South Korea,421,Winter,Q4
+2011,1,January,United States,770,Winter,Q1
+2019,10,October,Japan,1184,Autumn,Q4
+2007,1,January,Bangladesh,665,Winter,Q1
+2012,4,April,Germany,665,Spring,Q2
+2023,9,September,Japan,826,Autumn,Q3
+2005,5,May,Malaysia,297,Spring,Q2
+2006,6,June,Australia,467,Monsoon,Q2
+2012,6,June,India,2016,Monsoon,Q2
+2023,4,April,United Kingdom,934,Spring,Q2
+2006,8,August,Japan,382,Monsoon,Q3
+2017,8,August,South Korea,453,Monsoon,Q3
+2013,4,April,Japan,891,Spring,Q2
+2010,12,December,France,422,Winter,Q4
+2022,11,November,Singapore,348,Autumn,Q4
+2015,11,,Germany,967,Autumn,Q4
+2019,1,January,South Korea,578,Winter,Q1
+2006,8,August,Germany,392,Monsoon,Q3
+2013,7,July,South Korea,349,Monsoon,Q3
+2010,6,June,India,2258,Monsoon,Q2
+2016,1,January,Australia,860,Winter,Q1
+2012,1,January,South Korea,493,Winter,Q1
+2006,8,August,Canada,242,Monsoon,Q3
+2012,1,January,Malaysia,296,Winter,Q1
+2015,5,May,United States,1540,Spring,Q2
+2024,1,January,United Kingdom,1071,Winter,Q1
+2018,5,May,South Korea,907,Spring,Q2
+2008,9,September,India,2616,Autumn,Q3
+2012,12,December,Sri Lanka,295,Winter,Q4
+2018,12,December,Japan,688,Winter,Q4
+2022,4,April,Singapore,319,Spring,Q2
+2022,9,September,France,309,Autumn,Q3
+2006,2,February,Japan,454,Winter,Q1
+2014,12,December,China,3021,Winter,Q4
+2016,6,June,Thailand,426,Monsoon,Q2
+2015,4,April,Germany,1006,Spring,Q2
+2014,2,February,Malaysia,396,Winter,Q1
+2010,8,August,Japan,401,Monsoon,Q3
+2023,11,November,Japan,1125,Autumn,Q4
+2010,10,October,Singapore,414,Autumn,Q4
+2012,4,April,Malaysia,499,Spring,Q2
+2020,11,November,Singapore,223,Autumn,Q4
+2007,4,April,Sri Lanka,418,Spring,Q2
+2010,2,February,China,1917,,Q1
+2008,6,June,France,312,Monsoon,Q2
+2011,6,June,Australia,571,Monsoon,Q2
+2019,10,October,China,4507,Autumn,Q4
+2020,9,September,United Kingdom,373,Autumn,Q3
+2009,3,March,Canada,491,Spring,Q1
+2019,1,January,France,606,Winter,Q1
+2010,11,November,China,3278,Autumn,Q4
+2020,5,May,Bangladesh,426,Spring,Q2
+2007,6,June,United Kingdom,575,Monsoon,Q2
+2019,12,December,Bangladesh,1068,Winter,Q4
+2005,2,February,Malaysia,259,Winter,Q1
+2016,1,January,South Korea,593,Winter,Q1
+2022,1,January,Canada,227,Winter,Q1
+2013,2,February,Australia,813,Winter,Q1
+2024,5,May,Australia,1291,Spring,Q2
+2019,11,November,Japan,1123,Autumn,Q4
+2013,9,September,Bangladesh,731,Autumn,Q3
+2018,3,March,Canada,487,Spring,Q1
+2016,10,October,Thailand,1016,Autumn,Q4
+2010,4,April,Germany,731,Spring,Q2
+2009,5,May,Singapore,324,Spring,Q2
+2024,3,March,Sri Lanka,679,Spring,Q1
+2017,10,October,Thailand,870,Autumn,Q4
