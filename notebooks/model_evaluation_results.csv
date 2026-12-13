@@ -1,0 +1,5 @@
+,MAE,RMSE
+Linear Regression,2116.0,2374.0
+Decision Tree,3957.0,4026.0
+Moving Average,4104.0,4840.0
+Seasonal Naive,4278.0,4380.0
